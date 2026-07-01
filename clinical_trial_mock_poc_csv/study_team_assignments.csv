@@ -1,0 +1,16 @@
+study_id,country,site_id,role,cro_name,lead_ctm_name,data_source
+MOCK-TROPION-B01,United States,,Lead CTM,Parexel International,Sarah Chen,mock_expanded
+MOCK-TROPION-B01,,,CRO,Parexel International,,mock_expanded
+MOCK-TROPION-B01,Canada,,Lead CTM,Parexel International,Michael Tremblay,mock_expanded
+MOCK-TROPION-B01,Germany,,Lead CTM,IQVIA Holdings,Klaus Weber,mock_expanded
+MOCK-TROPION-B01,,,CRO,IQVIA Holdings,,mock_expanded
+MOCK-TROPION-B01,France,,Lead CTM,IQVIA Holdings,Marie Dubois,mock_expanded
+MOCK-TROPION-B01,Spain,,Lead CTM,IQVIA Holdings,Ana García,mock_expanded
+MOCK-TROPION-B01,Italy,,Lead CTM,IQVIA Holdings,Luca Romano,mock_expanded
+MOCK-TROPION-B01,Netherlands,,Lead CTM,IQVIA Holdings,Pieter van der Berg,mock_expanded
+MOCK-TROPION-B01,United Kingdom,,Lead CTM,IQVIA Holdings,James Mitchell,mock_expanded
+MOCK-TROPION-B01,Poland,,Lead CTM,IQVIA Holdings,Agnieszka Kowalski,mock_expanded
+MOCK-TROPION-B01,Brazil,,Lead CTM,Syneos Health,Carlos Mendes,mock_expanded
+MOCK-TROPION-B01,,,CRO,Syneos Health,,mock_expanded
+MOCK-TROPION-B01,Argentina,,Lead CTM,Syneos Health,Diego Fernández,mock_expanded
+MOCK-TROPION-B01,Belgium,,Lead CTM,IQVIA Holdings,Isabelle Laurent,mock_expanded

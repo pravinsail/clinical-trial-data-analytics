@@ -1,0 +1,61 @@
+study_id,country,milestone_name,milestone_type,sequence_number,planned_date,actual_date,status,delay_days,data_source
+MOCK-TROPION-B01,United States,First Regulatory Submission,Regulatory,1,2025-04-12,2025-04-10,Completed,-2,mock_expanded
+MOCK-TROPION-B01,United States,RA Submission,Regulatory,2,2025-05-12,2025-05-08,Completed,-4,mock_expanded
+MOCK-TROPION-B01,United States,RA Approval,Regulatory,3,2025-06-26,2025-06-30,Completed,4,mock_expanded
+MOCK-TROPION-B01,United States,CEC Submission,Ethics,4,2025-05-12,2025-05-13,Completed,1,mock_expanded
+MOCK-TROPION-B01,United States,CEC Approval,Ethics,5,2025-07-01,2025-07-02,Completed,1,mock_expanded
+MOCK-TROPION-B01,Canada,First Regulatory Submission,Regulatory,1,2025-04-22,2025-04-24,Completed,2,mock_expanded
+MOCK-TROPION-B01,Canada,RA Submission,Regulatory,2,2025-05-22,2025-05-25,Completed,3,mock_expanded
+MOCK-TROPION-B01,Canada,RA Approval,Regulatory,3,2025-07-06,2025-07-02,Completed,-4,mock_expanded
+MOCK-TROPION-B01,Canada,CEC Submission,Ethics,4,2025-05-22,2025-05-23,Completed,1,mock_expanded
+MOCK-TROPION-B01,Canada,CEC Approval,Ethics,5,2025-07-11,2025-07-06,Completed,-5,mock_expanded
+MOCK-TROPION-B01,Germany,First Regulatory Submission,Regulatory,1,2025-04-24,2025-04-25,Completed,1,mock_expanded
+MOCK-TROPION-B01,Germany,RA Submission,Regulatory,2,2025-05-24,2025-05-20,Completed,-4,mock_expanded
+MOCK-TROPION-B01,Germany,RA Approval,Regulatory,3,2025-07-08,2025-07-08,Completed,0,mock_expanded
+MOCK-TROPION-B01,Germany,CEC Submission,Ethics,4,2025-05-24,2025-05-27,Completed,3,mock_expanded
+MOCK-TROPION-B01,Germany,CEC Approval,Ethics,5,2025-07-13,2025-07-14,Completed,1,mock_expanded
+MOCK-TROPION-B01,France,First Regulatory Submission,Regulatory,1,2025-04-13,2025-04-09,Completed,-4,mock_expanded
+MOCK-TROPION-B01,France,RA Submission,Regulatory,2,2025-05-13,2025-05-13,Completed,0,mock_expanded
+MOCK-TROPION-B01,France,RA Approval,Regulatory,3,2025-06-27,2025-06-25,Completed,-2,mock_expanded
+MOCK-TROPION-B01,France,CEC Submission,Ethics,4,2025-05-13,2025-05-18,Completed,5,mock_expanded
+MOCK-TROPION-B01,France,CEC Approval,Ethics,5,2025-07-02,2025-06-29,Completed,-3,mock_expanded
+MOCK-TROPION-B01,Spain,First Regulatory Submission,Regulatory,1,2025-04-24,2025-04-29,Completed,5,mock_expanded
+MOCK-TROPION-B01,Spain,RA Submission,Regulatory,2,2025-05-24,2025-05-24,Completed,0,mock_expanded
+MOCK-TROPION-B01,Spain,RA Approval,Regulatory,3,2025-07-08,2025-07-12,Completed,4,mock_expanded
+MOCK-TROPION-B01,Spain,CEC Submission,Ethics,4,2025-05-24,2025-05-26,Completed,2,mock_expanded
+MOCK-TROPION-B01,Spain,CEC Approval,Ethics,5,2025-07-13,2025-07-15,Completed,2,mock_expanded
+MOCK-TROPION-B01,Italy,First Regulatory Submission,Regulatory,1,2025-04-19,2025-04-22,Completed,3,mock_expanded
+MOCK-TROPION-B01,Italy,RA Submission,Regulatory,2,2025-05-19,2025-05-16,Completed,-3,mock_expanded
+MOCK-TROPION-B01,Italy,RA Approval,Regulatory,3,2025-07-03,2025-06-30,Completed,-3,mock_expanded
+MOCK-TROPION-B01,Italy,CEC Submission,Ethics,4,2025-05-19,2025-05-22,Completed,3,mock_expanded
+MOCK-TROPION-B01,Italy,CEC Approval,Ethics,5,2025-07-08,2025-07-08,Completed,0,mock_expanded
+MOCK-TROPION-B01,Netherlands,First Regulatory Submission,Regulatory,1,2025-04-14,2025-04-13,Completed,-1,mock_expanded
+MOCK-TROPION-B01,Netherlands,RA Submission,Regulatory,2,2025-05-14,2025-05-10,Completed,-4,mock_expanded
+MOCK-TROPION-B01,Netherlands,RA Approval,Regulatory,3,2025-06-28,2025-06-29,Completed,1,mock_expanded
+MOCK-TROPION-B01,Netherlands,CEC Submission,Ethics,4,2025-05-14,2025-05-16,Completed,2,mock_expanded
+MOCK-TROPION-B01,Netherlands,CEC Approval,Ethics,5,2025-07-03,2025-07-03,Completed,0,mock_expanded
+MOCK-TROPION-B01,United Kingdom,First Regulatory Submission,Regulatory,1,2025-06-05,2025-06-01,Completed,-4,mock_expanded
+MOCK-TROPION-B01,United Kingdom,RA Submission,Regulatory,2,2025-07-05,2025-07-02,Completed,-3,mock_expanded
+MOCK-TROPION-B01,United Kingdom,RA Approval,Regulatory,3,2025-08-19,2025-08-21,Completed,2,mock_expanded
+MOCK-TROPION-B01,United Kingdom,CEC Submission,Ethics,4,2025-07-05,2025-07-05,Completed,0,mock_expanded
+MOCK-TROPION-B01,United Kingdom,CEC Approval,Ethics,5,2025-08-24,2025-08-28,Completed,4,mock_expanded
+MOCK-TROPION-B01,Poland,First Regulatory Submission,Regulatory,1,2025-04-26,2025-05-01,Completed,5,mock_expanded
+MOCK-TROPION-B01,Poland,RA Submission,Regulatory,2,2025-05-26,2025-05-24,Completed,-2,mock_expanded
+MOCK-TROPION-B01,Poland,RA Approval,Regulatory,3,2025-07-10,2025-07-13,Completed,3,mock_expanded
+MOCK-TROPION-B01,Poland,CEC Submission,Ethics,4,2025-05-26,2025-05-24,Completed,-2,mock_expanded
+MOCK-TROPION-B01,Poland,CEC Approval,Ethics,5,2025-07-15,2025-07-20,Completed,5,mock_expanded
+MOCK-TROPION-B01,Brazil,First Regulatory Submission,Regulatory,1,2025-06-24,2025-06-22,Completed,-2,mock_expanded
+MOCK-TROPION-B01,Brazil,RA Submission,Regulatory,2,2025-07-24,2025-07-27,Completed,3,mock_expanded
+MOCK-TROPION-B01,Brazil,RA Approval,Regulatory,3,2025-09-07,2025-09-07,Completed,0,mock_expanded
+MOCK-TROPION-B01,Brazil,CEC Submission,Ethics,4,2025-07-24,2025-07-28,Completed,4,mock_expanded
+MOCK-TROPION-B01,Brazil,CEC Approval,Ethics,5,2025-09-12,2025-09-17,Completed,5,mock_expanded
+MOCK-TROPION-B01,Argentina,First Regulatory Submission,Regulatory,1,2025-05-07,2025-05-06,Completed,-1,mock_expanded
+MOCK-TROPION-B01,Argentina,RA Submission,Regulatory,2,2025-06-06,2025-06-03,Completed,-3,mock_expanded
+MOCK-TROPION-B01,Argentina,RA Approval,Regulatory,3,2025-07-21,2025-07-26,Completed,5,mock_expanded
+MOCK-TROPION-B01,Argentina,CEC Submission,Ethics,4,2025-06-06,2025-06-04,Completed,-2,mock_expanded
+MOCK-TROPION-B01,Argentina,CEC Approval,Ethics,5,2025-07-26,2025-07-28,Completed,2,mock_expanded
+MOCK-TROPION-B01,Belgium,First Regulatory Submission,Regulatory,1,2025-04-21,2025-04-24,Completed,3,mock_expanded
+MOCK-TROPION-B01,Belgium,RA Submission,Regulatory,2,2025-05-21,2025-05-17,Completed,-4,mock_expanded
+MOCK-TROPION-B01,Belgium,RA Approval,Regulatory,3,2025-07-05,2025-07-08,Completed,3,mock_expanded
+MOCK-TROPION-B01,Belgium,CEC Submission,Ethics,4,2025-05-21,2025-05-24,Completed,3,mock_expanded
+MOCK-TROPION-B01,Belgium,CEC Approval,Ethics,5,2025-07-10,2025-07-06,Completed,-4,mock_expanded

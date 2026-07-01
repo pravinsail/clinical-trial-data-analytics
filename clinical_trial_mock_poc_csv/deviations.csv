@@ -1,0 +1,116 @@
+deviation_id,subject_id_fake,study_id,site_id,country,deviation_category,severity,deviation_status,opened_date,closed_date,age_days,related_visit_id,data_source
+DEV-00001,SUBJ-00257,MOCK-TROPION-B01,POL-027,Poland,Lab Processing,Major,Under Review,2026-03-09,,84,,mock_deviations
+DEV-00002,SUBJ-00011,MOCK-TROPION-B01,USA-002,United States,Treatment Administration,Major,CAPA Pending,2026-05-06,,26,VIS-000053,mock_deviations
+DEV-00003,SUBJ-00342,MOCK-TROPION-B01,BEL-035,Belgium,Informed Consent,Minor,Closed,2025-12-24,2026-01-21,28,VIS-001732,mock_deviations
+DEV-00004,SUBJ-00135,MOCK-TROPION-B01,FRA-014,France,Data Entry,Major,CAPA Pending,2026-05-13,,19,,mock_deviations
+DEV-00005,SUBJ-00325,MOCK-TROPION-B01,ARG-033,Argentina,Informed Consent,Minor,Open,2026-05-04,,28,VIS-001639,mock_deviations
+DEV-00006,SUBJ-00202,MOCK-TROPION-B01,ITA-021,Italy,Data Entry,Minor,CAPA Pending,2026-05-14,,18,VIS-001052,mock_deviations
+DEV-00007,SUBJ-00291,MOCK-TROPION-B01,BRA-030,Brazil,Eligibility,Major,Under Review,2026-05-04,,28,VIS-001480,mock_deviations
+DEV-00008,SUBJ-00067,MOCK-TROPION-B01,USA-007,United States,Visit Window,Major,Open,2026-05-12,,20,VIS-000355,mock_deviations
+DEV-00009,SUBJ-00012,MOCK-TROPION-B01,USA-002,United States,Data Entry,Minor,Closed,2025-12-27,2026-02-01,36,VIS-000060,mock_deviations
+DEV-00010,SUBJ-00105,MOCK-TROPION-B01,DEU-011,Germany,Treatment Administration,Minor,Closed,2026-05-01,2026-05-29,28,VIS-000546,mock_deviations
+DEV-00011,SUBJ-00147,MOCK-TROPION-B01,FRA-015,France,Lab Processing,Major,Under Review,2026-05-08,,24,VIS-000772,mock_deviations
+DEV-00012,SUBJ-00053,MOCK-TROPION-B01,USA-006,United States,Treatment Administration,Minor,CAPA Pending,2026-03-31,,62,VIS-000275,mock_deviations
+DEV-00013,SUBJ-00323,MOCK-TROPION-B01,ARG-033,Argentina,Treatment Administration,Major,Closed,2026-03-29,2026-04-04,6,VIS-001629,mock_deviations
+DEV-00014,SUBJ-00117,MOCK-TROPION-B01,DEU-012,Germany,Informed Consent,Minor,Closed,2026-03-22,2026-04-21,30,,mock_deviations
+DEV-00015,SUBJ-00023,MOCK-TROPION-B01,USA-003,United States,Informed Consent,Major,Open,2026-05-16,,16,,mock_deviations
+DEV-00016,SUBJ-00038,MOCK-TROPION-B01,USA-004,United States,Eligibility,Minor,Under Review,2026-05-09,,23,VIS-000195,mock_deviations
+DEV-00017,SUBJ-00341,MOCK-TROPION-B01,BEL-035,Belgium,Eligibility,Minor,Closed,2026-01-28,2026-02-14,17,VIS-001727,mock_deviations
+DEV-00018,SUBJ-00197,MOCK-TROPION-B01,ITA-021,Italy,Eligibility,Minor,Closed,2026-05-04,2026-05-21,17,,mock_deviations
+DEV-00019,SUBJ-00029,MOCK-TROPION-B01,USA-003,United States,Lab Processing,Minor,Closed,2026-05-01,2026-05-28,27,VIS-000143,mock_deviations
+DEV-00020,SUBJ-00266,MOCK-TROPION-B01,POL-028,Poland,Eligibility,Minor,CAPA Pending,2026-03-03,,90,,mock_deviations
+DEV-00021,SUBJ-00323,MOCK-TROPION-B01,ARG-033,Argentina,Visit Window,Minor,Closed,2026-05-13,2026-05-21,8,,mock_deviations
+DEV-00022,SUBJ-00188,MOCK-TROPION-B01,ITA-020,Italy,Eligibility,Minor,Under Review,2026-03-06,,87,VIS-000986,mock_deviations
+DEV-00023,SUBJ-00179,MOCK-TROPION-B01,ITA-019,Italy,Eligibility,Critical,Under Review,2026-05-01,,31,,mock_deviations
+DEV-00024,SUBJ-00228,MOCK-TROPION-B01,GBR-024,United Kingdom,Eligibility,Major,Under Review,2026-05-25,,7,,mock_deviations
+DEV-00025,SUBJ-00085,MOCK-TROPION-B01,CAN-009,Canada,Data Entry,Minor,Open,2025-12-01,,182,VIS-000454,mock_deviations
+DEV-00026,SUBJ-00016,MOCK-TROPION-B01,USA-002,United States,Data Entry,Critical,Open,2026-05-21,,11,VIS-000086,mock_deviations
+DEV-00027,SUBJ-00105,MOCK-TROPION-B01,DEU-011,Germany,Treatment Administration,Minor,Under Review,2026-05-29,,3,VIS-000544,mock_deviations
+DEV-00028,SUBJ-00182,MOCK-TROPION-B01,ITA-019,Italy,Eligibility,Major,CAPA Pending,2025-11-13,,200,,mock_deviations
+DEV-00029,SUBJ-00149,MOCK-TROPION-B01,FRA-015,France,Informed Consent,Minor,Open,2026-05-10,,22,,mock_deviations
+DEV-00030,SUBJ-00060,MOCK-TROPION-B01,USA-006,United States,Treatment Administration,Minor,CAPA Pending,2026-05-05,,27,VIS-000318,mock_deviations
+DEV-00031,SUBJ-00071,MOCK-TROPION-B01,CAN-008,Canada,Visit Window,Minor,Closed,2026-05-10,2026-05-31,21,,mock_deviations
+DEV-00032,SUBJ-00287,MOCK-TROPION-B01,BRA-030,Brazil,Data Entry,Minor,Under Review,2026-05-02,,30,VIS-001455,mock_deviations
+DEV-00033,SUBJ-00289,MOCK-TROPION-B01,BRA-030,Brazil,Visit Window,Minor,Under Review,2026-05-26,,6,VIS-001467,mock_deviations
+DEV-00034,SUBJ-00103,MOCK-TROPION-B01,DEU-011,Germany,Visit Window,Minor,CAPA Pending,2026-03-03,,90,VIS-000540,mock_deviations
+DEV-00035,SUBJ-00068,MOCK-TROPION-B01,USA-007,United States,Eligibility,Minor,CAPA Pending,2026-05-16,,16,,mock_deviations
+DEV-00036,SUBJ-00077,MOCK-TROPION-B01,CAN-008,Canada,Visit Window,Minor,Open,2026-05-09,,23,VIS-000404,mock_deviations
+DEV-00037,SUBJ-00046,MOCK-TROPION-B01,USA-005,United States,Treatment Administration,Minor,Under Review,2026-05-07,,25,,mock_deviations
+DEV-00038,SUBJ-00187,MOCK-TROPION-B01,ITA-019,Italy,Treatment Administration,Major,Closed,2026-05-17,2026-05-29,12,,mock_deviations
+DEV-00039,SUBJ-00135,MOCK-TROPION-B01,FRA-014,France,Informed Consent,Major,Open,2026-04-30,,32,VIS-000703,mock_deviations
+DEV-00040,SUBJ-00015,MOCK-TROPION-B01,USA-002,United States,Eligibility,Major,CAPA Pending,2026-03-02,,91,VIS-000080,mock_deviations
+DEV-00041,SUBJ-00270,MOCK-TROPION-B01,POL-028,Poland,Data Entry,Minor,Open,2026-04-30,,32,VIS-001392,mock_deviations
+DEV-00042,SUBJ-00339,MOCK-TROPION-B01,BEL-035,Belgium,Tumor Assessment,Minor,Open,2026-04-18,,44,,mock_deviations
+DEV-00043,SUBJ-00309,MOCK-TROPION-B01,ARG-032,Argentina,Lab Processing,Critical,Closed,2026-05-18,2026-05-24,6,VIS-001555,mock_deviations
+DEV-00044,SUBJ-00321,MOCK-TROPION-B01,ARG-033,Argentina,Lab Processing,Major,Open,2026-05-04,,28,VIS-001615,mock_deviations
+DEV-00045,SUBJ-00308,MOCK-TROPION-B01,ARG-032,Argentina,Informed Consent,Major,Under Review,2026-04-06,,56,,mock_deviations
+DEV-00046,SUBJ-00061,MOCK-TROPION-B01,USA-007,United States,Eligibility,Major,Closed,2026-03-03,2026-03-17,14,,mock_deviations
+DEV-00047,SUBJ-00106,MOCK-TROPION-B01,DEU-011,Germany,Treatment Administration,Minor,Open,2026-04-28,,34,VIS-000552,mock_deviations
+DEV-00048,SUBJ-00060,MOCK-TROPION-B01,USA-006,United States,Lab Processing,Minor,Closed,2026-05-15,2026-05-29,14,,mock_deviations
+DEV-00049,SUBJ-00276,MOCK-TROPION-B01,BRA-029,Brazil,Data Entry,Minor,CAPA Pending,2026-05-18,,14,VIS-001419,mock_deviations
+DEV-00050,SUBJ-00041,MOCK-TROPION-B01,USA-005,United States,Visit Window,Minor,Open,2026-01-12,,140,VIS-000213,mock_deviations
+DEV-00051,SUBJ-00061,MOCK-TROPION-B01,USA-007,United States,Eligibility,Major,Under Review,2026-05-22,,10,VIS-000326,mock_deviations
+DEV-00052,SUBJ-00154,MOCK-TROPION-B01,ESP-016,Spain,Informed Consent,Minor,Open,2026-05-29,,3,VIS-000805,mock_deviations
+DEV-00053,SUBJ-00326,MOCK-TROPION-B01,ARG-033,Argentina,Lab Processing,Major,Closed,2026-05-23,2026-05-30,7,VIS-001643,mock_deviations
+DEV-00054,SUBJ-00063,MOCK-TROPION-B01,USA-007,United States,Eligibility,Minor,Open,2026-01-17,,135,VIS-000333,mock_deviations
+DEV-00055,SUBJ-00045,MOCK-TROPION-B01,USA-005,United States,Tumor Assessment,Critical,CAPA Pending,2026-02-08,,113,VIS-000238,mock_deviations
+DEV-00056,SUBJ-00111,MOCK-TROPION-B01,DEU-011,Germany,Lab Processing,Minor,CAPA Pending,2026-05-01,,31,,mock_deviations
+DEV-00057,SUBJ-00016,MOCK-TROPION-B01,USA-002,United States,Eligibility,Minor,Open,2026-05-13,,19,VIS-000087,mock_deviations
+DEV-00058,SUBJ-00317,MOCK-TROPION-B01,ARG-033,Argentina,Eligibility,Minor,CAPA Pending,2026-05-24,,8,VIS-001596,mock_deviations
+DEV-00059,SUBJ-00250,MOCK-TROPION-B01,GBR-026,United Kingdom,Data Entry,Minor,CAPA Pending,2026-05-16,,16,VIS-001293,mock_deviations
+DEV-00060,SUBJ-00330,MOCK-TROPION-B01,BEL-034,Belgium,Lab Processing,Major,Closed,2026-03-03,2026-03-25,22,VIS-001665,mock_deviations
+DEV-00061,SUBJ-00191,MOCK-TROPION-B01,ITA-020,Italy,Informed Consent,Minor,Closed,2026-04-03,2026-05-03,30,,mock_deviations
+DEV-00062,SUBJ-00205,MOCK-TROPION-B01,NLD-022,Netherlands,Tumor Assessment,Minor,Closed,2026-04-15,2026-05-23,38,,mock_deviations
+DEV-00063,SUBJ-00001,MOCK-TROPION-B01,USA-001,United States,Informed Consent,Critical,CAPA Pending,2026-05-06,,26,VIS-000002,mock_deviations
+DEV-00064,SUBJ-00134,MOCK-TROPION-B01,FRA-014,France,Treatment Administration,Major,Under Review,2026-05-01,,31,VIS-000699,mock_deviations
+DEV-00065,SUBJ-00269,MOCK-TROPION-B01,POL-028,Poland,Lab Processing,Minor,CAPA Pending,2025-12-16,,167,VIS-001386,mock_deviations
+DEV-00066,SUBJ-00022,MOCK-TROPION-B01,USA-003,United States,Informed Consent,Major,Under Review,2026-04-29,,33,VIS-000114,mock_deviations
+DEV-00067,SUBJ-00276,MOCK-TROPION-B01,BRA-029,Brazil,Tumor Assessment,Minor,Closed,2026-04-11,2026-05-26,45,,mock_deviations
+DEV-00068,SUBJ-00213,MOCK-TROPION-B01,NLD-023,Netherlands,Lab Processing,Major,CAPA Pending,2026-04-01,,61,VIS-001110,mock_deviations
+DEV-00069,SUBJ-00162,MOCK-TROPION-B01,ESP-017,Spain,Treatment Administration,Minor,CAPA Pending,2026-05-23,,9,VIS-000846,mock_deviations
+DEV-00070,SUBJ-00215,MOCK-TROPION-B01,NLD-023,Netherlands,Eligibility,Minor,CAPA Pending,2026-05-07,,25,VIS-001121,mock_deviations
+DEV-00071,SUBJ-00187,MOCK-TROPION-B01,ITA-019,Italy,Tumor Assessment,Major,CAPA Pending,2026-04-30,,32,,mock_deviations
+DEV-00072,SUBJ-00102,MOCK-TROPION-B01,DEU-010,Germany,Informed Consent,Minor,Closed,2025-10-03,2025-11-12,40,VIS-000535,mock_deviations
+DEV-00073,SUBJ-00118,MOCK-TROPION-B01,DEU-012,Germany,Informed Consent,Major,CAPA Pending,2026-05-27,,5,VIS-000613,mock_deviations
+DEV-00074,SUBJ-00230,MOCK-TROPION-B01,GBR-024,United Kingdom,Informed Consent,Minor,CAPA Pending,2026-04-30,,32,,mock_deviations
+DEV-00075,SUBJ-00217,MOCK-TROPION-B01,NLD-023,Netherlands,Treatment Administration,Minor,Closed,2026-04-21,2026-05-27,36,VIS-001136,mock_deviations
+DEV-00076,SUBJ-00187,MOCK-TROPION-B01,ITA-019,Italy,Eligibility,Major,Closed,2026-05-15,2026-05-28,13,,mock_deviations
+DEV-00077,SUBJ-00228,MOCK-TROPION-B01,GBR-024,United Kingdom,Tumor Assessment,Minor,Closed,2026-05-02,2026-05-31,29,,mock_deviations
+DEV-00078,SUBJ-00069,MOCK-TROPION-B01,USA-007,United States,Eligibility,Minor,CAPA Pending,2026-05-14,,18,VIS-000367,mock_deviations
+DEV-00079,SUBJ-00267,MOCK-TROPION-B01,POL-028,Poland,Data Entry,Major,CAPA Pending,2026-05-27,,5,,mock_deviations
+DEV-00080,SUBJ-00071,MOCK-TROPION-B01,CAN-008,Canada,Visit Window,Minor,CAPA Pending,2026-05-17,,15,,mock_deviations
+DEV-00081,SUBJ-00065,MOCK-TROPION-B01,USA-007,United States,Eligibility,Minor,Closed,2026-05-10,2026-05-25,15,,mock_deviations
+DEV-00082,SUBJ-00114,MOCK-TROPION-B01,DEU-012,Germany,Lab Processing,Major,Closed,2026-04-15,2026-04-20,5,VIS-000594,mock_deviations
+DEV-00083,SUBJ-00263,MOCK-TROPION-B01,POL-027,Poland,Tumor Assessment,Minor,Closed,2026-04-14,2026-04-24,10,VIS-001364,mock_deviations
+DEV-00084,SUBJ-00045,MOCK-TROPION-B01,USA-005,United States,Tumor Assessment,Major,Closed,2026-02-04,2026-03-04,28,VIS-000241,mock_deviations
+DEV-00085,SUBJ-00156,MOCK-TROPION-B01,ESP-016,Spain,Eligibility,Minor,CAPA Pending,2026-05-23,,9,VIS-000816,mock_deviations
+DEV-00086,SUBJ-00253,MOCK-TROPION-B01,GBR-026,United Kingdom,Visit Window,Minor,Open,2026-04-08,,54,VIS-001311,mock_deviations
+DEV-00087,SUBJ-00016,MOCK-TROPION-B01,USA-002,United States,Data Entry,Minor,CAPA Pending,2026-02-01,,120,VIS-000086,mock_deviations
+DEV-00088,SUBJ-00062,MOCK-TROPION-B01,USA-007,United States,Informed Consent,Minor,Under Review,2026-05-03,,29,VIS-000330,mock_deviations
+DEV-00089,SUBJ-00148,MOCK-TROPION-B01,FRA-015,France,Informed Consent,Minor,Closed,2025-12-05,2025-12-27,22,VIS-000774,mock_deviations
+DEV-00090,SUBJ-00156,MOCK-TROPION-B01,ESP-016,Spain,Treatment Administration,Major,Open,2026-05-04,,28,VIS-000814,mock_deviations
+DEV-00091,SUBJ-00318,MOCK-TROPION-B01,ARG-033,Argentina,Visit Window,Minor,Closed,2026-05-15,2026-05-29,14,VIS-001602,mock_deviations
+DEV-00092,SUBJ-00256,MOCK-TROPION-B01,POL-027,Poland,Visit Window,Minor,Closed,2026-05-24,2026-05-29,5,,mock_deviations
+DEV-00093,SUBJ-00313,MOCK-TROPION-B01,ARG-032,Argentina,Visit Window,Minor,Closed,2026-05-01,2026-05-28,27,,mock_deviations
+DEV-00094,SUBJ-00100,MOCK-TROPION-B01,DEU-010,Germany,Tumor Assessment,Major,CAPA Pending,2025-12-09,,174,VIS-000519,mock_deviations
+DEV-00095,SUBJ-00034,MOCK-TROPION-B01,USA-004,United States,Tumor Assessment,Minor,Under Review,2026-02-15,,106,VIS-000171,mock_deviations
+DEV-00096,SUBJ-00041,MOCK-TROPION-B01,USA-005,United States,Lab Processing,Major,Closed,2025-12-20,2026-01-05,16,,mock_deviations
+DEV-00097,SUBJ-00012,MOCK-TROPION-B01,USA-002,United States,Treatment Administration,Minor,Closed,2026-01-18,2026-03-04,45,,mock_deviations
+DEV-00098,SUBJ-00259,MOCK-TROPION-B01,POL-027,Poland,Tumor Assessment,Minor,Closed,2025-11-14,2025-11-24,10,VIS-001337,mock_deviations
+DEV-00099,SUBJ-00305,MOCK-TROPION-B01,BRA-031,Brazil,Eligibility,Major,Open,2026-01-15,,137,,mock_deviations
+DEV-00100,SUBJ-00096,MOCK-TROPION-B01,DEU-010,Germany,Data Entry,Minor,Open,2025-11-02,,211,,mock_deviations
+DEV-00101,SUBJ-00155,MOCK-TROPION-B01,ESP-016,Spain,Treatment Administration,Major,Closed,2026-02-25,2026-03-24,27,VIS-000811,mock_deviations
+DEV-00102,SUBJ-00132,MOCK-TROPION-B01,FRA-013,France,Data Entry,Minor,Under Review,2026-05-19,,13,VIS-000688,mock_deviations
+DEV-00103,SUBJ-00332,MOCK-TROPION-B01,BEL-034,Belgium,Treatment Administration,Critical,CAPA Pending,2026-04-28,,34,VIS-001674,mock_deviations
+DEV-00104,SUBJ-00148,MOCK-TROPION-B01,FRA-015,France,Visit Window,Minor,Open,2026-02-25,,96,VIS-000776,mock_deviations
+DEV-00105,SUBJ-00113,MOCK-TROPION-B01,DEU-012,Germany,Visit Window,Minor,Under Review,2026-05-24,,8,,mock_deviations
+DEV-00106,SUBJ-00222,MOCK-TROPION-B01,GBR-024,United Kingdom,Lab Processing,Major,Open,2026-05-26,,6,,mock_deviations
+DEV-00107,SUBJ-00292,MOCK-TROPION-B01,BRA-030,Brazil,Informed Consent,Minor,CAPA Pending,2026-05-28,,4,,mock_deviations
+DEV-00108,SUBJ-00302,MOCK-TROPION-B01,BRA-031,Brazil,Treatment Administration,Major,Under Review,2026-05-14,,18,VIS-001529,mock_deviations
+DEV-00109,SUBJ-00006,MOCK-TROPION-B01,USA-001,United States,Eligibility,Minor,Closed,2026-03-28,2026-04-11,14,,mock_deviations
+DEV-00110,SUBJ-00308,MOCK-TROPION-B01,ARG-032,Argentina,Data Entry,Minor,Under Review,2026-05-15,,17,VIS-001549,mock_deviations
+DEV-00111,SUBJ-00238,MOCK-TROPION-B01,GBR-025,United Kingdom,Lab Processing,Major,Under Review,2026-04-29,,33,,mock_deviations
+DEV-00112,SUBJ-00335,MOCK-TROPION-B01,BEL-034,Belgium,Data Entry,Critical,Closed,2026-03-12,2026-04-04,23,,mock_deviations
+DEV-00113,SUBJ-00073,MOCK-TROPION-B01,CAN-008,Canada,Informed Consent,Major,Closed,2026-05-11,2026-05-23,12,VIS-000386,mock_deviations
+DEV-00114,SUBJ-00009,MOCK-TROPION-B01,USA-001,United States,Data Entry,Minor,Open,2026-03-13,,80,VIS-000047,mock_deviations
+DEV-00115,SUBJ-00222,MOCK-TROPION-B01,GBR-024,United Kingdom,Treatment Administration,Major,Closed,2026-04-03,2026-05-05,32,VIS-001152,mock_deviations

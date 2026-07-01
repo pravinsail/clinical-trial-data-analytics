@@ -1,0 +1,36 @@
+site_id,study_id,country,region,site_number,site_status,planned_activation_date,actual_activation_date,activation_delay_days,planned_first_subject_in_date,actual_first_subject_in_date,site_target_enrollment,site_risk_status,site_risk_reason,data_source
+USA-001,MOCK-TROPION-B01,United States,North America,SITE-001,Activated,2025-09-13,2025-09-17,4,2025-10-15,2025-10-12,10,Green,On or near planned activation,mock_sites
+USA-002,MOCK-TROPION-B01,United States,North America,SITE-002,Activated,2025-10-21,2025-10-21,0,2025-11-25,2025-11-08,10,Green,On or near planned activation,mock_sites
+USA-003,MOCK-TROPION-B01,United States,North America,SITE-003,Activated,2025-10-11,2025-10-20,9,2025-10-30,2025-11-19,10,Green,On or near planned activation,mock_sites
+USA-004,MOCK-TROPION-B01,United States,North America,SITE-004,Activated,2025-08-15,2025-08-10,-5,2025-09-04,2025-09-03,10,Green,On or near planned activation,mock_sites
+USA-005,MOCK-TROPION-B01,United States,North America,SITE-005,Activated,2025-09-24,2025-09-29,5,2025-10-19,2025-11-07,10,Green,On or near planned activation,mock_sites
+USA-006,MOCK-TROPION-B01,United States,North America,SITE-006,Activated,2025-08-15,2025-08-18,3,2025-09-12,2025-09-18,10,Green,On or near planned activation,mock_sites
+USA-007,MOCK-TROPION-B01,United States,North America,SITE-007,Activated,2025-09-25,2025-10-09,14,2025-10-23,2025-11-20,10,Yellow,Activation delay >= 10 days,mock_sites
+CAN-008,MOCK-TROPION-B01,Canada,North America,SITE-008,Activated,2025-10-17,2025-10-12,-5,2025-11-06,2025-11-10,11,Green,On or near planned activation,mock_sites
+CAN-009,MOCK-TROPION-B01,Canada,North America,SITE-009,Activated,2025-08-20,2025-08-20,0,2025-09-13,2025-09-23,11,Green,On or near planned activation,mock_sites
+DEU-010,MOCK-TROPION-B01,Germany,Europe,SITE-010,Activated,2025-08-22,2025-09-01,10,2025-09-16,2025-09-23,10,Yellow,Activation delay >= 10 days,mock_sites
+DEU-011,MOCK-TROPION-B01,Germany,Europe,SITE-011,Activated,2025-09-27,2025-10-27,30,2025-10-30,2025-12-03,10,Red,Activation delay >= 21 days,mock_sites
+DEU-012,MOCK-TROPION-B01,Germany,Europe,SITE-012,Activated,2025-10-19,2025-11-17,29,2025-11-11,2025-12-14,10,Red,Activation delay >= 21 days,mock_sites
+FRA-013,MOCK-TROPION-B01,France,Europe,SITE-013,Activated,2025-11-02,2025-11-12,10,2025-11-21,2025-12-07,10,Yellow,Activation delay >= 10 days,mock_sites
+FRA-014,MOCK-TROPION-B01,France,Europe,SITE-014,Activated,2025-08-16,2025-08-11,-5,2025-09-08,2025-09-08,9,Green,On or near planned activation,mock_sites
+FRA-015,MOCK-TROPION-B01,France,Europe,SITE-015,Activated,2025-10-15,2025-10-19,4,2025-11-04,2025-11-30,9,Green,On or near planned activation,mock_sites
+ESP-016,MOCK-TROPION-B01,Spain,Europe,SITE-016,Activated,2025-08-27,2025-08-22,-5,2025-09-22,2025-09-27,10,Green,On or near planned activation,mock_sites
+ESP-017,MOCK-TROPION-B01,Spain,Europe,SITE-017,Activated,2025-10-20,2025-10-15,-5,2025-11-23,2025-11-07,9,Green,On or near planned activation,mock_sites
+ESP-018,MOCK-TROPION-B01,Spain,Europe,SITE-018,Activated,2025-09-18,2025-09-13,-5,2025-10-22,2025-10-11,9,Green,On or near planned activation,mock_sites
+ITA-019,MOCK-TROPION-B01,Italy,Europe,SITE-019,Activated,2025-09-03,2025-09-12,9,2025-09-23,2025-10-22,9,Green,On or near planned activation,mock_sites
+ITA-020,MOCK-TROPION-B01,Italy,Europe,SITE-020,Activated,2025-08-17,2025-08-19,2,2025-09-21,2025-09-09,8,Green,On or near planned activation,mock_sites
+ITA-021,MOCK-TROPION-B01,Italy,Europe,SITE-021,Activated,2025-10-11,2025-10-20,9,2025-10-29,2025-11-23,8,Green,On or near planned activation,mock_sites
+NLD-022,MOCK-TROPION-B01,Netherlands,Europe,SITE-022,Activated,2025-08-17,2025-08-12,-5,2025-09-14,2025-09-07,9,Green,On or near planned activation,mock_sites
+NLD-023,MOCK-TROPION-B01,Netherlands,Europe,SITE-023,Activated,2025-09-25,2025-09-20,-5,2025-10-26,2025-10-20,9,Green,On or near planned activation,mock_sites
+GBR-024,MOCK-TROPION-B01,United Kingdom,Europe,SITE-024,Activated,2025-09-21,2025-10-14,23,2025-10-06,2025-11-07,11,Red,Activation delay >= 21 days,mock_sites
+GBR-025,MOCK-TROPION-B01,United Kingdom,Europe,SITE-025,Activated,2025-09-24,2025-10-12,18,2025-10-22,2025-11-04,11,Yellow,Activation delay >= 10 days,mock_sites
+GBR-026,MOCK-TROPION-B01,United Kingdom,Europe,SITE-026,Activated,2025-09-15,2025-10-03,18,2025-10-09,2025-10-27,10,Yellow,Activation delay >= 10 days,mock_sites
+POL-027,MOCK-TROPION-B01,Poland,Europe,SITE-027,Activated,2025-09-28,2025-09-24,-4,2025-10-23,2025-10-13,11,Green,On or near planned activation,mock_sites
+POL-028,MOCK-TROPION-B01,Poland,Europe,SITE-028,Activated,2025-08-16,2025-08-24,8,2025-09-03,2025-09-15,11,Green,On or near planned activation,mock_sites
+BRA-029,MOCK-TROPION-B01,Brazil,South America,SITE-029,Activated,2025-09-27,2025-10-22,25,2025-10-12,2025-11-29,10,Red,Activation delay >= 21 days,mock_sites
+BRA-030,MOCK-TROPION-B01,Brazil,South America,SITE-030,Activated,2025-10-10,2025-11-03,24,2025-11-09,2025-12-13,10,Red,Activation delay >= 21 days,mock_sites
+BRA-031,MOCK-TROPION-B01,Brazil,South America,SITE-031,Activated,2025-08-15,2025-09-02,18,2025-09-03,2025-10-11,10,Yellow,Activation delay >= 10 days,mock_sites
+ARG-032,MOCK-TROPION-B01,Argentina,South America,SITE-032,Activated,2025-08-25,2025-09-04,10,2025-09-12,2025-10-13,11,Yellow,Activation delay >= 10 days,mock_sites
+ARG-033,MOCK-TROPION-B01,Argentina,South America,SITE-033,Activated,2025-11-02,2025-10-29,-4,2025-11-18,2025-12-02,11,Green,On or near planned activation,mock_sites
+BEL-034,MOCK-TROPION-B01,Belgium,Europe,SITE-034,Activated,2025-09-26,2025-09-29,3,2025-10-20,2025-10-28,8,Green,On or near planned activation,mock_sites
+BEL-035,MOCK-TROPION-B01,Belgium,Europe,SITE-035,Activated,2025-08-24,2025-08-19,-5,2025-09-17,2025-09-19,7,Green,On or near planned activation,mock_sites

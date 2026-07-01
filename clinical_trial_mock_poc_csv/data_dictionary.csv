@@ -1,0 +1,138 @@
+table_name,column_name,data_type,description,sample_value
+studies,study_id,text,Internal mock study key used across all tables.,MOCK-TROPION-B01
+studies,public_nct_id,text,Public NCT identifier used only as source context.,NCT05104866
+studies,acronym,text,Public study short name where available.,TROPION-Breast01
+studies,title,text,Public trial title summarized for context.,"A Phase-3, Open-Label, Randomized Study of Dato-DXd Versus Investigator's Choice of Chemotherapy in HR-positive, HER2-ne"
+studies,phase,text,Public trial phase.,Phase 3
+studies,study_type,text,Interventional/observational study type.,Interventional
+studies,indication,text,Public disease/condition context.,"Inoperable or metastatic HR-positive, HER2-negative breast cancer"
+studies,sponsor_public_reference,text,Sponsor name from public trial context.,AstraZeneca
+studies,status_public_reference,text,Public recruitment status reference.,"Active, not recruiting"
+studies,planned_enrollment_public_reference,integer,"Public estimated enrollment reference, not equal to mock row count.",732
+studies,mock_subject_rows,integer,Number of synthetic subject rows generated.,342
+studies,mock_site_rows,integer,Number of synthetic site rows generated.,35
+studies,arms,text,High-level public arm labels for mock testing.,Dato-DXd; Investigator's choice chemotherapy
+studies,primary_endpoints,text,High-level endpoint labels for context only.,Progression-free survival (PFS); Overall survival (OS)
+studies,mock_data_refresh_timestamp,text,Static timestamp every AI answer should cite.,2026-06-01 09:00 Europe/Berlin
+studies,source_public_url,text,Public registry URL.,https://clinicaltrials.gov/study/NCT05104866
+studies,mock_data_note,text,Reminder that rows are synthetic.,Synthetic operational dataset for AI dashboard grounding PoC; no real participant/site-level data.
+sites,site_id,text,Synthetic site identifier; not a real clinical site.,USA-001
+sites,study_id,text,Foreign key to studies.,MOCK-TROPION-B01
+sites,country,text,Country dimension used for dashboard filters.,United States
+sites,region,text,Region grouping for dashboard filters.,North America
+sites,site_number,text,Synthetic site number.,SITE-001
+sites,site_status,text,Mock activation/start-up status.,Activated
+sites,planned_activation_date,date,Mock planned site activation date.,2025-09-13
+sites,actual_activation_date,date,Mock actual site activation date.,2025-09-17
+sites,activation_delay_days,integer,Difference between actual and planned activation.,4
+sites,planned_first_subject_in_date,date,Mock planned FSI date.,2025-10-15
+sites,actual_first_subject_in_date,date,Mock actual FSI date.,2025-10-12
+sites,site_target_enrollment,integer,Synthetic target enrollment for this mock site.,10
+sites,site_risk_status,text,Simple traffic-light site status.,Green
+sites,site_risk_reason,text,Main reason assigned to the traffic-light status.,On or near planned activation
+sites,data_source,text,Source table marker for grounding.,mock_sites
+subjects,subject_id_fake,text,Synthetic subject key; no real participant identity.,SUBJ-00001
+subjects,study_id,text,Foreign key to studies.,MOCK-TROPION-B01
+subjects,site_id,text,Foreign key to sites.,USA-001
+subjects,country,text,Copied from site for simple analytics.,United States
+subjects,arm,text,Synthetic assigned treatment arm where randomized.,Investigator Choice Chemotherapy
+subjects,subject_status,text,Mock operational status.,On Treatment
+subjects,screen_date,date,Mock screening date.,2026-04-29
+subjects,screen_failed_flag,boolean,Whether the synthetic subject failed screening.,False
+subjects,screen_failure_reason,text,Mock reason category for screen failure.,Eligibility labs out of range
+subjects,enrolled_date,date,Mock enrollment date when not screen failed.,2026-05-11
+subjects,randomized_date,date,Mock randomization date when applicable.,2026-05-12
+subjects,treatment_start_date,date,Mock treatment start date when applicable.,2026-05-17
+subjects,last_visit_date,date,Last mock visit date.,2026-06-01
+subjects,discontinuation_flag,boolean,Synthetic discontinuation flag.,False
+subjects,discontinuation_reason,text,Synthetic reason category.,Disease progression
+subjects,age_band,text,"Synthetic grouped age band, not a real age.",18-44
+subjects,sex,text,Synthetic sex field for demo filtering.,Female
+subjects,data_source,text,Source table marker for grounding.,mock_subjects
+visits,visit_id,text,Synthetic visit identifier.,VIS-000001
+visits,subject_id_fake,text,Foreign key to subjects.,SUBJ-00001
+visits,study_id,text,Foreign key to studies.,MOCK-TROPION-B01
+visits,site_id,text,Foreign key to sites.,USA-001
+visits,country,text,Copied from site for simple analytics.,United States
+visits,visit_name,text,Mock visit milestone.,Screening
+visits,cycle,integer,Simplified visit sequence.,0
+visits,planned_date,date,Mock scheduled date.,2026-04-29
+visits,actual_date,date,"Mock completed date, blank if planned/missed.",2026-05-02
+visits,visit_status,text,"Completed, Planned, or Missed.",Completed
+visits,visit_delay_days,integer,Actual minus planned date for completed visits.,3
+visits,window_deviation_flag,boolean,Whether visit timing is outside simplified protocol window.,False
+visits,missed_visit_flag,boolean,Whether visit was missed.,False
+visits,data_source,text,Source table marker for grounding.,mock_visits
+queries,query_id,text,Synthetic data query ID.,QRY-000001
+queries,subject_id_fake,text,Foreign key to subjects.,SUBJ-00246
+queries,study_id,text,Foreign key to studies.,MOCK-TROPION-B01
+queries,site_id,text,Foreign key to sites.,GBR-026
+queries,country,text,Copied from site for simple analytics.,United Kingdom
+queries,query_domain,text,Mock CRF/EDC query domain.,Treatment Exposure
+queries,query_text_category,text,"Mock query category, not raw query text.",Dose amount missing
+queries,query_status,text,Closed/Open/Answered/Requires Site Response.,Open
+queries,query_priority,text,Synthetic priority.,Low
+queries,opened_date,date,Mock query opened date.,2026-03-05
+queries,closed_date,date,Mock query closed date.,2026-04-13
+queries,age_days,integer,Age at closure or data cutoff.,88
+queries,aging_bucket,text,Age grouped for dashboard.,>30
+queries,data_source,text,Source table marker for grounding.,mock_queries
+enrollment_plan,study_id,text,Foreign key to studies.,MOCK-TROPION-B01
+enrollment_plan,country,text,Country dimension.,United States
+enrollment_plan,region,text,Region dimension.,North America
+enrollment_plan,month_start,date,Reporting month start date.,2025-10-01
+enrollment_plan,planned_enrollment_month,integer,Synthetic monthly enrollment plan.,6
+enrollment_plan,planned_cumulative_enrollment,integer,Synthetic cumulative plan.,6
+enrollment_plan,actual_enrollment_month,integer,Actual mock enrollments from subjects table.,1
+enrollment_plan,actual_cumulative_enrollment,integer,Cumulative actual mock enrollment.,1
+enrollment_plan,enrollment_gap_cumulative,integer,Actual cumulative minus planned cumulative.,-5
+enrollment_plan,country_risk_status,text,Traffic-light status based on cumulative gap.,Yellow
+enrollment_plan,data_source,text,Source table marker for grounding.,mock_enrollment_plan
+deviations,deviation_id,text,Synthetic protocol deviation ID.,DEV-00001
+deviations,subject_id_fake,text,Foreign key to subjects.,SUBJ-00257
+deviations,study_id,text,Foreign key to studies.,MOCK-TROPION-B01
+deviations,site_id,text,Foreign key to sites.,POL-027
+deviations,country,text,Copied from site for simple analytics.,Poland
+deviations,deviation_category,text,Mock deviation category.,Lab Processing
+deviations,severity,text,Minor/Major/Critical.,Major
+deviations,deviation_status,text,"Open, closed, under review, or CAPA pending.",Under Review
+deviations,opened_date,date,Mock opened date.,2026-03-09
+deviations,closed_date,date,Mock closed date.,2026-01-21
+deviations,age_days,integer,Age at closure or data cutoff.,84
+deviations,related_visit_id,text,Optional synthetic visit reference.,VIS-000053
+deviations,data_source,text,Source table marker for grounding.,mock_deviations
+kpi_definitions,kpi_name,text,Human-readable KPI name.,Enrollment Gap
+kpi_definitions,business_question,text,Question this KPI answers.,Which country or site is behind enrollment?
+kpi_definitions,calculation_logic,text,How the KPI should be calculated.,Actual cumulative enrollment minus planned cumulative enrollment for the selected grain and month.
+kpi_definitions,numerator,text,Numerator or value component.,actual_cumulative_enrollment - planned_cumulative_enrollment
+kpi_definitions,denominator,text,Denominator where applicable.,Not applicable
+kpi_definitions,source_tables,text,Allowed tables for the metric.,enrollment_plan; subjects; sites
+kpi_definitions,grain,text,Recommended aggregation grain.,study-country-month or study-site-month
+kpi_definitions,default_filters,text,Required/default filters.,"study_id, country/site, month_start <= selected month"
+kpi_definitions,interpretation_rule,text,Traffic-light or interpretation logic.,"Negative value means behind plan; <= -8 Red, -3 to -7 Yellow, >= -2 Green."
+kpi_definitions,limitation,text,What the KPI does not prove.,Synthetic data only; does not include recruitment notes or investigator feedback.
+site_monthly_metrics,study_id,text,Foreign key to studies.,MOCK-TROPION-B01
+site_monthly_metrics,site_id,text,Foreign key to sites.,USA-001
+site_monthly_metrics,country,text,Country dimension.,United States
+site_monthly_metrics,month_start,date,Reporting month start date.,2025-10-01
+site_monthly_metrics,planned_cumulative_enrollment,integer,Cumulative site enrollment plan.,1
+site_monthly_metrics,actual_cumulative_enrollment,integer,Cumulative site enrollment from subject records.,0
+site_monthly_metrics,enrollment_gap,integer,Actual minus planned cumulative enrollment.,-1
+site_monthly_metrics,open_queries,integer,Unresolved query count at month end.,0
+site_monthly_metrics,median_query_age_days,integer,Median unresolved query age at month end.,0
+site_monthly_metrics,late_visit_rate_pct,decimal,Late/missed visit percentage.,0.0
+site_monthly_metrics,screen_failure_rate_pct,decimal,Screen failure percentage in that reporting month.,0.0
+site_monthly_metrics,protocol_deviation_count,integer,Deviation records opened in that month.,0
+site_monthly_metrics,site_risk_status,text,Composite traffic-light status.,Green
+site_monthly_metrics,data_source,text,Source table marker for grounding.,mock_site_monthly_metrics
+source_reference,source_name,text,,ClinicalTrials.gov
+source_reference,source_type,text,,Public clinical trial registry
+source_reference,url,text,,https://clinicaltrials.gov/study/NCT05104866
+source_reference,used_for,text,,"NCT ID, official trial existence reference"
+source_reference,notes,text,,Only public trial-level context used; no actual participant/site rows copied.
+ai_tool_test_cases,test_id,text,,Q001
+ai_tool_test_cases,user_question,text,,Which country is most behind enrollment?
+ai_tool_test_cases,expected_metric_function,text,,get_enrollment_gap_by_country
+ai_tool_test_cases,allowed_source_tables,text,,enrollment_plan
+ai_tool_test_cases,expected_behavior,text,,Return country-level cumulative gap for selected month and cite filters/timestamp.
+ai_tool_test_cases,refusal_expected,boolean,,False

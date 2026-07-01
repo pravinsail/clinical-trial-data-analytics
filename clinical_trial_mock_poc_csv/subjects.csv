@@ -1,0 +1,343 @@
+subject_id_fake,study_id,site_id,country,arm,subject_status,screen_date,screen_failed_flag,screen_failure_reason,enrolled_date,randomized_date,treatment_start_date,last_visit_date,discontinuation_flag,discontinuation_reason,age_band,sex,data_source
+SUBJ-00001,MOCK-TROPION-B01,USA-001,United States,Investigator Choice Chemotherapy,On Treatment,2026-04-29,False,,2026-05-11,2026-05-12,2026-05-17,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00002,MOCK-TROPION-B01,USA-001,United States,Investigator Choice Chemotherapy,On Treatment,2026-03-17,False,,2026-03-25,2026-03-28,2026-04-01,2026-04-22,False,,45-54,Female,mock_subjects
+SUBJ-00003,MOCK-TROPION-B01,USA-001,United States,Dato-DXd,On Treatment,2026-03-28,False,,2026-04-07,2026-04-09,2026-04-15,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00004,MOCK-TROPION-B01,USA-001,United States,Dato-DXd,On Treatment,2025-12-06,False,,2025-12-10,2025-12-10,2025-12-15,2026-02-16,False,,45-54,Female,mock_subjects
+SUBJ-00005,MOCK-TROPION-B01,USA-001,United States,Dato-DXd,Follow-up,2025-12-30,False,,2026-01-04,2026-01-05,2026-01-06,2026-03-10,False,,45-54,Female,mock_subjects
+SUBJ-00006,MOCK-TROPION-B01,USA-001,United States,Investigator Choice Chemotherapy,On Treatment,2025-11-17,False,,2025-11-26,2025-11-27,2025-11-30,2026-04-19,False,,65-74,Female,mock_subjects
+SUBJ-00007,MOCK-TROPION-B01,USA-001,United States,Investigator Choice Chemotherapy,Discontinued,2026-01-17,False,,2026-01-25,2026-01-25,2026-01-27,2026-03-10,True,Disease progression,55-64,Female,mock_subjects
+SUBJ-00008,MOCK-TROPION-B01,USA-001,United States,Investigator Choice Chemotherapy,Discontinued,2025-11-19,False,,2025-12-03,2025-12-03,2025-12-05,2026-04-24,True,Adverse event,65-74,Female,mock_subjects
+SUBJ-00009,MOCK-TROPION-B01,USA-001,United States,Investigator Choice Chemotherapy,Discontinued,2025-12-15,False,,2025-12-20,2025-12-21,2025-12-28,2026-04-19,True,Investigator decision,45-54,Female,mock_subjects
+SUBJ-00010,MOCK-TROPION-B01,USA-001,United States,,Screen Failed,2026-03-24,True,Eligibility labs out of range,,,,,False,,65-74,Female,mock_subjects
+SUBJ-00011,MOCK-TROPION-B01,USA-002,United States,Dato-DXd,Discontinued,2026-02-09,False,,2026-02-14,2026-02-15,2026-02-19,2026-04-23,True,Disease progression,75+,Female,mock_subjects
+SUBJ-00012,MOCK-TROPION-B01,USA-002,United States,Investigator Choice Chemotherapy,Follow-up,2025-11-10,False,,2025-11-19,2025-11-20,2025-11-24,2026-01-05,False,,18-44,Female,mock_subjects
+SUBJ-00013,MOCK-TROPION-B01,USA-002,United States,Investigator Choice Chemotherapy,Follow-up,2025-12-08,False,,2025-12-18,2025-12-20,2025-12-26,2026-03-20,False,,75+,Female,mock_subjects
+SUBJ-00014,MOCK-TROPION-B01,USA-002,United States,Investigator Choice Chemotherapy,Follow-up,2026-02-10,False,,2026-02-15,2026-02-16,2026-02-16,2026-03-30,False,,45-54,Female,mock_subjects
+SUBJ-00015,MOCK-TROPION-B01,USA-002,United States,Dato-DXd,Follow-up,2025-11-11,False,,2025-11-15,2025-11-17,2025-11-19,2025-12-31,False,,45-54,Female,mock_subjects
+SUBJ-00016,MOCK-TROPION-B01,USA-002,United States,Investigator Choice Chemotherapy,Follow-up,2025-11-16,False,,2025-11-19,2025-11-21,2025-11-21,2026-02-13,False,,75+,Female,mock_subjects
+SUBJ-00017,MOCK-TROPION-B01,USA-002,United States,Dato-DXd,On Treatment,2026-05-08,False,,2026-05-13,2026-05-13,2026-05-19,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00018,MOCK-TROPION-B01,USA-002,United States,Dato-DXd,Follow-up,2026-03-20,False,,2026-03-22,2026-03-23,2026-03-29,2026-04-19,False,,75+,Female,mock_subjects
+SUBJ-00019,MOCK-TROPION-B01,USA-002,United States,Dato-DXd,On Treatment,2026-05-09,False,,2026-05-11,2026-05-13,2026-05-19,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00020,MOCK-TROPION-B01,USA-002,United States,Investigator Choice Chemotherapy,Follow-up,2026-03-18,False,,2026-03-31,2026-04-02,2026-04-06,2026-05-18,False,,75+,Female,mock_subjects
+SUBJ-00021,MOCK-TROPION-B01,USA-003,United States,,Screen Failed,2026-01-25,True,Eligibility labs out of range,,,,,False,,18-44,Female,mock_subjects
+SUBJ-00022,MOCK-TROPION-B01,USA-003,United States,Investigator Choice Chemotherapy,On Treatment,2026-02-23,False,,2026-03-08,2026-03-10,2026-03-10,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00023,MOCK-TROPION-B01,USA-003,United States,Dato-DXd,On Treatment,2026-05-11,False,,2026-05-16,2026-05-17,2026-05-20,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00024,MOCK-TROPION-B01,USA-003,United States,Dato-DXd,On Treatment,2025-12-14,False,,2025-12-20,2025-12-20,2025-12-22,2026-03-16,False,,75+,Female,mock_subjects
+SUBJ-00025,MOCK-TROPION-B01,USA-003,United States,Investigator Choice Chemotherapy,On Treatment,2026-05-07,False,,2026-05-09,2026-05-12,2026-05-17,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00026,MOCK-TROPION-B01,USA-003,United States,Dato-DXd,On Treatment,2025-12-17,False,,2025-12-31,2026-01-01,2026-01-05,2026-04-27,False,,65-74,Female,mock_subjects
+SUBJ-00027,MOCK-TROPION-B01,USA-003,United States,Dato-DXd,Follow-up,2025-11-30,False,,2025-12-06,2025-12-06,2025-12-08,2026-03-02,False,,18-44,Female,mock_subjects
+SUBJ-00028,MOCK-TROPION-B01,USA-003,United States,,Screen Failed,2025-12-08,True,ECOG score not eligible,,,,,False,,18-44,Female,mock_subjects
+SUBJ-00029,MOCK-TROPION-B01,USA-003,United States,Investigator Choice Chemotherapy,On Treatment,2026-01-31,False,,2026-02-11,2026-02-12,2026-02-16,2026-05-11,False,,55-64,Female,mock_subjects
+SUBJ-00030,MOCK-TROPION-B01,USA-003,United States,Dato-DXd,Discontinued,2026-04-28,False,,2026-05-11,2026-05-13,2026-05-13,2026-06-01,True,Adverse event,75+,Female,mock_subjects
+SUBJ-00031,MOCK-TROPION-B01,USA-004,United States,Investigator Choice Chemotherapy,On Treatment,2026-02-19,False,,2026-03-04,2026-03-06,2026-03-07,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00032,MOCK-TROPION-B01,USA-004,United States,Investigator Choice Chemotherapy,Discontinued,2026-02-17,False,,2026-03-02,2026-03-02,2026-03-04,2026-06-01,True,Disease progression,65-74,Female,mock_subjects
+SUBJ-00033,MOCK-TROPION-B01,USA-004,United States,Investigator Choice Chemotherapy,On Treatment,2026-01-03,False,,2026-01-11,2026-01-13,2026-01-15,2026-02-26,False,,75+,Female,mock_subjects
+SUBJ-00034,MOCK-TROPION-B01,USA-004,United States,Dato-DXd,Follow-up,2026-02-13,False,,2026-02-27,2026-02-28,2026-03-02,2026-03-23,False,,75+,Female,mock_subjects
+SUBJ-00035,MOCK-TROPION-B01,USA-004,United States,Dato-DXd,Follow-up,2026-02-01,False,,2026-02-05,2026-02-07,2026-02-08,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00036,MOCK-TROPION-B01,USA-004,United States,Investigator Choice Chemotherapy,Follow-up,2025-10-02,False,,2025-10-11,2025-10-14,2025-10-17,2026-03-06,False,,45-54,Female,mock_subjects
+SUBJ-00037,MOCK-TROPION-B01,USA-004,United States,Investigator Choice Chemotherapy,On Treatment,2026-01-22,False,,2026-01-25,2026-01-26,2026-02-01,2026-05-24,False,,45-54,Female,mock_subjects
+SUBJ-00038,MOCK-TROPION-B01,USA-004,United States,Dato-DXd,Follow-up,2026-04-01,False,,2026-04-07,2026-04-09,2026-04-10,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00039,MOCK-TROPION-B01,USA-004,United States,Dato-DXd,On Treatment,2025-11-30,False,,2025-12-07,2025-12-08,2025-12-10,2026-04-01,False,,45-54,Female,mock_subjects
+SUBJ-00040,MOCK-TROPION-B01,USA-004,United States,Investigator Choice Chemotherapy,Follow-up,2026-01-06,False,,2026-01-10,2026-01-13,2026-01-16,2026-02-27,False,,18-44,Female,mock_subjects
+SUBJ-00041,MOCK-TROPION-B01,USA-005,United States,Dato-DXd,Follow-up,2025-11-14,False,,2025-11-18,2025-11-19,2025-11-23,2026-04-12,False,,55-64,Female,mock_subjects
+SUBJ-00042,MOCK-TROPION-B01,USA-005,United States,Dato-DXd,On Treatment,2026-02-25,False,,2026-02-27,2026-03-02,2026-03-08,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00043,MOCK-TROPION-B01,USA-005,United States,Investigator Choice Chemotherapy,On Treatment,2025-12-11,False,,2025-12-22,2025-12-24,2025-12-24,2026-02-04,False,,75+,Female,mock_subjects
+SUBJ-00044,MOCK-TROPION-B01,USA-005,United States,Dato-DXd,Follow-up,2026-01-07,False,,2026-01-16,2026-01-18,2026-01-22,2026-02-12,False,,45-54,Female,mock_subjects
+SUBJ-00045,MOCK-TROPION-B01,USA-005,United States,Investigator Choice Chemotherapy,Follow-up,2026-01-19,False,,2026-01-23,2026-01-23,2026-01-23,2026-04-17,False,,45-54,Female,mock_subjects
+SUBJ-00046,MOCK-TROPION-B01,USA-005,United States,Investigator Choice Chemotherapy,Follow-up,2026-02-11,False,,2026-02-19,2026-02-19,2026-02-20,2026-05-15,False,,65-74,Female,mock_subjects
+SUBJ-00047,MOCK-TROPION-B01,USA-005,United States,,Screen Failed,2025-11-12,True,Eligibility labs out of range,,,,,False,,18-44,Female,mock_subjects
+SUBJ-00048,MOCK-TROPION-B01,USA-005,United States,Investigator Choice Chemotherapy,On Treatment,2026-04-28,False,,2026-05-12,2026-05-13,2026-05-16,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00049,MOCK-TROPION-B01,USA-005,United States,Dato-DXd,On Treatment,2026-05-03,False,,2026-05-06,2026-05-06,2026-05-09,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00050,MOCK-TROPION-B01,USA-005,United States,Dato-DXd,Follow-up,2025-11-13,False,,2025-11-19,2025-11-22,2025-11-26,2025-12-17,False,,75+,Female,mock_subjects
+SUBJ-00051,MOCK-TROPION-B01,USA-006,United States,Investigator Choice Chemotherapy,On Treatment,2025-11-15,False,,2025-11-22,2025-11-25,2025-11-28,2026-01-30,False,,18-44,Female,mock_subjects
+SUBJ-00052,MOCK-TROPION-B01,USA-006,United States,Investigator Choice Chemotherapy,On Treatment,2025-11-15,False,,2025-11-17,2025-11-18,2025-11-22,2026-04-11,False,,75+,Female,mock_subjects
+SUBJ-00053,MOCK-TROPION-B01,USA-006,United States,Dato-DXd,On Treatment,2025-12-29,False,,2026-01-11,2026-01-12,2026-01-17,2026-05-09,False,,55-64,Female,mock_subjects
+SUBJ-00054,MOCK-TROPION-B01,USA-006,United States,Investigator Choice Chemotherapy,On Treatment,2026-02-21,False,,2026-02-24,2026-02-25,2026-02-26,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00055,MOCK-TROPION-B01,USA-006,United States,Dato-DXd,Follow-up,2026-04-11,False,,2026-04-24,2026-04-26,2026-05-01,2026-05-22,False,,75+,Female,mock_subjects
+SUBJ-00056,MOCK-TROPION-B01,USA-006,United States,Dato-DXd,On Treatment,2026-01-03,False,,2026-01-07,2026-01-10,2026-01-15,2026-04-09,False,,18-44,Female,mock_subjects
+SUBJ-00057,MOCK-TROPION-B01,USA-006,United States,Investigator Choice Chemotherapy,On Treatment,2026-03-17,False,,2026-03-28,2026-03-30,2026-04-05,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00058,MOCK-TROPION-B01,USA-006,United States,Investigator Choice Chemotherapy,On Treatment,2026-02-12,False,,2026-02-26,2026-02-27,2026-03-06,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00059,MOCK-TROPION-B01,USA-006,United States,Dato-DXd,Follow-up,2026-01-08,False,,2026-01-20,2026-01-21,2026-01-24,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00060,MOCK-TROPION-B01,USA-006,United States,Dato-DXd,Follow-up,2026-03-23,False,,2026-03-27,2026-03-28,2026-03-29,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00061,MOCK-TROPION-B01,USA-007,United States,Dato-DXd,On Treatment,2026-02-02,False,,2026-02-05,2026-02-08,2026-02-14,2026-03-07,False,,18-44,Female,mock_subjects
+SUBJ-00062,MOCK-TROPION-B01,USA-007,United States,Investigator Choice Chemotherapy,On Treatment,2026-04-11,False,,2026-04-16,2026-04-18,2026-04-24,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00063,MOCK-TROPION-B01,USA-007,United States,Dato-DXd,Follow-up,2025-12-19,False,,2025-12-22,2025-12-25,2025-12-29,2026-01-19,False,,65-74,Female,mock_subjects
+SUBJ-00064,MOCK-TROPION-B01,USA-007,United States,Investigator Choice Chemotherapy,On Treatment,2026-03-06,False,,2026-03-13,2026-03-14,2026-03-15,2026-04-05,False,,75+,Female,mock_subjects
+SUBJ-00065,MOCK-TROPION-B01,USA-007,United States,Investigator Choice Chemotherapy,On Treatment,2026-04-16,False,,2026-04-26,2026-04-26,2026-05-03,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00066,MOCK-TROPION-B01,USA-007,United States,Investigator Choice Chemotherapy,On Treatment,2026-04-25,False,,2026-05-09,2026-05-12,2026-05-13,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00067,MOCK-TROPION-B01,USA-007,United States,Dato-DXd,Discontinued,2026-05-04,False,,2026-05-10,2026-05-13,2026-05-14,2026-06-01,True,Withdrawal by participant,55-64,Female,mock_subjects
+SUBJ-00068,MOCK-TROPION-B01,USA-007,United States,Dato-DXd,On Treatment,2026-03-26,False,,2026-04-02,2026-04-02,2026-04-07,2026-05-19,False,,55-64,Female,mock_subjects
+SUBJ-00069,MOCK-TROPION-B01,USA-007,United States,Investigator Choice Chemotherapy,On Treatment,2026-05-06,False,,2026-05-08,2026-05-09,2026-05-14,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00070,MOCK-TROPION-B01,USA-007,United States,Dato-DXd,Follow-up,2025-12-11,False,,2025-12-25,2025-12-25,2025-12-28,2026-03-22,False,,55-64,Female,mock_subjects
+SUBJ-00071,MOCK-TROPION-B01,CAN-008,Canada,Dato-DXd,On Treatment,2026-03-03,False,,2026-03-12,2026-03-13,2026-03-20,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00072,MOCK-TROPION-B01,CAN-008,Canada,Dato-DXd,Discontinued,2025-12-25,False,,2026-01-01,2026-01-01,2026-01-03,2026-05-23,True,Investigator decision,18-44,Female,mock_subjects
+SUBJ-00073,MOCK-TROPION-B01,CAN-008,Canada,Investigator Choice Chemotherapy,On Treatment,2026-04-01,False,,2026-04-14,2026-04-14,2026-04-15,2026-05-06,False,,45-54,Female,mock_subjects
+SUBJ-00074,MOCK-TROPION-B01,CAN-008,Canada,Dato-DXd,On Treatment,2026-05-22,False,,2026-06-01,2026-06-02,2026-06-07,2026-05-26,False,,65-74,Female,mock_subjects
+SUBJ-00075,MOCK-TROPION-B01,CAN-008,Canada,Dato-DXd,On Treatment,2026-05-15,False,,2026-05-20,2026-05-20,2026-05-21,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00076,MOCK-TROPION-B01,CAN-008,Canada,Investigator Choice Chemotherapy,On Treatment,2026-03-07,False,,2026-03-14,2026-03-17,2026-03-24,2026-05-26,False,,65-74,Female,mock_subjects
+SUBJ-00077,MOCK-TROPION-B01,CAN-008,Canada,Dato-DXd,On Treatment,2026-04-13,False,,2026-04-16,2026-04-18,2026-04-20,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00078,MOCK-TROPION-B01,CAN-008,Canada,Investigator Choice Chemotherapy,On Treatment,2025-12-01,False,,2025-12-06,2025-12-09,2025-12-10,2026-04-29,False,,45-54,Female,mock_subjects
+SUBJ-00079,MOCK-TROPION-B01,CAN-008,Canada,Dato-DXd,Follow-up,2025-11-12,False,,2025-11-24,2025-11-24,2025-11-29,2026-01-31,False,,75+,Female,mock_subjects
+SUBJ-00080,MOCK-TROPION-B01,CAN-008,Canada,Dato-DXd,Follow-up,2025-12-26,False,,2026-01-01,2026-01-02,2026-01-09,2026-05-01,False,,55-64,Female,mock_subjects
+SUBJ-00081,MOCK-TROPION-B01,CAN-008,Canada,Dato-DXd,Follow-up,2026-04-08,False,,2026-04-10,2026-04-12,2026-04-18,2026-05-09,False,,45-54,Female,mock_subjects
+SUBJ-00082,MOCK-TROPION-B01,CAN-009,Canada,Dato-DXd,Follow-up,2025-12-08,False,,2025-12-10,2025-12-12,2025-12-19,2026-01-09,False,,55-64,Female,mock_subjects
+SUBJ-00083,MOCK-TROPION-B01,CAN-009,Canada,Dato-DXd,Discontinued,2025-12-13,False,,2025-12-26,2025-12-26,2025-12-29,2026-01-19,True,Disease progression,65-74,Female,mock_subjects
+SUBJ-00084,MOCK-TROPION-B01,CAN-009,Canada,Dato-DXd,On Treatment,2026-01-26,False,,2026-01-30,2026-01-31,2026-02-04,2026-04-29,False,,45-54,Female,mock_subjects
+SUBJ-00085,MOCK-TROPION-B01,CAN-009,Canada,Dato-DXd,Follow-up,2025-10-14,False,,2025-10-18,2025-10-18,2025-10-25,2025-12-27,False,,18-44,Female,mock_subjects
+SUBJ-00086,MOCK-TROPION-B01,CAN-009,Canada,Investigator Choice Chemotherapy,Follow-up,2026-01-09,False,,2026-01-18,2026-01-21,2026-01-25,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00087,MOCK-TROPION-B01,CAN-009,Canada,,Screen Failed,2025-10-13,True,ECOG score not eligible,,,,,False,,75+,Female,mock_subjects
+SUBJ-00088,MOCK-TROPION-B01,CAN-009,Canada,,Screen Failed,2026-01-21,True,Prior therapy exclusion,,,,,False,,45-54,Female,mock_subjects
+SUBJ-00089,MOCK-TROPION-B01,CAN-009,Canada,Dato-DXd,On Treatment,2026-02-19,False,,2026-02-25,2026-02-27,2026-02-28,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00090,MOCK-TROPION-B01,CAN-009,Canada,Investigator Choice Chemotherapy,Follow-up,2025-09-28,False,,2025-10-05,2025-10-05,2025-10-11,2025-11-22,False,,75+,Female,mock_subjects
+SUBJ-00091,MOCK-TROPION-B01,CAN-009,Canada,Dato-DXd,Discontinued,2025-12-09,False,,2025-12-11,2025-12-11,2025-12-18,2026-05-07,True,Lost to follow-up,55-64,Female,mock_subjects
+SUBJ-00092,MOCK-TROPION-B01,CAN-009,Canada,Investigator Choice Chemotherapy,On Treatment,2026-04-20,False,,2026-04-27,2026-04-29,2026-05-06,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00093,MOCK-TROPION-B01,DEU-010,Germany,Dato-DXd,On Treatment,2026-03-24,False,,2026-04-05,2026-04-07,2026-04-12,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00094,MOCK-TROPION-B01,DEU-010,Germany,Investigator Choice Chemotherapy,Follow-up,2026-01-23,False,,2026-02-02,2026-02-05,2026-02-12,2026-03-05,False,,55-64,Female,mock_subjects
+SUBJ-00095,MOCK-TROPION-B01,DEU-010,Germany,,Screen Failed,2026-03-09,True,ECOG score not eligible,,,,,False,,65-74,Female,mock_subjects
+SUBJ-00096,MOCK-TROPION-B01,DEU-010,Germany,Investigator Choice Chemotherapy,On Treatment,2025-10-19,False,,2025-10-31,2025-10-31,2025-11-06,2026-01-08,False,,18-44,Female,mock_subjects
+SUBJ-00097,MOCK-TROPION-B01,DEU-010,Germany,Investigator Choice Chemotherapy,Discontinued,2026-03-08,False,,2026-03-12,2026-03-14,2026-03-19,2026-05-21,True,Disease progression,65-74,Female,mock_subjects
+SUBJ-00098,MOCK-TROPION-B01,DEU-010,Germany,Dato-DXd,Follow-up,2025-11-25,False,,2025-11-30,2025-11-30,2025-12-01,2026-01-12,False,,18-44,Female,mock_subjects
+SUBJ-00099,MOCK-TROPION-B01,DEU-010,Germany,,Screen Failed,2026-02-11,True,Eligibility labs out of range,,,,,False,,65-74,Female,mock_subjects
+SUBJ-00100,MOCK-TROPION-B01,DEU-010,Germany,Dato-DXd,Follow-up,2025-11-12,False,,2025-11-15,2025-11-18,2025-11-18,2026-03-10,False,,18-44,Female,mock_subjects
+SUBJ-00101,MOCK-TROPION-B01,DEU-010,Germany,Dato-DXd,On Treatment,2026-03-03,False,,2026-03-06,2026-03-09,2026-03-11,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00102,MOCK-TROPION-B01,DEU-010,Germany,Investigator Choice Chemotherapy,Follow-up,2025-09-29,False,,2025-10-02,2025-10-04,2025-10-08,2025-12-31,False,,18-44,Female,mock_subjects
+SUBJ-00103,MOCK-TROPION-B01,DEU-011,Germany,Dato-DXd,Follow-up,2026-01-15,False,,2026-01-21,2026-01-24,2026-01-25,2026-04-19,False,,75+,Female,mock_subjects
+SUBJ-00104,MOCK-TROPION-B01,DEU-011,Germany,,Screen Failed,2026-01-14,True,Eligibility labs out of range,,,,,False,,55-64,Female,mock_subjects
+SUBJ-00105,MOCK-TROPION-B01,DEU-011,Germany,Dato-DXd,Follow-up,2026-02-20,False,,2026-02-23,2026-02-24,2026-02-25,2026-04-29,False,,55-64,Female,mock_subjects
+SUBJ-00106,MOCK-TROPION-B01,DEU-011,Germany,Dato-DXd,Discontinued,2026-03-30,False,,2026-04-09,2026-04-10,2026-04-15,2026-06-01,True,Lost to follow-up,18-44,Female,mock_subjects
+SUBJ-00107,MOCK-TROPION-B01,DEU-011,Germany,Investigator Choice Chemotherapy,On Treatment,2026-03-22,False,,2026-04-01,2026-04-02,2026-04-05,2026-04-26,False,,18-44,Female,mock_subjects
+SUBJ-00108,MOCK-TROPION-B01,DEU-011,Germany,Dato-DXd,Follow-up,2025-12-04,False,,2025-12-09,2025-12-09,2025-12-16,2026-02-17,False,,65-74,Female,mock_subjects
+SUBJ-00109,MOCK-TROPION-B01,DEU-011,Germany,Dato-DXd,On Treatment,2026-05-16,False,,2026-05-22,2026-05-25,2026-06-01,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00110,MOCK-TROPION-B01,DEU-011,Germany,Dato-DXd,On Treatment,2026-04-20,False,,2026-05-02,2026-05-05,2026-05-12,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00111,MOCK-TROPION-B01,DEU-011,Germany,Dato-DXd,Follow-up,2026-04-09,False,,2026-04-13,2026-04-14,2026-04-14,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00112,MOCK-TROPION-B01,DEU-011,Germany,Investigator Choice Chemotherapy,Follow-up,2026-04-12,False,,2026-04-23,2026-04-25,2026-04-28,2026-05-19,False,,18-44,Female,mock_subjects
+SUBJ-00113,MOCK-TROPION-B01,DEU-012,Germany,Dato-DXd,Discontinued,2026-02-14,False,,2026-02-17,2026-02-18,2026-02-19,2026-04-23,True,Withdrawal by participant,45-54,Female,mock_subjects
+SUBJ-00114,MOCK-TROPION-B01,DEU-012,Germany,Investigator Choice Chemotherapy,On Treatment,2026-03-24,False,,2026-03-30,2026-03-30,2026-04-03,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00115,MOCK-TROPION-B01,DEU-012,Germany,Dato-DXd,On Treatment,2026-04-23,False,,2026-04-30,2026-05-03,2026-05-03,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00116,MOCK-TROPION-B01,DEU-012,Germany,Investigator Choice Chemotherapy,On Treatment,2026-05-20,False,,2026-05-27,2026-05-27,2026-05-29,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00117,MOCK-TROPION-B01,DEU-012,Germany,Investigator Choice Chemotherapy,On Treatment,2026-01-21,False,,2026-01-30,2026-01-30,2026-01-30,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00118,MOCK-TROPION-B01,DEU-012,Germany,Dato-DXd,Discontinued,2026-05-08,False,,2026-05-10,2026-05-12,2026-05-14,2026-06-01,True,Adverse event,45-54,Female,mock_subjects
+SUBJ-00119,MOCK-TROPION-B01,DEU-012,Germany,Investigator Choice Chemotherapy,Follow-up,2026-01-16,False,,2026-01-21,2026-01-22,2026-01-23,2026-05-15,False,,18-44,Female,mock_subjects
+SUBJ-00120,MOCK-TROPION-B01,DEU-012,Germany,Dato-DXd,Follow-up,2025-12-23,False,,2026-01-05,2026-01-08,2026-01-11,2026-02-22,False,,65-74,Female,mock_subjects
+SUBJ-00121,MOCK-TROPION-B01,DEU-012,Germany,Investigator Choice Chemotherapy,Follow-up,2026-04-07,False,,2026-04-17,2026-04-20,2026-04-25,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00122,MOCK-TROPION-B01,DEU-012,Germany,Investigator Choice Chemotherapy,On Treatment,2026-01-04,False,,2026-01-18,2026-01-19,2026-01-21,2026-02-11,False,,55-64,Female,mock_subjects
+SUBJ-00123,MOCK-TROPION-B01,FRA-013,France,Investigator Choice Chemotherapy,Follow-up,2025-12-08,False,,2025-12-14,2025-12-15,2025-12-16,2026-04-07,False,,75+,Female,mock_subjects
+SUBJ-00124,MOCK-TROPION-B01,FRA-013,France,Dato-DXd,On Treatment,2026-05-09,False,,2026-05-17,2026-05-19,2026-05-21,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00125,MOCK-TROPION-B01,FRA-013,France,Investigator Choice Chemotherapy,On Treatment,2025-12-15,False,,2025-12-17,2025-12-20,2025-12-25,2026-01-15,False,,45-54,Female,mock_subjects
+SUBJ-00126,MOCK-TROPION-B01,FRA-013,France,Dato-DXd,Discontinued,2026-01-03,False,,2026-01-13,2026-01-13,2026-01-16,2026-06-01,True,Adverse event,18-44,Female,mock_subjects
+SUBJ-00127,MOCK-TROPION-B01,FRA-013,France,Dato-DXd,On Treatment,2026-02-14,False,,2026-02-20,2026-02-22,2026-02-24,2026-04-07,False,,55-64,Female,mock_subjects
+SUBJ-00128,MOCK-TROPION-B01,FRA-013,France,Investigator Choice Chemotherapy,On Treatment,2026-05-15,False,,2026-05-27,2026-05-28,2026-06-02,2026-05-31,False,,75+,Female,mock_subjects
+SUBJ-00129,MOCK-TROPION-B01,FRA-013,France,Investigator Choice Chemotherapy,On Treatment,2026-05-06,False,,2026-05-17,2026-05-19,2026-05-21,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00130,MOCK-TROPION-B01,FRA-013,France,Investigator Choice Chemotherapy,On Treatment,2026-03-14,False,,2026-03-19,2026-03-20,2026-03-26,2026-05-28,False,,65-74,Female,mock_subjects
+SUBJ-00131,MOCK-TROPION-B01,FRA-013,France,Investigator Choice Chemotherapy,On Treatment,2026-02-27,False,,2026-03-02,2026-03-03,2026-03-05,2026-05-07,False,,55-64,Female,mock_subjects
+SUBJ-00132,MOCK-TROPION-B01,FRA-013,France,Investigator Choice Chemotherapy,On Treatment,2026-05-16,False,,2026-05-20,2026-05-21,2026-05-25,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00133,MOCK-TROPION-B01,FRA-014,France,Investigator Choice Chemotherapy,On Treatment,2026-03-12,False,,2026-03-17,2026-03-19,2026-03-23,2026-05-04,False,,45-54,Female,mock_subjects
+SUBJ-00134,MOCK-TROPION-B01,FRA-014,France,Dato-DXd,On Treatment,2026-02-19,False,,2026-03-03,2026-03-06,2026-03-13,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00135,MOCK-TROPION-B01,FRA-014,France,Investigator Choice Chemotherapy,On Treatment,2026-01-03,False,,2026-01-07,2026-01-07,2026-01-14,2026-02-04,False,,65-74,Female,mock_subjects
+SUBJ-00136,MOCK-TROPION-B01,FRA-014,France,Investigator Choice Chemotherapy,Follow-up,2026-01-08,False,,2026-01-20,2026-01-21,2026-01-21,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00137,MOCK-TROPION-B01,FRA-014,France,Investigator Choice Chemotherapy,On Treatment,2026-02-16,False,,2026-02-28,2026-03-02,2026-03-05,2026-05-07,False,,55-64,Female,mock_subjects
+SUBJ-00138,MOCK-TROPION-B01,FRA-014,France,Investigator Choice Chemotherapy,On Treatment,2025-11-02,False,,2025-11-15,2025-11-16,2025-11-16,2026-03-08,False,,18-44,Female,mock_subjects
+SUBJ-00139,MOCK-TROPION-B01,FRA-014,France,Investigator Choice Chemotherapy,Follow-up,2025-09-26,False,,2025-10-10,2025-10-12,2025-10-15,2025-12-17,False,,55-64,Female,mock_subjects
+SUBJ-00140,MOCK-TROPION-B01,FRA-014,France,Dato-DXd,On Treatment,2026-03-18,False,,2026-03-31,2026-04-01,2026-04-08,2026-04-29,False,,65-74,Female,mock_subjects
+SUBJ-00141,MOCK-TROPION-B01,FRA-014,France,Investigator Choice Chemotherapy,On Treatment,2026-03-13,False,,2026-03-15,2026-03-16,2026-03-17,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00142,MOCK-TROPION-B01,FRA-015,France,Investigator Choice Chemotherapy,On Treatment,2026-05-12,False,,2026-05-23,2026-05-26,2026-05-29,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00143,MOCK-TROPION-B01,FRA-015,France,Dato-DXd,Follow-up,2026-03-05,False,,2026-03-08,2026-03-09,2026-03-13,2026-05-15,False,,65-74,Female,mock_subjects
+SUBJ-00144,MOCK-TROPION-B01,FRA-015,France,Investigator Choice Chemotherapy,On Treatment,2026-02-13,False,,2026-02-19,2026-02-22,2026-02-28,2026-05-02,False,,75+,Female,mock_subjects
+SUBJ-00145,MOCK-TROPION-B01,FRA-015,France,Investigator Choice Chemotherapy,Follow-up,2026-01-13,False,,2026-01-24,2026-01-25,2026-01-25,2026-02-15,False,,45-54,Female,mock_subjects
+SUBJ-00146,MOCK-TROPION-B01,FRA-015,France,Dato-DXd,On Treatment,2026-05-14,False,,2026-05-19,2026-05-19,2026-05-24,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00147,MOCK-TROPION-B01,FRA-015,France,Investigator Choice Chemotherapy,On Treatment,2026-05-01,False,,2026-05-15,2026-05-18,2026-05-18,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00148,MOCK-TROPION-B01,FRA-015,France,Investigator Choice Chemotherapy,On Treatment,2025-11-30,False,,2025-12-05,2025-12-07,2025-12-12,2026-01-02,False,,55-64,Female,mock_subjects
+SUBJ-00149,MOCK-TROPION-B01,FRA-015,France,Dato-DXd,On Treatment,2026-04-15,False,,2026-04-20,2026-04-22,2026-04-25,2026-05-16,False,,65-74,Female,mock_subjects
+SUBJ-00150,MOCK-TROPION-B01,FRA-015,France,,Screen Failed,2026-01-05,True,Eligibility labs out of range,,,,,False,,45-54,Female,mock_subjects
+SUBJ-00151,MOCK-TROPION-B01,ESP-016,Spain,Dato-DXd,On Treatment,2026-04-02,False,,2026-04-13,2026-04-15,2026-04-22,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00152,MOCK-TROPION-B01,ESP-016,Spain,Dato-DXd,On Treatment,2025-10-02,False,,2025-10-06,2025-10-07,2025-10-10,2025-10-31,False,,55-64,Female,mock_subjects
+SUBJ-00153,MOCK-TROPION-B01,ESP-016,Spain,Dato-DXd,Follow-up,2025-10-20,False,,2025-10-28,2025-10-28,2025-10-29,2025-11-19,False,,18-44,Female,mock_subjects
+SUBJ-00154,MOCK-TROPION-B01,ESP-016,Spain,Investigator Choice Chemotherapy,On Treatment,2026-04-24,False,,2026-05-03,2026-05-03,2026-05-08,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00155,MOCK-TROPION-B01,ESP-016,Spain,Investigator Choice Chemotherapy,Follow-up,2025-11-08,False,,2025-11-20,2025-11-22,2025-11-28,2026-03-20,False,,18-44,Female,mock_subjects
+SUBJ-00156,MOCK-TROPION-B01,ESP-016,Spain,Investigator Choice Chemotherapy,Follow-up,2026-04-09,False,,2026-04-22,2026-04-23,2026-04-28,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00157,MOCK-TROPION-B01,ESP-016,Spain,Dato-DXd,Follow-up,2026-02-06,False,,2026-02-10,2026-02-11,2026-02-18,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00158,MOCK-TROPION-B01,ESP-016,Spain,Dato-DXd,On Treatment,2026-03-31,False,,2026-04-12,2026-04-12,2026-04-19,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00159,MOCK-TROPION-B01,ESP-016,Spain,Investigator Choice Chemotherapy,On Treatment,2026-04-15,False,,2026-04-26,2026-04-28,2026-04-29,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00160,MOCK-TROPION-B01,ESP-016,Spain,Dato-DXd,On Treatment,2025-12-04,False,,2025-12-11,2025-12-11,2025-12-17,2026-02-18,False,,45-54,Female,mock_subjects
+SUBJ-00161,MOCK-TROPION-B01,ESP-017,Spain,Dato-DXd,Discontinued,2025-12-15,False,,2025-12-28,2025-12-29,2025-12-30,2026-05-19,True,Adverse event,45-54,Female,mock_subjects
+SUBJ-00162,MOCK-TROPION-B01,ESP-017,Spain,Investigator Choice Chemotherapy,On Treatment,2026-03-11,False,,2026-03-23,2026-03-23,2026-03-25,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00163,MOCK-TROPION-B01,ESP-017,Spain,Investigator Choice Chemotherapy,Follow-up,2025-12-11,False,,2025-12-23,2025-12-26,2025-12-28,2026-03-22,False,,65-74,Female,mock_subjects
+SUBJ-00164,MOCK-TROPION-B01,ESP-017,Spain,Investigator Choice Chemotherapy,On Treatment,2026-04-05,False,,2026-04-17,2026-04-20,2026-04-23,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00165,MOCK-TROPION-B01,ESP-017,Spain,Dato-DXd,Follow-up,2025-12-05,False,,2025-12-16,2025-12-18,2025-12-21,2026-03-15,False,,45-54,Female,mock_subjects
+SUBJ-00166,MOCK-TROPION-B01,ESP-017,Spain,,Screen Failed,2026-04-27,True,Eligibility labs out of range,,,,,False,,55-64,Female,mock_subjects
+SUBJ-00167,MOCK-TROPION-B01,ESP-017,Spain,Investigator Choice Chemotherapy,Follow-up,2026-01-02,False,,2026-01-08,2026-01-10,2026-01-12,2026-02-02,False,,75+,Female,mock_subjects
+SUBJ-00168,MOCK-TROPION-B01,ESP-017,Spain,Dato-DXd,Discontinued,2025-11-10,False,,2025-11-16,2025-11-16,2025-11-17,2026-02-09,True,Investigator decision,45-54,Female,mock_subjects
+SUBJ-00169,MOCK-TROPION-B01,ESP-017,Spain,Dato-DXd,On Treatment,2026-04-30,False,,2026-05-04,2026-05-04,2026-05-08,2026-05-29,False,,45-54,Female,mock_subjects
+SUBJ-00170,MOCK-TROPION-B01,ESP-018,Spain,Dato-DXd,Follow-up,2025-12-31,False,,2026-01-08,2026-01-11,2026-01-16,2026-02-27,False,,75+,Female,mock_subjects
+SUBJ-00171,MOCK-TROPION-B01,ESP-018,Spain,Dato-DXd,Follow-up,2026-03-04,False,,2026-03-16,2026-03-18,2026-03-20,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00172,MOCK-TROPION-B01,ESP-018,Spain,Investigator Choice Chemotherapy,On Treatment,2026-02-11,False,,2026-02-19,2026-02-21,2026-02-23,2026-04-06,False,,18-44,Female,mock_subjects
+SUBJ-00173,MOCK-TROPION-B01,ESP-018,Spain,Investigator Choice Chemotherapy,On Treatment,2026-05-02,False,,2026-05-04,2026-05-07,2026-05-11,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00174,MOCK-TROPION-B01,ESP-018,Spain,Dato-DXd,On Treatment,2026-02-20,False,,2026-03-04,2026-03-06,2026-03-07,2026-05-09,False,,45-54,Female,mock_subjects
+SUBJ-00175,MOCK-TROPION-B01,ESP-018,Spain,Investigator Choice Chemotherapy,Follow-up,2025-12-24,False,,2026-01-04,2026-01-04,2026-01-11,2026-05-31,False,,45-54,Female,mock_subjects
+SUBJ-00176,MOCK-TROPION-B01,ESP-018,Spain,Investigator Choice Chemotherapy,On Treatment,2025-12-30,False,,2026-01-01,2026-01-04,2026-01-06,2026-03-31,False,,65-74,Female,mock_subjects
+SUBJ-00177,MOCK-TROPION-B01,ESP-018,Spain,Investigator Choice Chemotherapy,On Treatment,2026-03-02,False,,2026-03-12,2026-03-13,2026-03-18,2026-05-20,False,,45-54,Female,mock_subjects
+SUBJ-00178,MOCK-TROPION-B01,ESP-018,Spain,Dato-DXd,On Treatment,2026-05-07,False,,2026-05-21,2026-05-24,2026-05-27,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00179,MOCK-TROPION-B01,ITA-019,Italy,Dato-DXd,Follow-up,2026-02-02,False,,2026-02-13,2026-02-14,2026-02-16,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00180,MOCK-TROPION-B01,ITA-019,Italy,Investigator Choice Chemotherapy,On Treatment,2026-01-05,False,,2026-01-11,2026-01-13,2026-01-14,2026-02-04,False,,65-74,Female,mock_subjects
+SUBJ-00181,MOCK-TROPION-B01,ITA-019,Italy,Dato-DXd,Follow-up,2026-01-02,False,,2026-01-04,2026-01-07,2026-01-14,2026-05-06,False,,18-44,Female,mock_subjects
+SUBJ-00182,MOCK-TROPION-B01,ITA-019,Italy,Dato-DXd,Follow-up,2025-11-04,False,,2025-11-08,2025-11-11,2025-11-12,2026-04-01,False,,55-64,Female,mock_subjects
+SUBJ-00183,MOCK-TROPION-B01,ITA-019,Italy,Investigator Choice Chemotherapy,Follow-up,2025-12-28,False,,2025-12-31,2026-01-02,2026-01-09,2026-01-30,False,,18-44,Female,mock_subjects
+SUBJ-00184,MOCK-TROPION-B01,ITA-019,Italy,Investigator Choice Chemotherapy,On Treatment,2025-11-07,False,,2025-11-10,2025-11-11,2025-11-17,2026-04-06,False,,65-74,Female,mock_subjects
+SUBJ-00185,MOCK-TROPION-B01,ITA-019,Italy,Dato-DXd,On Treatment,2026-01-14,False,,2026-01-16,2026-01-16,2026-01-17,2026-02-07,False,,65-74,Female,mock_subjects
+SUBJ-00186,MOCK-TROPION-B01,ITA-019,Italy,Dato-DXd,On Treatment,2026-04-29,False,,2026-05-03,2026-05-04,2026-05-11,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00187,MOCK-TROPION-B01,ITA-019,Italy,Dato-DXd,On Treatment,2026-05-04,False,,2026-05-18,2026-05-20,2026-05-23,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00188,MOCK-TROPION-B01,ITA-020,Italy,Investigator Choice Chemotherapy,On Treatment,2026-01-11,False,,2026-01-19,2026-01-19,2026-01-25,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00189,MOCK-TROPION-B01,ITA-020,Italy,Dato-DXd,Discontinued,2025-11-13,False,,2025-11-25,2025-11-28,2025-11-28,2026-04-17,True,Disease progression,18-44,Female,mock_subjects
+SUBJ-00190,MOCK-TROPION-B01,ITA-020,Italy,Investigator Choice Chemotherapy,On Treatment,2025-12-01,False,,2025-12-08,2025-12-11,2025-12-16,2026-04-07,False,,75+,Female,mock_subjects
+SUBJ-00191,MOCK-TROPION-B01,ITA-020,Italy,Investigator Choice Chemotherapy,Discontinued,2025-11-24,False,,2025-12-01,2025-12-01,2025-12-06,2026-01-17,True,Lost to follow-up,55-64,Female,mock_subjects
+SUBJ-00192,MOCK-TROPION-B01,ITA-020,Italy,,Screen Failed,2025-12-19,True,Prior therapy exclusion,,,,,False,,75+,Female,mock_subjects
+SUBJ-00193,MOCK-TROPION-B01,ITA-020,Italy,,Screen Failed,2026-03-21,True,Consent withdrawn before randomization,,,,,False,,65-74,Female,mock_subjects
+SUBJ-00194,MOCK-TROPION-B01,ITA-020,Italy,Dato-DXd,On Treatment,2025-10-06,False,,2025-10-10,2025-10-11,2025-10-13,2026-03-02,False,,18-44,Female,mock_subjects
+SUBJ-00195,MOCK-TROPION-B01,ITA-020,Italy,Dato-DXd,Follow-up,2026-01-12,False,,2026-01-18,2026-01-20,2026-01-20,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00196,MOCK-TROPION-B01,ITA-021,Italy,,Screen Failed,2026-02-04,True,No measurable disease,,,,,False,,55-64,Female,mock_subjects
+SUBJ-00197,MOCK-TROPION-B01,ITA-021,Italy,Investigator Choice Chemotherapy,On Treatment,2026-02-04,False,,2026-02-08,2026-02-11,2026-02-13,2026-05-08,False,,55-64,Female,mock_subjects
+SUBJ-00198,MOCK-TROPION-B01,ITA-021,Italy,,Screen Failed,2026-05-17,True,Eligibility labs out of range,,,,,False,,18-44,Female,mock_subjects
+SUBJ-00199,MOCK-TROPION-B01,ITA-021,Italy,Dato-DXd,On Treatment,2026-05-21,False,,2026-05-24,2026-05-27,2026-05-28,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00200,MOCK-TROPION-B01,ITA-021,Italy,Investigator Choice Chemotherapy,Follow-up,2026-01-21,False,,2026-01-30,2026-01-30,2026-02-06,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00201,MOCK-TROPION-B01,ITA-021,Italy,Dato-DXd,On Treatment,2026-02-27,False,,2026-03-13,2026-03-16,2026-03-16,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00202,MOCK-TROPION-B01,ITA-021,Italy,Dato-DXd,On Treatment,2026-03-10,False,,2026-03-13,2026-03-15,2026-03-19,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00203,MOCK-TROPION-B01,ITA-021,Italy,Investigator Choice Chemotherapy,On Treatment,2026-02-17,False,,2026-02-21,2026-02-21,2026-02-26,2026-04-09,False,,75+,Female,mock_subjects
+SUBJ-00204,MOCK-TROPION-B01,NLD-022,Netherlands,Investigator Choice Chemotherapy,On Treatment,2026-01-03,False,,2026-01-06,2026-01-06,2026-01-13,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00205,MOCK-TROPION-B01,NLD-022,Netherlands,Investigator Choice Chemotherapy,Follow-up,2025-12-04,False,,2025-12-15,2025-12-18,2025-12-24,2026-05-13,False,,55-64,Female,mock_subjects
+SUBJ-00206,MOCK-TROPION-B01,NLD-022,Netherlands,Dato-DXd,Follow-up,2025-10-15,False,,2025-10-29,2025-10-30,2025-11-05,2026-01-07,False,,65-74,Female,mock_subjects
+SUBJ-00207,MOCK-TROPION-B01,NLD-022,Netherlands,Investigator Choice Chemotherapy,On Treatment,2025-10-24,False,,2025-11-04,2025-11-05,2025-11-07,2026-01-30,False,,18-44,Female,mock_subjects
+SUBJ-00208,MOCK-TROPION-B01,NLD-022,Netherlands,,Screen Failed,2025-12-27,True,Consent withdrawn before randomization,,,,,False,,18-44,Female,mock_subjects
+SUBJ-00209,MOCK-TROPION-B01,NLD-022,Netherlands,Dato-DXd,Discontinued,2026-02-02,False,,2026-02-12,2026-02-15,2026-02-18,2026-04-01,True,Withdrawal by participant,65-74,Female,mock_subjects
+SUBJ-00210,MOCK-TROPION-B01,NLD-022,Netherlands,Investigator Choice Chemotherapy,On Treatment,2026-01-22,False,,2026-01-30,2026-01-30,2026-02-01,2026-05-24,False,,75+,Female,mock_subjects
+SUBJ-00211,MOCK-TROPION-B01,NLD-022,Netherlands,Investigator Choice Chemotherapy,Follow-up,2026-02-05,False,,2026-02-09,2026-02-10,2026-02-14,2026-04-18,False,,18-44,Female,mock_subjects
+SUBJ-00212,MOCK-TROPION-B01,NLD-022,Netherlands,Investigator Choice Chemotherapy,On Treatment,2025-10-10,False,,2025-10-19,2025-10-21,2025-10-28,2026-01-20,False,,45-54,Female,mock_subjects
+SUBJ-00213,MOCK-TROPION-B01,NLD-023,Netherlands,Investigator Choice Chemotherapy,On Treatment,2025-10-22,False,,2025-10-28,2025-10-28,2025-10-28,2025-12-09,False,,18-44,Female,mock_subjects
+SUBJ-00214,MOCK-TROPION-B01,NLD-023,Netherlands,Investigator Choice Chemotherapy,On Treatment,2026-02-06,False,,2026-02-19,2026-02-22,2026-02-22,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00215,MOCK-TROPION-B01,NLD-023,Netherlands,Dato-DXd,On Treatment,2026-02-09,False,,2026-02-22,2026-02-23,2026-03-02,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00216,MOCK-TROPION-B01,NLD-023,Netherlands,Investigator Choice Chemotherapy,Follow-up,2025-11-24,False,,2025-12-07,2025-12-07,2025-12-08,2026-01-19,False,,45-54,Female,mock_subjects
+SUBJ-00217,MOCK-TROPION-B01,NLD-023,Netherlands,Investigator Choice Chemotherapy,Follow-up,2026-03-14,False,,2026-03-18,2026-03-19,2026-03-25,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00218,MOCK-TROPION-B01,NLD-023,Netherlands,,Screen Failed,2026-02-15,True,ECOG score not eligible,,,,,False,,18-44,Female,mock_subjects
+SUBJ-00219,MOCK-TROPION-B01,NLD-023,Netherlands,,Screen Failed,2025-11-29,True,Consent withdrawn before randomization,,,,,False,,55-64,Female,mock_subjects
+SUBJ-00220,MOCK-TROPION-B01,NLD-023,Netherlands,Investigator Choice Chemotherapy,Follow-up,2026-01-25,False,,2026-02-03,2026-02-06,2026-02-06,2026-05-29,False,,45-54,Female,mock_subjects
+SUBJ-00221,MOCK-TROPION-B01,NLD-023,Netherlands,,Screen Failed,2026-04-27,True,No measurable disease,,,,,False,,75+,Female,mock_subjects
+SUBJ-00222,MOCK-TROPION-B01,GBR-024,United Kingdom,Dato-DXd,Follow-up,2026-03-08,False,,2026-03-20,2026-03-22,2026-03-28,2026-05-30,False,,45-54,Female,mock_subjects
+SUBJ-00223,MOCK-TROPION-B01,GBR-024,United Kingdom,Investigator Choice Chemotherapy,Discontinued,2026-04-06,False,,2026-04-08,2026-04-10,2026-04-17,2026-05-29,True,Disease progression,55-64,Female,mock_subjects
+SUBJ-00224,MOCK-TROPION-B01,GBR-024,United Kingdom,Investigator Choice Chemotherapy,On Treatment,2026-01-04,False,,2026-01-11,2026-01-12,2026-01-15,2026-04-09,False,,55-64,Female,mock_subjects
+SUBJ-00225,MOCK-TROPION-B01,GBR-024,United Kingdom,Investigator Choice Chemotherapy,On Treatment,2026-02-22,False,,2026-03-05,2026-03-08,2026-03-08,2026-05-10,False,,65-74,Female,mock_subjects
+SUBJ-00226,MOCK-TROPION-B01,GBR-024,United Kingdom,,Screen Failed,2026-03-15,True,Prior therapy exclusion,,,,,False,,75+,Female,mock_subjects
+SUBJ-00227,MOCK-TROPION-B01,GBR-024,United Kingdom,Dato-DXd,On Treatment,2025-11-12,False,,2025-11-22,2025-11-23,2025-11-24,2025-12-15,False,,75+,Female,mock_subjects
+SUBJ-00228,MOCK-TROPION-B01,GBR-024,United Kingdom,Dato-DXd,On Treatment,2026-05-12,False,,2026-05-18,2026-05-18,2026-05-21,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00229,MOCK-TROPION-B01,GBR-024,United Kingdom,Investigator Choice Chemotherapy,On Treatment,2026-04-18,False,,2026-04-21,2026-04-22,2026-04-24,2026-05-15,False,,18-44,Female,mock_subjects
+SUBJ-00230,MOCK-TROPION-B01,GBR-024,United Kingdom,Investigator Choice Chemotherapy,Follow-up,2026-04-14,False,,2026-04-22,2026-04-25,2026-04-28,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00231,MOCK-TROPION-B01,GBR-024,United Kingdom,,Screen Failed,2025-11-26,True,Prior therapy exclusion,,,,,False,,65-74,Female,mock_subjects
+SUBJ-00232,MOCK-TROPION-B01,GBR-024,United Kingdom,Dato-DXd,Discontinued,2026-01-25,False,,2026-02-02,2026-02-04,2026-02-05,2026-02-26,True,Disease progression,65-74,Female,mock_subjects
+SUBJ-00233,MOCK-TROPION-B01,GBR-025,United Kingdom,Investigator Choice Chemotherapy,Follow-up,2026-01-07,False,,2026-01-12,2026-01-13,2026-01-18,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00234,MOCK-TROPION-B01,GBR-025,United Kingdom,Dato-DXd,Discontinued,2026-05-02,False,,2026-05-16,2026-05-19,2026-05-20,2026-06-01,True,Lost to follow-up,45-54,Female,mock_subjects
+SUBJ-00235,MOCK-TROPION-B01,GBR-025,United Kingdom,Dato-DXd,Follow-up,2026-02-01,False,,2026-02-08,2026-02-09,2026-02-09,2026-05-04,False,,45-54,Female,mock_subjects
+SUBJ-00236,MOCK-TROPION-B01,GBR-025,United Kingdom,Investigator Choice Chemotherapy,On Treatment,2026-03-14,False,,2026-03-27,2026-03-30,2026-04-02,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00237,MOCK-TROPION-B01,GBR-025,United Kingdom,Investigator Choice Chemotherapy,On Treatment,2026-01-25,False,,2026-01-27,2026-01-30,2026-02-05,2026-04-30,False,,55-64,Female,mock_subjects
+SUBJ-00238,MOCK-TROPION-B01,GBR-025,United Kingdom,Dato-DXd,On Treatment,2026-04-22,False,,2026-05-03,2026-05-05,2026-05-11,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00239,MOCK-TROPION-B01,GBR-025,United Kingdom,Investigator Choice Chemotherapy,On Treatment,2026-03-09,False,,2026-03-20,2026-03-23,2026-03-30,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00240,MOCK-TROPION-B01,GBR-025,United Kingdom,Dato-DXd,Follow-up,2026-01-16,False,,2026-01-26,2026-01-27,2026-02-03,2026-04-07,False,,65-74,Female,mock_subjects
+SUBJ-00241,MOCK-TROPION-B01,GBR-025,United Kingdom,Investigator Choice Chemotherapy,Discontinued,2026-03-19,False,,2026-04-02,2026-04-04,2026-04-10,2026-06-01,True,Disease progression,55-64,Female,mock_subjects
+SUBJ-00242,MOCK-TROPION-B01,GBR-025,United Kingdom,,Screen Failed,2026-02-27,True,Prior therapy exclusion,,,,,False,,45-54,Female,mock_subjects
+SUBJ-00243,MOCK-TROPION-B01,GBR-025,United Kingdom,Investigator Choice Chemotherapy,On Treatment,2026-01-24,False,,2026-02-03,2026-02-04,2026-02-05,2026-05-28,False,,65-74,Female,mock_subjects
+SUBJ-00244,MOCK-TROPION-B01,GBR-026,United Kingdom,Dato-DXd,On Treatment,2025-11-14,False,,2025-11-22,2025-11-22,2025-11-26,2026-04-15,False,,55-64,Female,mock_subjects
+SUBJ-00245,MOCK-TROPION-B01,GBR-026,United Kingdom,Investigator Choice Chemotherapy,On Treatment,2025-12-05,False,,2025-12-12,2025-12-12,2025-12-19,2026-01-30,False,,75+,Female,mock_subjects
+SUBJ-00246,MOCK-TROPION-B01,GBR-026,United Kingdom,Dato-DXd,On Treatment,2025-10-30,False,,2025-11-06,2025-11-07,2025-11-07,2025-12-19,False,,18-44,Female,mock_subjects
+SUBJ-00247,MOCK-TROPION-B01,GBR-026,United Kingdom,Investigator Choice Chemotherapy,Follow-up,2026-03-09,False,,2026-03-23,2026-03-24,2026-03-28,2026-05-09,False,,55-64,Female,mock_subjects
+SUBJ-00248,MOCK-TROPION-B01,GBR-026,United Kingdom,Investigator Choice Chemotherapy,On Treatment,2026-04-22,False,,2026-04-28,2026-04-28,2026-05-03,2026-05-24,False,,65-74,Female,mock_subjects
+SUBJ-00249,MOCK-TROPION-B01,GBR-026,United Kingdom,Investigator Choice Chemotherapy,Follow-up,2026-02-01,False,,2026-02-04,2026-02-07,2026-02-07,2026-05-30,False,,75+,Female,mock_subjects
+SUBJ-00250,MOCK-TROPION-B01,GBR-026,United Kingdom,Dato-DXd,On Treatment,2026-04-04,False,,2026-04-12,2026-04-12,2026-04-12,2026-06-01,False,,65-74,Male,mock_subjects
+SUBJ-00251,MOCK-TROPION-B01,GBR-026,United Kingdom,Investigator Choice Chemotherapy,On Treatment,2026-02-21,False,,2026-03-04,2026-03-07,2026-03-07,2026-05-09,False,,45-54,Female,mock_subjects
+SUBJ-00252,MOCK-TROPION-B01,GBR-026,United Kingdom,Investigator Choice Chemotherapy,On Treatment,2026-02-17,False,,2026-02-20,2026-02-20,2026-02-27,2026-05-01,False,,65-74,Female,mock_subjects
+SUBJ-00253,MOCK-TROPION-B01,GBR-026,United Kingdom,Dato-DXd,On Treatment,2026-01-20,False,,2026-01-27,2026-01-28,2026-02-03,2026-04-28,False,,75+,Female,mock_subjects
+SUBJ-00254,MOCK-TROPION-B01,POL-027,Poland,Investigator Choice Chemotherapy,On Treatment,2026-04-30,False,,2026-05-08,2026-05-10,2026-05-17,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00255,MOCK-TROPION-B01,POL-027,Poland,Investigator Choice Chemotherapy,On Treatment,2026-04-28,False,,2026-05-08,2026-05-09,2026-05-09,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00256,MOCK-TROPION-B01,POL-027,Poland,Dato-DXd,Discontinued,2026-02-23,False,,2026-03-06,2026-03-06,2026-03-13,2026-04-03,True,Adverse event,55-64,Female,mock_subjects
+SUBJ-00257,MOCK-TROPION-B01,POL-027,Poland,Investigator Choice Chemotherapy,On Treatment,2026-03-07,False,,2026-03-19,2026-03-22,2026-03-29,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00258,MOCK-TROPION-B01,POL-027,Poland,Investigator Choice Chemotherapy,On Treatment,2026-04-26,False,,2026-05-06,2026-05-09,2026-05-11,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00259,MOCK-TROPION-B01,POL-027,Poland,Investigator Choice Chemotherapy,On Treatment,2025-10-13,False,,2025-10-24,2025-10-26,2025-10-29,2026-01-21,False,,45-54,Female,mock_subjects
+SUBJ-00260,MOCK-TROPION-B01,POL-027,Poland,Dato-DXd,On Treatment,2026-04-27,False,,2026-05-01,2026-05-02,2026-05-08,2026-05-29,False,,55-64,Female,mock_subjects
+SUBJ-00261,MOCK-TROPION-B01,POL-027,Poland,Dato-DXd,Follow-up,2025-11-11,False,,2025-11-15,2025-11-18,2025-11-19,2026-01-21,False,,55-64,Female,mock_subjects
+SUBJ-00262,MOCK-TROPION-B01,POL-027,Poland,Dato-DXd,Follow-up,2026-03-22,False,,2026-03-24,2026-03-25,2026-03-31,2026-04-21,False,,55-64,Female,mock_subjects
+SUBJ-00263,MOCK-TROPION-B01,POL-027,Poland,Investigator Choice Chemotherapy,Follow-up,2025-11-24,False,,2025-12-05,2025-12-06,2025-12-08,2025-12-29,False,,18-44,Female,mock_subjects
+SUBJ-00264,MOCK-TROPION-B01,POL-027,Poland,,Screen Failed,2025-11-23,True,No measurable disease,,,,,False,,55-64,Female,mock_subjects
+SUBJ-00265,MOCK-TROPION-B01,POL-028,Poland,Dato-DXd,Follow-up,2025-10-28,False,,2025-11-06,2025-11-06,2025-11-12,2025-12-03,False,,75+,Female,mock_subjects
+SUBJ-00266,MOCK-TROPION-B01,POL-028,Poland,Dato-DXd,Follow-up,2026-03-01,False,,2026-03-14,2026-03-17,2026-03-21,2026-04-11,False,,75+,Female,mock_subjects
+SUBJ-00267,MOCK-TROPION-B01,POL-028,Poland,Investigator Choice Chemotherapy,Discontinued,2026-04-09,False,,2026-04-18,2026-04-20,2026-04-27,2026-06-01,True,Withdrawal by participant,55-64,Female,mock_subjects
+SUBJ-00268,MOCK-TROPION-B01,POL-028,Poland,,Screen Failed,2026-01-02,True,ECOG score not eligible,,,,,False,,45-54,Female,mock_subjects
+SUBJ-00269,MOCK-TROPION-B01,POL-028,Poland,Investigator Choice Chemotherapy,On Treatment,2025-10-27,False,,2025-11-09,2025-11-12,2025-11-14,2026-04-03,False,,55-64,Female,mock_subjects
+SUBJ-00270,MOCK-TROPION-B01,POL-028,Poland,Investigator Choice Chemotherapy,Follow-up,2026-03-26,False,,2026-04-01,2026-04-01,2026-04-01,2026-05-13,False,,55-64,Female,mock_subjects
+SUBJ-00271,MOCK-TROPION-B01,POL-028,Poland,,Screen Failed,2026-01-03,True,Eligibility labs out of range,,,,,False,,75+,Female,mock_subjects
+SUBJ-00272,MOCK-TROPION-B01,POL-028,Poland,Dato-DXd,On Treatment,2025-09-25,False,,2025-09-28,2025-09-29,2025-10-04,2025-10-25,False,,55-64,Female,mock_subjects
+SUBJ-00273,MOCK-TROPION-B01,POL-028,Poland,Dato-DXd,Follow-up,2026-03-31,False,,2026-04-03,2026-04-06,2026-04-10,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00274,MOCK-TROPION-B01,POL-028,Poland,,Screen Failed,2026-02-19,True,No measurable disease,,,,,False,,65-74,Female,mock_subjects
+SUBJ-00275,MOCK-TROPION-B01,POL-028,Poland,Investigator Choice Chemotherapy,Follow-up,2025-11-12,False,,2025-11-14,2025-11-15,2025-11-18,2026-01-20,False,,45-54,Female,mock_subjects
+SUBJ-00276,MOCK-TROPION-B01,BRA-029,Brazil,Investigator Choice Chemotherapy,Follow-up,2026-03-07,False,,2026-03-13,2026-03-13,2026-03-20,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00277,MOCK-TROPION-B01,BRA-029,Brazil,,Screen Failed,2026-03-30,True,Eligibility labs out of range,,,,,False,,65-74,Female,mock_subjects
+SUBJ-00278,MOCK-TROPION-B01,BRA-029,Brazil,Investigator Choice Chemotherapy,On Treatment,2026-04-16,False,,2026-04-25,2026-04-27,2026-05-01,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00279,MOCK-TROPION-B01,BRA-029,Brazil,Dato-DXd,On Treatment,2026-05-16,False,,2026-05-26,2026-05-27,2026-05-28,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00280,MOCK-TROPION-B01,BRA-029,Brazil,,Screen Failed,2025-12-08,True,Prior therapy exclusion,,,,,False,,75+,Female,mock_subjects
+SUBJ-00281,MOCK-TROPION-B01,BRA-029,Brazil,Dato-DXd,On Treatment,2026-02-08,False,,2026-02-21,2026-02-24,2026-02-28,2026-05-23,False,,18-44,Female,mock_subjects
+SUBJ-00282,MOCK-TROPION-B01,BRA-029,Brazil,Dato-DXd,On Treatment,2026-03-09,False,,2026-03-15,2026-03-15,2026-03-21,2026-04-11,False,,18-44,Female,mock_subjects
+SUBJ-00283,MOCK-TROPION-B01,BRA-029,Brazil,Investigator Choice Chemotherapy,On Treatment,2026-04-26,False,,2026-05-04,2026-05-05,2026-05-11,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00284,MOCK-TROPION-B01,BRA-029,Brazil,Investigator Choice Chemotherapy,Discontinued,2026-04-11,False,,2026-04-19,2026-04-19,2026-04-26,2026-06-01,True,Disease progression,45-54,Female,mock_subjects
+SUBJ-00285,MOCK-TROPION-B01,BRA-029,Brazil,,Screen Failed,2026-04-03,True,Eligibility labs out of range,,,,,False,,65-74,Female,mock_subjects
+SUBJ-00286,MOCK-TROPION-B01,BRA-030,Brazil,,Screen Failed,2026-02-04,True,Eligibility labs out of range,,,,,False,,55-64,Female,mock_subjects
+SUBJ-00287,MOCK-TROPION-B01,BRA-030,Brazil,Dato-DXd,On Treatment,2026-05-21,False,,2026-05-29,2026-05-30,2026-06-02,2026-05-26,False,,75+,Female,mock_subjects
+SUBJ-00288,MOCK-TROPION-B01,BRA-030,Brazil,Dato-DXd,Follow-up,2026-02-01,False,,2026-02-10,2026-02-11,2026-02-14,2026-04-18,False,,75+,Female,mock_subjects
+SUBJ-00289,MOCK-TROPION-B01,BRA-030,Brazil,Investigator Choice Chemotherapy,Follow-up,2026-02-14,False,,2026-02-25,2026-02-25,2026-03-02,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00290,MOCK-TROPION-B01,BRA-030,Brazil,Dato-DXd,Follow-up,2026-01-11,False,,2026-01-24,2026-01-26,2026-01-27,2026-02-17,False,,65-74,Female,mock_subjects
+SUBJ-00291,MOCK-TROPION-B01,BRA-030,Brazil,Investigator Choice Chemotherapy,Discontinued,2026-05-15,False,,2026-05-18,2026-05-18,2026-05-18,2026-06-01,True,Withdrawal by participant,75+,Female,mock_subjects
+SUBJ-00292,MOCK-TROPION-B01,BRA-030,Brazil,Dato-DXd,On Treatment,2026-05-10,False,,2026-05-15,2026-05-15,2026-05-18,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00293,MOCK-TROPION-B01,BRA-030,Brazil,,Screen Failed,2026-05-06,True,Eligibility labs out of range,,,,,False,,18-44,Female,mock_subjects
+SUBJ-00294,MOCK-TROPION-B01,BRA-030,Brazil,Investigator Choice Chemotherapy,On Treatment,2026-03-07,False,,2026-03-18,2026-03-19,2026-03-20,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00295,MOCK-TROPION-B01,BRA-030,Brazil,Investigator Choice Chemotherapy,On Treatment,2026-05-10,False,,2026-05-18,2026-05-18,2026-05-21,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00296,MOCK-TROPION-B01,BRA-031,Brazil,Dato-DXd,Follow-up,2025-11-01,False,,2025-11-14,2025-11-14,2025-11-15,2025-12-06,False,,45-54,Female,mock_subjects
+SUBJ-00297,MOCK-TROPION-B01,BRA-031,Brazil,,Screen Failed,2025-11-11,True,ECOG score not eligible,,,,,False,,45-54,Female,mock_subjects
+SUBJ-00298,MOCK-TROPION-B01,BRA-031,Brazil,Investigator Choice Chemotherapy,Follow-up,2025-11-16,False,,2025-11-26,2025-11-27,2025-12-02,2026-03-24,False,,55-64,Female,mock_subjects
+SUBJ-00299,MOCK-TROPION-B01,BRA-031,Brazil,Investigator Choice Chemotherapy,On Treatment,2026-01-31,False,,2026-02-12,2026-02-14,2026-02-20,2026-03-13,False,,75+,Female,mock_subjects
+SUBJ-00300,MOCK-TROPION-B01,BRA-031,Brazil,Investigator Choice Chemotherapy,Follow-up,2026-01-13,False,,2026-01-20,2026-01-22,2026-01-28,2026-03-11,False,,55-64,Female,mock_subjects
+SUBJ-00301,MOCK-TROPION-B01,BRA-031,Brazil,Dato-DXd,On Treatment,2025-12-28,False,,2026-01-06,2026-01-08,2026-01-13,2026-02-24,False,,18-44,Female,mock_subjects
+SUBJ-00302,MOCK-TROPION-B01,BRA-031,Brazil,Investigator Choice Chemotherapy,Follow-up,2026-03-03,False,,2026-03-13,2026-03-14,2026-03-15,2026-04-26,False,,18-44,Female,mock_subjects
+SUBJ-00303,MOCK-TROPION-B01,BRA-031,Brazil,,Screen Failed,2025-11-15,True,No measurable disease,,,,,False,,75+,Female,mock_subjects
+SUBJ-00304,MOCK-TROPION-B01,BRA-031,Brazil,,Screen Failed,2025-11-23,True,No measurable disease,,,,,False,,55-64,Female,mock_subjects
+SUBJ-00305,MOCK-TROPION-B01,BRA-031,Brazil,Investigator Choice Chemotherapy,Follow-up,2026-01-01,False,,2026-01-07,2026-01-08,2026-01-12,2026-05-04,False,,18-44,Female,mock_subjects
+SUBJ-00306,MOCK-TROPION-B01,ARG-032,Argentina,Investigator Choice Chemotherapy,Follow-up,2025-10-30,False,,2025-11-08,2025-11-10,2025-11-15,2026-02-07,False,,45-54,Female,mock_subjects
+SUBJ-00307,MOCK-TROPION-B01,ARG-032,Argentina,,Screen Failed,2025-10-30,True,Prior therapy exclusion,,,,,False,,75+,Female,mock_subjects
+SUBJ-00308,MOCK-TROPION-B01,ARG-032,Argentina,Investigator Choice Chemotherapy,Follow-up,2025-11-29,False,,2025-12-06,2025-12-07,2025-12-10,2026-02-11,False,,18-44,Female,mock_subjects
+SUBJ-00309,MOCK-TROPION-B01,ARG-032,Argentina,Investigator Choice Chemotherapy,On Treatment,2026-04-10,False,,2026-04-23,2026-04-26,2026-05-02,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00310,MOCK-TROPION-B01,ARG-032,Argentina,Investigator Choice Chemotherapy,On Treatment,2026-01-01,False,,2026-01-07,2026-01-07,2026-01-08,2026-01-29,False,,18-44,Female,mock_subjects
+SUBJ-00311,MOCK-TROPION-B01,ARG-032,Argentina,Dato-DXd,Follow-up,2025-12-21,False,,2025-12-27,2025-12-28,2025-12-31,2026-03-25,False,,45-54,Female,mock_subjects
+SUBJ-00312,MOCK-TROPION-B01,ARG-032,Argentina,Investigator Choice Chemotherapy,Follow-up,2025-12-22,False,,2026-01-05,2026-01-06,2026-01-08,2026-04-30,False,,18-44,Female,mock_subjects
+SUBJ-00313,MOCK-TROPION-B01,ARG-032,Argentina,Dato-DXd,Follow-up,2026-02-03,False,,2026-02-12,2026-02-14,2026-02-20,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00314,MOCK-TROPION-B01,ARG-032,Argentina,Dato-DXd,On Treatment,2026-02-27,False,,2026-03-11,2026-03-13,2026-03-16,2026-05-18,False,,55-64,Female,mock_subjects
+SUBJ-00315,MOCK-TROPION-B01,ARG-032,Argentina,,Screen Failed,2025-10-24,True,Eligibility labs out of range,,,,,False,,45-54,Female,mock_subjects
+SUBJ-00316,MOCK-TROPION-B01,ARG-032,Argentina,Investigator Choice Chemotherapy,Follow-up,2025-11-13,False,,2025-11-16,2025-11-17,2025-11-20,2025-12-11,False,,75+,Female,mock_subjects
+SUBJ-00317,MOCK-TROPION-B01,ARG-033,Argentina,Investigator Choice Chemotherapy,On Treatment,2026-02-11,False,,2026-02-18,2026-02-20,2026-02-23,2026-06-01,False,,45-54,Female,mock_subjects
+SUBJ-00318,MOCK-TROPION-B01,ARG-033,Argentina,Investigator Choice Chemotherapy,On Treatment,2025-12-12,False,,2025-12-22,2025-12-24,2025-12-31,2026-02-11,False,,75+,Female,mock_subjects
+SUBJ-00319,MOCK-TROPION-B01,ARG-033,Argentina,,Screen Failed,2026-03-27,True,No measurable disease,,,,,False,,75+,Female,mock_subjects
+SUBJ-00320,MOCK-TROPION-B01,ARG-033,Argentina,Dato-DXd,Follow-up,2026-02-02,False,,2026-02-13,2026-02-16,2026-02-23,2026-03-16,False,,75+,Female,mock_subjects
+SUBJ-00321,MOCK-TROPION-B01,ARG-033,Argentina,Investigator Choice Chemotherapy,On Treatment,2026-01-10,False,,2026-01-12,2026-01-15,2026-01-21,2026-02-11,False,,45-54,Female,mock_subjects
+SUBJ-00322,MOCK-TROPION-B01,ARG-033,Argentina,Investigator Choice Chemotherapy,Discontinued,2026-04-20,False,,2026-04-29,2026-04-30,2026-05-05,2026-06-01,True,Investigator decision,75+,Female,mock_subjects
+SUBJ-00323,MOCK-TROPION-B01,ARG-033,Argentina,Investigator Choice Chemotherapy,Follow-up,2026-03-29,False,,2026-04-07,2026-04-08,2026-04-11,2026-05-23,False,,55-64,Female,mock_subjects
+SUBJ-00324,MOCK-TROPION-B01,ARG-033,Argentina,Investigator Choice Chemotherapy,Follow-up,2026-03-04,False,,2026-03-16,2026-03-19,2026-03-24,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00325,MOCK-TROPION-B01,ARG-033,Argentina,Investigator Choice Chemotherapy,On Treatment,2025-12-11,False,,2025-12-19,2025-12-20,2025-12-21,2026-02-22,False,,18-44,Female,mock_subjects
+SUBJ-00326,MOCK-TROPION-B01,ARG-033,Argentina,Dato-DXd,Follow-up,2026-02-14,False,,2026-02-25,2026-02-27,2026-03-01,2026-03-22,False,,75+,Female,mock_subjects
+SUBJ-00327,MOCK-TROPION-B01,ARG-033,Argentina,,Screen Failed,2026-03-15,True,Prior therapy exclusion,,,,,False,,18-44,Female,mock_subjects
+SUBJ-00328,MOCK-TROPION-B01,BEL-034,Belgium,Investigator Choice Chemotherapy,Discontinued,2026-05-01,False,,2026-05-11,2026-05-14,2026-05-16,2026-06-01,True,Lost to follow-up,65-74,Female,mock_subjects
+SUBJ-00329,MOCK-TROPION-B01,BEL-034,Belgium,Investigator Choice Chemotherapy,Follow-up,2025-12-04,False,,2025-12-10,2025-12-10,2025-12-13,2026-03-07,False,,45-54,Female,mock_subjects
+SUBJ-00330,MOCK-TROPION-B01,BEL-034,Belgium,Investigator Choice Chemotherapy,Follow-up,2026-03-03,False,,2026-03-05,2026-03-05,2026-03-09,2026-06-01,False,,18-44,Female,mock_subjects
+SUBJ-00331,MOCK-TROPION-B01,BEL-034,Belgium,Dato-DXd,On Treatment,2026-01-15,False,,2026-01-28,2026-01-31,2026-02-02,2026-04-06,False,,18-44,Female,mock_subjects
+SUBJ-00332,MOCK-TROPION-B01,BEL-034,Belgium,Investigator Choice Chemotherapy,Follow-up,2026-04-17,False,,2026-04-29,2026-04-29,2026-04-30,2026-06-01,False,,55-64,Female,mock_subjects
+SUBJ-00333,MOCK-TROPION-B01,BEL-034,Belgium,Dato-DXd,Follow-up,2025-12-12,False,,2025-12-14,2025-12-15,2025-12-21,2026-01-11,False,,18-44,Female,mock_subjects
+SUBJ-00334,MOCK-TROPION-B01,BEL-034,Belgium,Dato-DXd,Follow-up,2025-11-11,False,,2025-11-17,2025-11-18,2025-11-18,2026-01-20,False,,65-74,Female,mock_subjects
+SUBJ-00335,MOCK-TROPION-B01,BEL-034,Belgium,Investigator Choice Chemotherapy,On Treatment,2026-02-26,False,,2026-03-05,2026-03-07,2026-03-08,2026-06-01,False,,65-74,Female,mock_subjects
+SUBJ-00336,MOCK-TROPION-B01,BEL-035,Belgium,Dato-DXd,Follow-up,2025-11-19,False,,2025-11-22,2025-11-25,2025-11-27,2026-02-19,False,,55-64,Female,mock_subjects
+SUBJ-00337,MOCK-TROPION-B01,BEL-035,Belgium,Investigator Choice Chemotherapy,On Treatment,2025-09-30,False,,2025-10-11,2025-10-14,2025-10-15,2025-11-26,False,,55-64,Female,mock_subjects
+SUBJ-00338,MOCK-TROPION-B01,BEL-035,Belgium,Dato-DXd,On Treatment,2026-03-17,False,,2026-03-29,2026-04-01,2026-04-08,2026-06-01,False,,75+,Female,mock_subjects
+SUBJ-00339,MOCK-TROPION-B01,BEL-035,Belgium,Investigator Choice Chemotherapy,Discontinued,2026-03-06,False,,2026-03-09,2026-03-12,2026-03-15,2026-04-05,True,Withdrawal by participant,65-74,Female,mock_subjects
+SUBJ-00340,MOCK-TROPION-B01,BEL-035,Belgium,Dato-DXd,Discontinued,2025-11-26,False,,2025-11-28,2025-11-29,2025-12-05,2026-04-24,True,Withdrawal by participant,55-64,Female,mock_subjects
+SUBJ-00341,MOCK-TROPION-B01,BEL-035,Belgium,Investigator Choice Chemotherapy,Follow-up,2025-12-07,False,,2025-12-09,2025-12-10,2025-12-13,2026-01-24,False,,65-74,Female,mock_subjects
+SUBJ-00342,MOCK-TROPION-B01,BEL-035,Belgium,Investigator Choice Chemotherapy,Follow-up,2025-11-30,False,,2025-12-09,2025-12-12,2025-12-12,2026-04-03,False,,75+,Female,mock_subjects

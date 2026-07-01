@@ -1,0 +1,35 @@
+{
+  "study_id": "MOCK-TROPION-B01",
+  "public_nct_id": "NCT05104866",
+  "generated_at": "2026-06-01 09:00 Europe/Berlin",
+  "row_counts": {
+    "studies": 1,
+    "sites": 35,
+    "subjects": 342,
+    "visits": 1736,
+    "queries": 420,
+    "enrollment_plan": 96,
+    "deviations": 115,
+    "kpi_definitions": 15,
+    "site_monthly_metrics": 280,
+    "source_reference": 4,
+    "ai_tool_test_cases": 31,
+    "data_dictionary": 137,
+    "column_policy": 208,
+    "site_master_extended": 35,
+    "trial_milestones": 15,
+    "regulatory_milestones": 60,
+    "participant_milestones": 6,
+    "protocol_versions": 3,
+    "study_portfolio": 1,
+    "study_team_assignments": 15,
+    "tmf_milestones": 1
+  },
+  "notes": "Synthetic operational mock data for AI grounding PoC; no real patient/site rows.",
+  "source_urls": {
+    "clinicaltrials": "https://clinicaltrials.gov/study/NCT05104866",
+    "outcomes4me": "https://trials.outcomes4me.com/de/trial/NCT05104866",
+    "ckb": "https://ckb.genomenon.com/clinicalTrial/show?nctId=NCT05104866",
+    "astrazeneca": "https://www.astrazeneca.com/media-centre/press-releases/2024/datopotamab-deruxtecan-final-overall-survival-results-reported-in-patients-with-metastatic-hr-positive-her2-low-or-negative-breast-cancer-in-tropion-breast01-phase-iii-trial.html"
+  }
+}

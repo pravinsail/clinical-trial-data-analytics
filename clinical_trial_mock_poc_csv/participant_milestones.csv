@@ -1,0 +1,7 @@
+study_id,milestone_name,milestone_type,milestone_date,status,data_source
+MOCK-TROPION-B01,First Participant Screened,Screening,2025-09-03,Completed,mock_expanded
+MOCK-TROPION-B01,First Participant First Dose (FPFD),Treatment,2025-09-07,Completed,mock_expanded
+MOCK-TROPION-B01,First Participant First Visit (FPFV),Enrollment,2025-09-03,Completed,mock_expanded
+MOCK-TROPION-B01,Last Participant Screened (to date),Screening,2026-05-29,Ongoing,mock_expanded
+MOCK-TROPION-B01,"Last Participant First Dose (LPFD, projected)",Treatment,,Not Reached,mock_expanded
+MOCK-TROPION-B01,"Last Participant Last Visit (LPLV, projected)",Close-out,,Not Reached,mock_expanded

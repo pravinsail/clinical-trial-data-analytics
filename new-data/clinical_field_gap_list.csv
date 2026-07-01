@@ -1,0 +1,64 @@
+source_field,status,mock_ref,note,action
+CEC Approval Actual,Not available in mock data,,Regulatory/ethics/TMF milestone fields are not represented in the mock tables.,Add a regulatory_milestones table with country/site/study grain and planned/actual dates.
+CEC Approval Planned,Not available in mock data,,Regulatory/ethics/TMF milestone fields are not represented in the mock tables.,Add a regulatory_milestones table with country/site/study grain and planned/actual dates.
+CEC Submission Actual,Not available in mock data,,Regulatory/ethics/TMF milestone fields are not represented in the mock tables.,Add a regulatory_milestones table with country/site/study grain and planned/actual dates.
+CEC Submission Planned,Not available in mock data,,Regulatory/ethics/TMF milestone fields are not represented in the mock tables.,Add a regulatory_milestones table with country/site/study grain and planned/actual dates.
+City,Not available in mock data,,Site detail is limited to country/region/site_number/status/activation dates.,"Extend sites table with city, state, site_name, selected_date, closed_date."
+CRO,Not available in mock data,,Vendor and personnel fields were intentionally excluded from the mock dataset.,Add sponsor_team/site_team/vendor dimension only with synthetic names.
+CRO Name / CRO-Name,Not available in mock data,,Vendor and personnel fields were intentionally excluded from the mock dataset.,Add sponsor_team/site_team/vendor dimension only with synthetic names.
+Current Baseline,Not available in mock data,,Baseline/versioned plan fields are not represented.,"Add baseline_plan_version, baseline_date, original_baseline_date, current_baseline_value fields."
+Enrollment Rate (p/s/m) Current Baseline,Not available in mock data,,Baseline/versioned plan fields are not represented.,"Add baseline_plan_version, baseline_date, original_baseline_date, current_baseline_value fields."
+Final Protocol Approved Actual,Not available in mock data,,Regulatory/ethics/TMF milestone fields are not represented in the mock tables.,Add a regulatory_milestones table with country/site/study grain and planned/actual dates.
+Final TMF transfer Actual Date,Not available in mock data,,Regulatory/ethics/TMF milestone fields are not represented in the mock tables.,Add a regulatory_milestones table with country/site/study grain and planned/actual dates.
+First Site Selected Actual,Not available in mock data,,Site detail is limited to country/region/site_number/status/activation dates.,"Extend sites table with city, state, site_name, selected_date, closed_date."
+First Submission Actual Date,Not available in mock data,,Regulatory/ethics/TMF milestone fields are not represented in the mock tables.,Add a regulatory_milestones table with country/site/study grain and planned/actual dates.
+Investigator Name,Not available in mock data,,Vendor and personnel fields were intentionally excluded from the mock dataset.,Add sponsor_team/site_team/vendor dimension only with synthetic names.
+Key Trial Milestones,Not available in mock data,,No dedicated milestone table exists.,"Add milestone table with milestone_name, planned_date, actual_date, baseline_date, grain."
+Last Participant First Dose Original Baseline Date,Not available in mock data,,Baseline/versioned plan fields are not represented.,"Add baseline_plan_version, baseline_date, original_baseline_date, current_baseline_value fields."
+Last Participant Last Dose Actual Date,Not available in mock data,,No dose/exposure table exists; treatment_start_date only gives first dose proxy.,Add treatment_exposure table with first/last dose dates.
+Lead CTM name,Not available in mock data,,Vendor and personnel fields were intentionally excluded from the mock dataset.,Add sponsor_team/site_team/vendor dimension only with synthetic names.
+Milestone Duration,Not available in mock data,,No dedicated milestone table exists.,"Add milestone table with milestone_name, planned_date, actual_date, baseline_date, grain."
+Milestone Name,Not available in mock data,,No dedicated milestone table exists.,"Add milestone table with milestone_name, planned_date, actual_date, baseline_date, grain."
+Original Baseline,Not available in mock data,,Baseline/versioned plan fields are not represented.,"Add baseline_plan_version, baseline_date, original_baseline_date, current_baseline_value fields."
+Original Baseline Date,Not available in mock data,,Baseline/versioned plan fields are not represented.,"Add baseline_plan_version, baseline_date, original_baseline_date, current_baseline_value fields."
+Participants Screened Planned Total,Not available in mock data,,"The mock has planned enrollment, not planned screening volume.",Add screening_plan table or planned_screened_total field.
+Participants Screened Total Planned,Not available in mock data,,"The mock has planned enrollment, not planned screening volume.",Add screening_plan table or planned_screened_total field.
+Platform,Not available in mock data,,Program/platform/substudy hierarchy is not modeled.,Add program/platform/substudy dimension fields if present in work DB.
+Program,Not available in mock data,,Program/platform/substudy hierarchy is not modeled.,Add program/platform/substudy dimension fields if present in work DB.
+Program Name,Not available in mock data,,Program/platform/substudy hierarchy is not modeled.,Add program/platform/substudy dimension fields if present in work DB.
+Protocol Amendments,Not available in mock data,,Protocol metadata beyond title is not represented.,Add protocol_version_history table.
+Protocol Version,Not available in mock data,,Protocol metadata beyond title is not represented.,Add protocol_version_history table.
+Protocol Version Date,Not available in mock data,,Protocol metadata beyond title is not represented.,Add protocol_version_history table.
+RA Approval Actual,Not available in mock data,,Regulatory/ethics/TMF milestone fields are not represented in the mock tables.,Add a regulatory_milestones table with country/site/study grain and planned/actual dates.
+RA Approval Planned,Not available in mock data,,Regulatory/ethics/TMF milestone fields are not represented in the mock tables.,Add a regulatory_milestones table with country/site/study grain and planned/actual dates.
+RA Submission Actual,Not available in mock data,,Regulatory/ethics/TMF milestone fields are not represented in the mock tables.,Add a regulatory_milestones table with country/site/study grain and planned/actual dates.
+RA Submission Planned,Not available in mock data,,Regulatory/ethics/TMF milestone fields are not represented in the mock tables.,Add a regulatory_milestones table with country/site/study grain and planned/actual dates.
+Screen Failure Rate Current Baseline,Not available in mock data,,Baseline/versioned plan fields are not represented.,"Add baseline_plan_version, baseline_date, original_baseline_date, current_baseline_value fields."
+Screen Failure Rate Planned,Not available in mock data,,No planned/baseline screen failure target exists.,Add planned KPI target table.
+Sequence Number,Not available in mock data,,No sequence/order field exists for milestones or visit schedules beyond visit cycle.,Add sequence_number where needed for milestone order or visit template order.
+Site Activation Date (Original),Not available in mock data,,Original baseline activation date is not modeled separately.,Add original_baseline_activation_date.
+Site Closed Date,Not available in mock data,,Site detail is limited to country/region/site_number/status/activation dates.,"Extend sites table with city, state, site_name, selected_date, closed_date."
+Site Milestones,Not available in mock data,,No dedicated milestone table exists.,"Add milestone table with milestone_name, planned_date, actual_date, baseline_date, grain."
+Site Name,Not available in mock data,,Site detail is limited to country/region/site_number/status/activation dates.,"Extend sites table with city, state, site_name, selected_date, closed_date."
+Site Selected Date,Not available in mock data,,Site detail is limited to country/region/site_number/status/activation dates.,"Extend sites table with city, state, site_name, selected_date, closed_date."
+Site Selection Date,Not available in mock data,,Site detail is limited to country/region/site_number/status/activation dates.,"Extend sites table with city, state, site_name, selected_date, closed_date."
+State,Not available in mock data,,Site detail is limited to country/region/site_number/status/activation dates.,"Extend sites table with city, state, site_name, selected_date, closed_date."
+Substudy,Not available in mock data,,Program/platform/substudy hierarchy is not modeled.,Add program/platform/substudy dimension fields if present in work DB.
+Trial Country Milestones,Not available in mock data,,No dedicated milestone table exists.,"Add milestone table with milestone_name, planned_date, actual_date, baseline_date, grain."
+Actual,Generic / not determinable from field name,,Field name is too generic; grain and metric context are missing.,"Keep only if paired with metric_name, date_type, grain, and source table."
+Actual Date,Generic / not determinable from field name,,Field name is too generic; grain and metric context are missing.,"Keep only if paired with metric_name, date_type, grain, and source table."
+Data Insights,Generic / not determinable from field name,,Field name is too generic; grain and metric context are missing.,"Keep only if paired with metric_name, date_type, grain, and source table."
+Participant,Generic / not determinable from field name,,Field name is too generic; grain and metric context are missing.,"Keep only if paired with metric_name, date_type, grain, and source table."
+Planned Date,Generic / not determinable from field name,,Field name is too generic; grain and metric context are missing.,"Keep only if paired with metric_name, date_type, grain, and source table."
+Planned to Date,Generic / not determinable from field name,,Field name is too generic; grain and metric context are missing.,"Keep only if paired with metric_name, date_type, grain, and source table."
+Site,Generic / not determinable from field name,,Field name is too generic; grain and metric context are missing.,"Keep only if paired with metric_name, date_type, grain, and source table."
+Total planned,Generic / not determinable from field name,,Field name is too generic; grain and metric context are missing.,"Keep only if paired with metric_name, date_type, grain, and source table."
+Trial,Generic / not determinable from field name,,Field name is too generic; grain and metric context are missing.,"Keep only if paired with metric_name, date_type, grain, and source table."
+Metric Name,Partially covered / confirm meaning,kpi_definitions.kpi_name,"Covered for KPI definitions, not for all dashboard metrics.",Map work metrics to kpi_definitions.
+Performing Trials,Partially covered / confirm meaning,studies.study_id/status_public_reference,Only one mock study exists; multi-trial portfolio is not modeled.,Add portfolio-level studies rows for realistic trial-count metrics.
+Site Activation Actual (Phase III),Partially covered / confirm meaning,sites.actual_activation_date + studies.phase,"All mock data is one Phase 3 study, but no separate phase-specific activation table exists.",Confirm whether this is just a phase-filtered version.
+Site Activation Date,Partially covered / confirm meaning,sites.actual_activation_date,"Actual activation date exists, but Original/Stage 2 variants are not modeled.",Clarify whether each suffix is a milestone version or study stage.
+Site Activation Date (Phase III),Partially covered / confirm meaning,sites.actual_activation_date,"Actual activation date exists, but Original/Stage 2 variants are not modeled.",Clarify whether each suffix is a milestone version or study stage.
+Site Activation Date (Stage 2),Partially covered / confirm meaning,sites.actual_activation_date,"Actual activation date exists, but Original/Stage 2 variants are not modeled.",Clarify whether each suffix is a milestone version or study stage.
+Site Metric,Partially covered / confirm meaning,site_monthly_metrics,"Site-level metric table exists, but metric-name/value long format does not.",Consider adding site_metric_long table for flexible AI queries.
+Trial Country Metric,Partially covered / confirm meaning,"enrollment_plan, site_monthly_metrics grouped by country","Country-level metrics exist, but not in generic metric-name/value format.",Create trial_country_metric_long view if needed.

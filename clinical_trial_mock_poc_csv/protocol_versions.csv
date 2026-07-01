@@ -1,0 +1,4 @@
+study_id,version_number,version_date,amendment_number,amendment_date,final_protocol_approved_actual,version_status,data_source
+MOCK-TROPION-B01,v1.0,2025-04-10,0,,2025-05-12,Superseded,mock_expanded
+MOCK-TROPION-B01,v1.1,2025-07-22,1,2025-07-22,,Superseded,mock_expanded
+MOCK-TROPION-B01,v1.2,2025-11-05,2,2025-11-05,,Current,mock_expanded

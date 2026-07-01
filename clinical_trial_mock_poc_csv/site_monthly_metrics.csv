@@ -1,0 +1,281 @@
+study_id,site_id,country,month_start,planned_cumulative_enrollment,actual_cumulative_enrollment,enrollment_gap,open_queries,median_query_age_days,late_visit_rate_pct,screen_failure_rate_pct,protocol_deviation_count,site_risk_status,data_source
+MOCK-TROPION-B01,USA-001,United States,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-001,United States,2025-11-01,2,1,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-001,United States,2025-12-01,3,4,1,1,11,20.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-001,United States,2026-01-01,4,6,2,2,84,20.0,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-001,United States,2026-02-01,6,6,0,1,147,14.3,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-001,United States,2026-03-01,8,7,-1,1,147,0.0,33.3,2,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-001,United States,2026-04-01,9,8,-1,2,79,42.9,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-001,United States,2026-05-01,10,9,-1,1,147,50.0,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-002,United States,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-002,United States,2025-11-01,2,3,1,1,184,12.5,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-002,United States,2025-12-01,3,4,1,1,184,0.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-002,United States,2026-01-01,4,4,0,2,157,0.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-002,United States,2026-02-01,6,6,0,3,130,0.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-002,United States,2026-03-01,8,8,0,4,102,16.7,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-002,United States,2026-04-01,9,8,-1,4,102,16.7,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-002,United States,2026-05-01,10,10,0,8,40,20.0,0.0,3,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-003,United States,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-003,United States,2025-11-01,2,0,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-003,United States,2025-12-01,3,3,0,0,0,0.0,33.3,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-003,United States,2026-01-01,4,3,-1,1,137,0.0,50.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-003,United States,2026-02-01,6,4,-2,1,137,16.7,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-003,United States,2026-03-01,8,5,-3,2,104,14.3,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-003,United States,2026-04-01,9,5,-4,3,71,33.3,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-003,United States,2026-05-01,10,8,-2,7,20,30.0,0.0,2,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-004,United States,2025-10-01,1,1,0,0,0,33.3,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-004,United States,2025-11-01,2,1,-1,1,22,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-004,United States,2025-12-01,3,2,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-004,United States,2026-01-01,4,5,1,0,0,11.1,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-004,United States,2026-02-01,6,7,1,0,0,0.0,0.0,1,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-004,United States,2026-03-01,8,9,1,0,0,23.1,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-004,United States,2026-04-01,9,10,1,1,9,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-004,United States,2026-05-01,10,10,0,4,15,0.0,0.0,1,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-005,United States,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-005,United States,2025-11-01,2,2,0,1,185,33.3,33.3,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-005,United States,2025-12-01,3,3,0,1,185,33.3,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-005,United States,2026-01-01,4,5,1,1,185,11.1,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-005,United States,2026-02-01,6,7,1,1,185,0.0,0.0,2,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-005,United States,2026-03-01,8,7,-1,1,185,33.3,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-005,United States,2026-04-01,9,7,-2,1,185,20.0,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-005,United States,2026-05-01,10,9,-1,3,12,0.0,0.0,1,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-006,United States,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-006,United States,2025-11-01,2,2,0,0,0,40.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-006,United States,2025-12-01,3,2,-1,1,177,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-006,United States,2026-01-01,4,5,1,2,163,10.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-006,United States,2026-02-01,6,7,1,4,128,12.5,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-006,United States,2026-03-01,8,9,1,6,106,30.0,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-006,United States,2026-04-01,9,10,1,5,107,10.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-006,United States,2026-05-01,10,10,0,10,46,11.1,0.0,2,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-007,United States,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-007,United States,2025-11-01,2,0,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-007,United States,2025-12-01,3,2,-1,0,0,25.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-007,United States,2026-01-01,4,2,-2,0,0,25.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-007,United States,2026-02-01,6,3,-3,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-007,United States,2026-03-01,8,4,-4,0,0,0.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-007,United States,2026-04-01,9,7,-2,3,24,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,USA-007,United States,2026-05-01,10,10,0,9,20,12.5,0.0,6,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-008,Canada,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-008,Canada,2025-11-01,2,1,-1,0,0,50.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-008,Canada,2025-12-01,3,2,-1,0,0,14.3,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-008,Canada,2026-01-01,5,4,-1,0,0,57.1,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-008,Canada,2026-02-01,7,4,-3,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-008,Canada,2026-03-01,9,6,-3,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-008,Canada,2026-04-01,10,9,-1,1,14,8.3,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-008,Canada,2026-05-01,11,11,0,6,12,12.5,0.0,4,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-009,Canada,2025-10-01,1,2,1,1,21,20.0,50.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-009,Canada,2025-11-01,2,2,0,0,0,33.3,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-009,Canada,2025-12-01,3,5,2,1,14,20.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-009,Canada,2026-01-01,5,7,2,2,121,10.0,33.3,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-009,Canada,2026-02-01,7,8,1,4,112,22.2,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-009,Canada,2026-03-01,9,8,-1,5,103,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-009,Canada,2026-04-01,10,9,-1,7,91,20.0,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,CAN-009,Canada,2026-05-01,11,9,-2,13,36,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-010,Germany,2025-10-01,1,2,1,0,0,33.3,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-010,Germany,2025-11-01,2,4,2,0,0,14.3,0.0,1,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-010,Germany,2025-12-01,3,4,1,3,165,14.3,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-010,Germany,2026-01-01,4,4,0,3,165,20.0,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-010,Germany,2026-02-01,6,5,-1,4,164,0.0,100.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-010,Germany,2026-03-01,8,7,-1,6,128,11.1,25.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-010,Germany,2026-04-01,9,8,-1,7,93,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-010,Germany,2026-05-01,10,8,-2,10,89,25.0,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-011,Germany,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-011,Germany,2025-11-01,2,0,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-011,Germany,2025-12-01,3,1,-2,0,0,33.3,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-011,Germany,2026-01-01,4,2,-2,0,0,25.0,50.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-011,Germany,2026-02-01,6,3,-3,0,0,20.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-011,Germany,2026-03-01,8,3,-5,1,11,0.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-011,Germany,2026-04-01,9,7,-2,2,15,16.7,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-011,Germany,2026-05-01,10,9,-1,10,18,11.1,0.0,3,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-012,Germany,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-012,Germany,2025-11-01,2,0,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-012,Germany,2025-12-01,3,0,-3,1,26,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-012,Germany,2026-01-01,4,4,0,0,0,30.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-012,Germany,2026-02-01,6,5,-1,0,0,25.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-012,Germany,2026-03-01,8,6,-2,0,0,16.7,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-012,Germany,2026-04-01,9,8,-1,1,32,20.0,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,DEU-012,Germany,2026-05-01,10,10,0,9,17,25.0,0.0,2,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-013,France,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-013,France,2025-11-01,2,0,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-013,France,2025-12-01,3,2,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-013,France,2026-01-01,4,3,-1,0,0,16.7,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-013,France,2026-02-01,6,4,-2,1,13,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-013,France,2026-03-01,8,6,-2,0,0,44.4,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-013,France,2026-04-01,9,6,-3,4,34,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-013,France,2026-05-01,10,10,0,10,29,18.2,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-014,France,2025-10-01,1,1,0,0,0,50.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-014,France,2025-11-01,2,2,0,0,0,25.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-014,France,2025-12-01,3,2,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-014,France,2026-01-01,4,4,0,0,0,25.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-014,France,2026-02-01,6,5,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-014,France,2026-03-01,7,9,2,0,0,23.1,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-014,France,2026-04-01,8,9,1,0,0,11.1,0.0,1,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-014,France,2026-05-01,9,9,0,3,11,0.0,0.0,2,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-015,France,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-015,France,2025-11-01,2,0,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-015,France,2025-12-01,3,1,-2,0,0,0.0,0.0,1,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-015,France,2026-01-01,4,2,-2,0,0,25.0,50.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-015,France,2026-02-01,6,3,-3,1,25,20.0,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-015,France,2026-03-01,7,4,-3,1,62,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-015,France,2026-04-01,8,5,-3,2,44,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,FRA-015,France,2026-05-01,9,8,-1,7,18,25.0,0.0,2,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-016,Spain,2025-10-01,1,2,1,0,0,40.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-016,Spain,2025-11-01,2,3,1,0,0,20.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-016,Spain,2025-12-01,3,4,1,0,0,14.3,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-016,Spain,2026-01-01,4,4,0,2,74,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-016,Spain,2026-02-01,6,5,-1,1,140,0.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-016,Spain,2026-03-01,8,5,-3,1,140,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-016,Spain,2026-04-01,9,9,0,2,99,9.1,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-016,Spain,2026-05-01,10,10,0,8,19,11.1,0.0,3,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-017,Spain,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-017,Spain,2025-11-01,2,1,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-017,Spain,2025-12-01,3,4,1,1,22,12.5,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-017,Spain,2026-01-01,4,5,1,0,0,11.1,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-017,Spain,2026-02-01,6,5,-1,2,10,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-017,Spain,2026-03-01,7,6,-1,1,72,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-017,Spain,2026-04-01,8,7,-1,2,42,0.0,33.3,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-017,Spain,2026-05-01,9,8,-1,3,16,25.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-018,Spain,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-018,Spain,2025-11-01,2,0,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-018,Spain,2025-12-01,3,0,-3,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-018,Spain,2026-01-01,4,3,-1,0,0,33.3,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-018,Spain,2026-02-01,6,4,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-018,Spain,2026-03-01,7,7,0,4,74,21.4,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-018,Spain,2026-04-01,8,7,-1,4,74,33.3,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,ESP-018,Spain,2026-05-01,9,9,0,9,19,40.0,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-019,Italy,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-019,Italy,2025-11-01,2,2,0,0,0,33.3,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-019,Italy,2025-12-01,3,3,0,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-019,Italy,2026-01-01,4,6,2,0,0,23.1,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-019,Italy,2026-02-01,6,7,1,0,0,11.1,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-019,Italy,2026-03-01,7,7,0,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-019,Italy,2026-04-01,8,7,-1,1,45,0.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-019,Italy,2026-05-01,9,9,0,4,27,0.0,0.0,3,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-020,Italy,2025-10-01,1,1,0,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-020,Italy,2025-11-01,1,2,1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-020,Italy,2025-12-01,2,4,2,1,28,11.1,50.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-020,Italy,2026-01-01,4,6,2,2,65,20.0,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-020,Italy,2026-02-01,5,6,1,2,70,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-020,Italy,2026-03-01,6,6,0,2,106,0.0,100.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-020,Italy,2026-04-01,7,6,-1,2,106,0.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-020,Italy,2026-05-01,8,6,-2,4,49,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-021,Italy,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-021,Italy,2025-11-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-021,Italy,2025-12-01,2,0,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-021,Italy,2026-01-01,4,1,-3,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-021,Italy,2026-02-01,5,3,-2,1,15,22.2,25.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-021,Italy,2026-03-01,6,5,-1,0,0,11.1,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-021,Italy,2026-04-01,7,5,-2,0,0,20.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ITA-021,Italy,2026-05-01,8,6,-2,3,9,0.0,50.0,2,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-022,Netherlands,2025-10-01,1,2,1,0,0,25.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-022,Netherlands,2025-11-01,2,3,1,0,0,16.7,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-022,Netherlands,2025-12-01,3,4,1,0,0,0.0,50.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-022,Netherlands,2026-01-01,4,6,2,1,150,11.1,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-022,Netherlands,2026-02-01,6,8,2,2,127,10.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-022,Netherlands,2026-03-01,7,8,1,2,127,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-022,Netherlands,2026-04-01,8,8,0,2,127,0.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-022,Netherlands,2026-05-01,9,8,-1,2,127,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-023,Netherlands,2025-10-01,1,1,0,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-023,Netherlands,2025-11-01,2,1,-1,1,12,0.0,50.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-023,Netherlands,2025-12-01,3,2,-1,0,0,33.3,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-023,Netherlands,2026-01-01,4,2,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-023,Netherlands,2026-02-01,6,5,-1,0,0,0.0,33.3,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-023,Netherlands,2026-03-01,7,6,-1,0,0,11.1,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-023,Netherlands,2026-04-01,8,6,-2,1,37,16.7,100.0,2,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,NLD-023,Netherlands,2026-05-01,9,6,-3,3,10,0.0,0.0,1,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-024,United Kingdom,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-024,United Kingdom,2025-11-01,2,1,-1,0,0,33.3,50.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-024,United Kingdom,2025-12-01,3,1,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-024,United Kingdom,2026-01-01,5,2,-3,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-024,United Kingdom,2026-02-01,7,3,-4,0,0,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-024,United Kingdom,2026-03-01,9,5,-4,2,54,14.3,50.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-024,United Kingdom,2026-04-01,10,8,-2,2,48,7.7,0.0,2,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-024,United Kingdom,2026-05-01,11,9,-2,6,11,20.0,0.0,3,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-025,United Kingdom,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-025,United Kingdom,2025-11-01,2,0,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-025,United Kingdom,2025-12-01,3,0,-3,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-025,United Kingdom,2026-01-01,5,3,-2,2,19,16.7,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-025,United Kingdom,2026-02-01,7,5,-2,1,23,27.3,50.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-025,United Kingdom,2026-03-01,9,7,-2,0,0,10.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-025,United Kingdom,2026-04-01,10,8,-2,2,19,26.7,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-025,United Kingdom,2026-05-01,11,10,-1,6,7,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-026,United Kingdom,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-026,United Kingdom,2025-11-01,2,2,0,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-026,United Kingdom,2025-12-01,3,3,0,0,0,33.3,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-026,United Kingdom,2026-01-01,4,4,0,1,20,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-026,United Kingdom,2026-02-01,6,6,0,1,16,20.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-026,United Kingdom,2026-03-01,8,8,0,1,88,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-026,United Kingdom,2026-04-01,9,10,1,2,65,20.0,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,GBR-026,United Kingdom,2026-05-01,10,10,0,3,42,11.1,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-027,Poland,2025-10-01,1,1,0,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-027,Poland,2025-11-01,2,2,0,1,189,28.6,33.3,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-027,Poland,2025-12-01,3,3,0,1,189,25.0,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-027,Poland,2026-01-01,5,3,-2,1,189,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-027,Poland,2026-02-01,7,3,-4,1,189,0.0,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-027,Poland,2026-03-01,9,6,-3,3,77,14.3,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-027,Poland,2026-04-01,10,6,-4,4,72,0.0,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-027,Poland,2026-05-01,11,10,-1,15,16,50.0,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-028,Poland,2025-10-01,1,1,0,1,242,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-028,Poland,2025-11-01,2,4,2,2,212,22.2,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-028,Poland,2025-12-01,3,4,1,3,183,25.0,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-028,Poland,2026-01-01,5,4,-1,4,159,20.0,100.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-028,Poland,2026-02-01,7,4,-3,4,159,0.0,100.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-028,Poland,2026-03-01,9,5,-4,6,131,20.0,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-028,Poland,2026-04-01,10,8,-2,8,105,12.5,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,POL-028,Poland,2026-05-01,11,8,-3,8,105,20.0,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-029,Brazil,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-029,Brazil,2025-11-01,2,0,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-029,Brazil,2025-12-01,3,0,-3,0,0,0.0,100.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-029,Brazil,2026-01-01,4,0,-4,0,0,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-029,Brazil,2026-02-01,6,1,-5,1,113,50.0,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-029,Brazil,2026-03-01,8,3,-5,1,113,11.1,33.3,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-029,Brazil,2026-04-01,9,5,-4,1,113,12.5,25.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-029,Brazil,2026-05-01,10,7,-3,10,16,30.0,0.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-030,Brazil,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-030,Brazil,2025-11-01,2,0,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-030,Brazil,2025-12-01,3,0,-3,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-030,Brazil,2026-01-01,4,1,-3,0,0,50.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-030,Brazil,2026-02-01,6,3,-3,0,0,14.3,33.3,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-030,Brazil,2026-03-01,8,4,-4,0,0,12.5,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-030,Brazil,2026-04-01,9,4,-5,1,45,0.0,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-030,Brazil,2026-05-01,10,8,-2,11,16,7.7,20.0,4,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-031,Brazil,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-031,Brazil,2025-11-01,2,2,0,0,0,0.0,60.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-031,Brazil,2025-12-01,3,2,-1,0,0,40.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-031,Brazil,2026-01-01,4,5,1,3,135,10.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-031,Brazil,2026-02-01,6,6,0,3,135,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-031,Brazil,2026-03-01,8,7,-1,3,135,14.3,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-031,Brazil,2026-04-01,9,7,-2,5,90,20.0,0.0,0,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,BRA-031,Brazil,2026-05-01,10,7,-3,8,37,0.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-032,Argentina,2025-10-01,1,0,-1,0,0,0.0,66.7,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-032,Argentina,2025-11-01,2,2,0,0,0,50.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-032,Argentina,2025-12-01,3,4,1,0,0,14.3,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-032,Argentina,2026-01-01,5,6,1,0,0,20.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-032,Argentina,2026-02-01,7,7,0,0,0,10.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-032,Argentina,2026-03-01,9,8,-1,1,79,14.3,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-032,Argentina,2026-04-01,10,9,-1,2,47,0.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-032,Argentina,2026-05-01,11,9,-2,5,20,20.0,0.0,3,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-033,Argentina,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-033,Argentina,2025-11-01,2,0,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-033,Argentina,2025-12-01,3,2,-1,0,0,40.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-033,Argentina,2026-01-01,5,3,-2,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-033,Argentina,2026-02-01,7,6,-1,0,0,12.5,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-033,Argentina,2026-03-01,9,7,-2,1,31,6.2,50.0,1,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-033,Argentina,2026-04-01,10,9,-1,1,20,25.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,ARG-033,Argentina,2026-05-01,11,9,-2,5,22,28.6,0.0,6,Red,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-034,Belgium,2025-10-01,1,0,-1,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-034,Belgium,2025-11-01,1,1,0,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-034,Belgium,2025-12-01,2,3,1,0,0,14.3,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-034,Belgium,2026-01-01,4,4,0,0,0,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-034,Belgium,2026-02-01,5,4,-1,2,62,0.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-034,Belgium,2026-03-01,6,6,0,1,111,11.1,0.0,2,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-034,Belgium,2026-04-01,7,7,0,4,26,0.0,0.0,1,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-034,Belgium,2026-05-01,8,8,0,7,21,12.5,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-035,Belgium,2025-10-01,1,1,0,0,0,50.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-035,Belgium,2025-11-01,1,3,2,1,20,20.0,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-035,Belgium,2025-12-01,2,5,3,2,23,20.0,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-035,Belgium,2026-01-01,3,5,2,0,0,0.0,0.0,1,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-035,Belgium,2026-02-01,4,5,1,1,18,0.0,0.0,0,Green,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-035,Belgium,2026-03-01,5,7,2,0,0,16.7,0.0,0,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-035,Belgium,2026-04-01,6,7,1,1,3,33.3,0.0,1,Yellow,mock_site_monthly_metrics
+MOCK-TROPION-B01,BEL-035,Belgium,2026-05-01,7,7,0,2,7,0.0,0.0,0,Green,mock_site_monthly_metrics

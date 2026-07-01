@@ -1,0 +1,36 @@
+study_id,site_id,site_name,city,state,site_selected_date,site_closed_date,data_source
+MOCK-TROPION-B01,USA-001,Medical Center of Houston,Houston,TX,2025-05-08,,mock_expanded
+MOCK-TROPION-B01,USA-002,Boston Academic Medical Center,Boston,MA,2025-07-07,,mock_expanded
+MOCK-TROPION-B01,USA-003,Midwest Oncology Institute,Chicago,IL,2025-06-20,,mock_expanded
+MOCK-TROPION-B01,USA-004,Manhattan Cancer Research Center,New York,NY,2025-04-08,,mock_expanded
+MOCK-TROPION-B01,USA-005,Pacific Oncology Center,Los Angeles,CA,2025-05-26,,mock_expanded
+MOCK-TROPION-B01,USA-006,Northwest Medical Institute,Seattle,WA,2025-04-19,,mock_expanded
+MOCK-TROPION-B01,USA-007,Philadelphia University Hospital,Philadelphia,PA,2025-06-07,,mock_expanded
+MOCK-TROPION-B01,CAN-008,Toronto General Research Institute,Toronto,,2025-06-27,,mock_expanded
+MOCK-TROPION-B01,CAN-009,British Columbia Cancer Centre,Vancouver,,2025-05-05,,mock_expanded
+MOCK-TROPION-B01,DEU-010,Charité Oncology Department,Berlin,,2025-04-28,,mock_expanded
+MOCK-TROPION-B01,DEU-011,LMU Klinikum – Oncology,Munich,,2025-05-22,,mock_expanded
+MOCK-TROPION-B01,DEU-012,Universitätsklinikum Hamburg-Eppendorf,Hamburg,,2025-07-05,,mock_expanded
+MOCK-TROPION-B01,FRA-013,Institut Curie,Paris,,2025-07-23,,mock_expanded
+MOCK-TROPION-B01,FRA-014,Centre Léon Bérard,Lyon,,2025-04-27,,mock_expanded
+MOCK-TROPION-B01,FRA-015,CHU de la Timone,Marseille,,2025-06-20,,mock_expanded
+MOCK-TROPION-B01,ESP-016,Hospital Universitario La Paz,Madrid,,2025-05-18,,mock_expanded
+MOCK-TROPION-B01,ESP-017,Hospital Vall d'Hebron,Barcelona,,2025-06-20,,mock_expanded
+MOCK-TROPION-B01,ESP-018,Hospital Virgen del Rocío,Seville,,2025-06-08,,mock_expanded
+MOCK-TROPION-B01,ITA-019,Istituto Nazionale Tumori di Milano,Milan,,2025-05-19,,mock_expanded
+MOCK-TROPION-B01,ITA-020,Policlinico Universitario Umberto I,Rome,,2025-05-07,,mock_expanded
+MOCK-TROPION-B01,ITA-021,AO Città della Salute e della Scienza,Turin,,2025-07-03,,mock_expanded
+MOCK-TROPION-B01,NLD-022,Netherlands Cancer Institute,Amsterdam,,2025-04-28,,mock_expanded
+MOCK-TROPION-B01,NLD-023,Erasmus MC Cancer Institute,Rotterdam,,2025-06-07,,mock_expanded
+MOCK-TROPION-B01,GBR-024,Royal Marsden Hospital,London,,2025-05-20,,mock_expanded
+MOCK-TROPION-B01,GBR-025,Christie NHS Foundation Trust,Manchester,,2025-05-31,,mock_expanded
+MOCK-TROPION-B01,GBR-026,Western General Hospital,Edinburgh,,2025-05-22,,mock_expanded
+MOCK-TROPION-B01,POL-027,Maria Skłodowska-Curie National Institute,Warsaw,,2025-06-02,,mock_expanded
+MOCK-TROPION-B01,POL-028,Jagiellonian University Hospital,Kraków,,2025-05-02,,mock_expanded
+MOCK-TROPION-B01,BRA-029,Instituto do Câncer do Estado de SP,São Paulo,,2025-06-06,,mock_expanded
+MOCK-TROPION-B01,BRA-030,Instituto Nacional de Câncer,Rio de Janeiro,,2025-06-10,,mock_expanded
+MOCK-TROPION-B01,BRA-031,Hospital de Base do DF,Brasília,,2025-05-04,,mock_expanded
+MOCK-TROPION-B01,ARG-032,Instituto Alexander Fleming,Buenos Aires,,2025-05-12,,mock_expanded
+MOCK-TROPION-B01,ARG-033,Hospital Privado Centro Médico,Córdoba,,2025-07-12,,mock_expanded
+MOCK-TROPION-B01,BEL-034,Institut Jules Bordet,Brussels,,2025-05-28,,mock_expanded
+MOCK-TROPION-B01,BEL-035,Oncologisch Centrum Antwerpen,Antwerp,,2025-04-26,,mock_expanded

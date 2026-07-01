@@ -1,0 +1,421 @@
+query_id,subject_id_fake,study_id,site_id,country,query_domain,query_text_category,query_status,query_priority,opened_date,closed_date,age_days,aging_bucket,data_source
+QRY-000001,SUBJ-00246,MOCK-TROPION-B01,GBR-026,United Kingdom,Treatment Exposure,Dose amount missing,Open,Low,2026-03-05,,88,>30,mock_queries
+QRY-000002,SUBJ-00083,MOCK-TROPION-B01,CAN-009,Canada,Adverse Event,Severity missing,Open,High,2026-04-01,,61,>30,mock_queries
+QRY-000003,SUBJ-00170,MOCK-TROPION-B01,ESP-018,Spain,Visit Date,Visit outside window,Closed,Medium,2026-03-25,2026-04-13,19,15-30,mock_queries
+QRY-000004,SUBJ-00217,MOCK-TROPION-B01,NLD-023,Netherlands,Concomitant Medication,Stop date before start date,Open,Medium,2026-05-22,,10,8-14,mock_queries
+QRY-000005,SUBJ-00230,MOCK-TROPION-B01,GBR-024,United Kingdom,Tumor Assessment,RECIST field incomplete,Closed,Medium,2026-05-26,2026-05-31,5,0-7,mock_queries
+QRY-000006,SUBJ-00009,MOCK-TROPION-B01,USA-001,United States,Visit Date,Actual visit date missing,Closed,Medium,2025-12-30,2026-01-10,11,8-14,mock_queries
+QRY-000007,SUBJ-00127,MOCK-TROPION-B01,FRA-013,France,Treatment Exposure,Dose amount missing,Closed,High,2026-02-19,2026-03-04,13,8-14,mock_queries
+QRY-000008,SUBJ-00185,MOCK-TROPION-B01,ITA-019,Italy,Treatment Exposure,Dose amount missing,Requires Site Response,Medium,2026-05-23,,9,8-14,mock_queries
+QRY-000009,SUBJ-00153,MOCK-TROPION-B01,ESP-016,Spain,Treatment Exposure,Dose amount missing,Closed,High,2026-01-19,2026-01-21,2,0-7,mock_queries
+QRY-000010,SUBJ-00257,MOCK-TROPION-B01,POL-027,Poland,Demographics,Sex mismatch check,Closed,High,2026-04-29,2026-05-06,7,0-7,mock_queries
+QRY-000011,SUBJ-00314,MOCK-TROPION-B01,ARG-032,Argentina,Tumor Assessment,Assessment date outside window,Closed,Medium,2026-05-07,2026-05-16,9,8-14,mock_queries
+QRY-000012,SUBJ-00161,MOCK-TROPION-B01,ESP-017,Spain,Treatment Exposure,Treatment start date mismatch,Requires Site Response,Low,2026-03-21,,72,>30,mock_queries
+QRY-000013,SUBJ-00278,MOCK-TROPION-B01,BRA-029,Brazil,Visit Date,Actual visit date missing,Requires Site Response,Medium,2026-05-09,,23,15-30,mock_queries
+QRY-000014,SUBJ-00197,MOCK-TROPION-B01,ITA-021,Italy,Eligibility,Eligibility criterion missing,Closed,High,2026-02-11,2026-02-18,7,0-7,mock_queries
+QRY-000015,SUBJ-00283,MOCK-TROPION-B01,BRA-029,Brazil,Treatment Exposure,Treatment start date mismatch,Answered,Medium,2026-05-13,,19,15-30,mock_queries
+QRY-000016,SUBJ-00101,MOCK-TROPION-B01,DEU-010,Germany,Tumor Assessment,Assessment date outside window,Answered,Low,2026-05-06,,26,15-30,mock_queries
+QRY-000017,SUBJ-00089,MOCK-TROPION-B01,CAN-009,Canada,Adverse Event,AE term coding required,Closed,Medium,2026-05-12,2026-06-01,20,15-30,mock_queries
+QRY-000018,SUBJ-00248,MOCK-TROPION-B01,GBR-026,United Kingdom,Tumor Assessment,Assessment date outside window,Requires Site Response,High,2026-05-21,,11,8-14,mock_queries
+QRY-000019,SUBJ-00322,MOCK-TROPION-B01,ARG-033,Argentina,Treatment Exposure,Treatment start date mismatch,Answered,Medium,2026-05-16,,16,15-30,mock_queries
+QRY-000020,SUBJ-00121,MOCK-TROPION-B01,DEU-012,Germany,Concomitant Medication,Stop date before start date,Open,Medium,2026-05-29,,3,0-7,mock_queries
+QRY-000021,SUBJ-00178,MOCK-TROPION-B01,ESP-018,Spain,Concomitant Medication,Medication coding required,Answered,Medium,2026-05-13,,19,15-30,mock_queries
+QRY-000022,SUBJ-00308,MOCK-TROPION-B01,ARG-032,Argentina,Concomitant Medication,Stop date before start date,Answered,High,2026-05-12,,20,15-30,mock_queries
+QRY-000023,SUBJ-00015,MOCK-TROPION-B01,USA-002,United States,Visit Date,Missed visit reason missing,Closed,Medium,2026-02-19,2026-03-05,14,8-14,mock_queries
+QRY-000024,SUBJ-00171,MOCK-TROPION-B01,ESP-018,Spain,Adverse Event,AE term coding required,Open,Medium,2026-03-22,,71,>30,mock_queries
+QRY-000025,SUBJ-00283,MOCK-TROPION-B01,BRA-029,Brazil,Lab,Reference range missing,Open,High,2026-05-16,,16,15-30,mock_queries
+QRY-000026,SUBJ-00332,MOCK-TROPION-B01,BEL-034,Belgium,Adverse Event,Causality missing,Closed,Low,2026-05-03,2026-05-06,3,0-7,mock_queries
+QRY-000027,SUBJ-00329,MOCK-TROPION-B01,BEL-034,Belgium,Tumor Assessment,RECIST field incomplete,Open,Medium,2026-02-10,,111,>30,mock_queries
+QRY-000028,SUBJ-00330,MOCK-TROPION-B01,BEL-034,Belgium,Eligibility,Eligibility criterion missing,Requires Site Response,Medium,2026-05-29,,3,0-7,mock_queries
+QRY-000029,SUBJ-00262,MOCK-TROPION-B01,POL-027,Poland,Adverse Event,AE term coding required,Open,Low,2026-05-16,,16,15-30,mock_queries
+QRY-000030,SUBJ-00136,MOCK-TROPION-B01,FRA-014,France,Tumor Assessment,Scan modality missing,Closed,Medium,2026-05-10,2026-05-25,15,15-30,mock_queries
+QRY-000031,SUBJ-00132,MOCK-TROPION-B01,FRA-013,France,Treatment Exposure,Treatment start date mismatch,Answered,High,2026-05-04,,28,15-30,mock_queries
+QRY-000032,SUBJ-00027,MOCK-TROPION-B01,USA-003,United States,Visit Date,Actual visit date missing,Open,Medium,2026-01-15,,137,>30,mock_queries
+QRY-000033,SUBJ-00287,MOCK-TROPION-B01,BRA-030,Brazil,Concomitant Medication,Stop date before start date,Answered,Low,2026-05-29,,3,0-7,mock_queries
+QRY-000034,SUBJ-00007,MOCK-TROPION-B01,USA-001,United States,Visit Date,Visit outside window,Closed,High,2026-04-26,2026-05-08,12,8-14,mock_queries
+QRY-000035,SUBJ-00018,MOCK-TROPION-B01,USA-002,United States,Demographics,Sex mismatch check,Closed,Medium,2026-05-06,2026-05-15,9,8-14,mock_queries
+QRY-000036,SUBJ-00197,MOCK-TROPION-B01,ITA-021,Italy,Tumor Assessment,Assessment date outside window,Closed,High,2026-02-18,2026-03-05,15,15-30,mock_queries
+QRY-000037,SUBJ-00197,MOCK-TROPION-B01,ITA-021,Italy,Concomitant Medication,Missing start date,Closed,Low,2026-05-22,2026-05-26,4,0-7,mock_queries
+QRY-000038,SUBJ-00091,MOCK-TROPION-B01,CAN-009,Canada,Lab,Reference range missing,Open,Low,2026-02-18,,103,>30,mock_queries
+QRY-000039,SUBJ-00191,MOCK-TROPION-B01,ITA-020,Italy,Tumor Assessment,Scan modality missing,Closed,Low,2026-02-17,2026-03-02,13,8-14,mock_queries
+QRY-000040,SUBJ-00117,MOCK-TROPION-B01,DEU-012,Germany,Eligibility,Eligibility criterion missing,Closed,Medium,2026-03-13,2026-03-16,3,0-7,mock_queries
+QRY-000041,SUBJ-00326,MOCK-TROPION-B01,ARG-033,Argentina,Tumor Assessment,Assessment date outside window,Requires Site Response,Low,2026-05-10,,22,15-30,mock_queries
+QRY-000042,SUBJ-00077,MOCK-TROPION-B01,CAN-008,Canada,Eligibility,Eligibility criterion missing,Closed,Medium,2026-05-05,2026-05-15,10,8-14,mock_queries
+QRY-000043,SUBJ-00049,MOCK-TROPION-B01,USA-005,United States,Tumor Assessment,RECIST field incomplete,Open,Medium,2026-05-29,,3,0-7,mock_queries
+QRY-000044,SUBJ-00158,MOCK-TROPION-B01,ESP-016,Spain,Treatment Exposure,Dose amount missing,Closed,High,2026-04-02,2026-04-05,3,0-7,mock_queries
+QRY-000045,SUBJ-00051,MOCK-TROPION-B01,USA-006,United States,Treatment Exposure,Dose interruption reason missing,Closed,High,2026-03-29,2026-04-15,17,15-30,mock_queries
+QRY-000046,SUBJ-00224,MOCK-TROPION-B01,GBR-024,United Kingdom,Demographics,Sex mismatch check,Closed,Medium,2026-04-14,2026-04-17,3,0-7,mock_queries
+QRY-000047,SUBJ-00190,MOCK-TROPION-B01,ITA-020,Italy,Treatment Exposure,Treatment start date mismatch,Open,High,2026-03-07,,86,>30,mock_queries
+QRY-000048,SUBJ-00020,MOCK-TROPION-B01,USA-002,United States,Lab,Unit missing,Closed,High,2026-05-04,2026-05-15,11,8-14,mock_queries
+QRY-000049,SUBJ-00159,MOCK-TROPION-B01,ESP-016,Spain,Lab,Unit missing,Open,Medium,2026-05-09,,23,15-30,mock_queries
+QRY-000050,SUBJ-00265,MOCK-TROPION-B01,POL-028,Poland,Tumor Assessment,Scan modality missing,Closed,Medium,2026-01-23,2026-01-25,2,0-7,mock_queries
+QRY-000051,SUBJ-00121,MOCK-TROPION-B01,DEU-012,Germany,Visit Date,Visit outside window,Closed,Medium,2026-05-15,2026-05-30,15,15-30,mock_queries
+QRY-000052,SUBJ-00239,MOCK-TROPION-B01,GBR-025,United Kingdom,Tumor Assessment,Scan modality missing,Closed,Medium,2026-04-04,2026-04-15,11,8-14,mock_queries
+QRY-000053,SUBJ-00189,MOCK-TROPION-B01,ITA-020,Italy,Lab,Lab date mismatch,Closed,Medium,2025-12-19,2026-01-16,28,15-30,mock_queries
+QRY-000054,SUBJ-00052,MOCK-TROPION-B01,USA-006,United States,Eligibility,Screen failure reason missing,Open,Medium,2025-12-06,,177,>30,mock_queries
+QRY-000055,SUBJ-00338,MOCK-TROPION-B01,BEL-035,Belgium,Visit Date,Visit outside window,Closed,Medium,2026-05-14,2026-05-26,12,8-14,mock_queries
+QRY-000056,SUBJ-00143,MOCK-TROPION-B01,FRA-015,France,Adverse Event,AE term coding required,Answered,High,2026-03-31,,62,>30,mock_queries
+QRY-000057,SUBJ-00020,MOCK-TROPION-B01,USA-002,United States,Eligibility,Screen failure reason missing,Answered,High,2026-03-19,,74,>30,mock_queries
+QRY-000058,SUBJ-00073,MOCK-TROPION-B01,CAN-008,Canada,Treatment Exposure,Dose interruption reason missing,Open,Critical,2026-05-19,,13,8-14,mock_queries
+QRY-000059,SUBJ-00296,MOCK-TROPION-B01,BRA-031,Brazil,Visit Date,Missed visit reason missing,Closed,Medium,2026-01-20,2026-02-09,20,15-30,mock_queries
+QRY-000060,SUBJ-00080,MOCK-TROPION-B01,CAN-008,Canada,Adverse Event,Severity missing,Requires Site Response,Medium,2026-05-12,,20,15-30,mock_queries
+QRY-000061,SUBJ-00178,MOCK-TROPION-B01,ESP-018,Spain,Concomitant Medication,Stop date before start date,Requires Site Response,Medium,2026-05-17,,15,15-30,mock_queries
+QRY-000062,SUBJ-00116,MOCK-TROPION-B01,DEU-012,Germany,Adverse Event,AE term coding required,Answered,Medium,2026-05-25,,7,0-7,mock_queries
+QRY-000063,SUBJ-00074,MOCK-TROPION-B01,CAN-008,Canada,Visit Date,Missed visit reason missing,Closed,Medium,2026-05-05,2026-05-08,3,0-7,mock_queries
+QRY-000064,SUBJ-00179,MOCK-TROPION-B01,ITA-019,Italy,Visit Date,Visit outside window,Open,High,2026-05-01,,31,>30,mock_queries
+QRY-000065,SUBJ-00111,MOCK-TROPION-B01,DEU-011,Germany,Lab,Lab date mismatch,Requires Site Response,Medium,2026-05-10,,22,15-30,mock_queries
+QRY-000066,SUBJ-00001,MOCK-TROPION-B01,USA-001,United States,Tumor Assessment,RECIST field incomplete,Closed,High,2026-05-08,2026-05-22,14,8-14,mock_queries
+QRY-000067,SUBJ-00201,MOCK-TROPION-B01,ITA-021,Italy,Visit Date,Visit outside window,Answered,Low,2026-05-23,,9,8-14,mock_queries
+QRY-000068,SUBJ-00108,MOCK-TROPION-B01,DEU-011,Germany,Lab,Reference range missing,Open,Critical,2026-05-13,,19,15-30,mock_queries
+QRY-000069,SUBJ-00024,MOCK-TROPION-B01,USA-003,United States,Treatment Exposure,Treatment start date mismatch,Open,Low,2026-03-22,,71,>30,mock_queries
+QRY-000070,SUBJ-00078,MOCK-TROPION-B01,CAN-008,Canada,Tumor Assessment,RECIST field incomplete,Closed,Medium,2025-12-13,2025-12-23,10,8-14,mock_queries
+QRY-000071,SUBJ-00119,MOCK-TROPION-B01,DEU-012,Germany,Demographics,Country/site mismatch,Answered,Low,2026-05-08,,24,15-30,mock_queries
+QRY-000072,SUBJ-00025,MOCK-TROPION-B01,USA-003,United States,Tumor Assessment,RECIST field incomplete,Open,Low,2026-05-22,,10,8-14,mock_queries
+QRY-000073,SUBJ-00270,MOCK-TROPION-B01,POL-028,Poland,Eligibility,Screen failure reason missing,Open,Medium,2026-05-28,,4,0-7,mock_queries
+QRY-000074,SUBJ-00318,MOCK-TROPION-B01,ARG-033,Argentina,Adverse Event,Severity missing,Answered,Medium,2026-05-04,,28,15-30,mock_queries
+QRY-000075,SUBJ-00312,MOCK-TROPION-B01,ARG-032,Argentina,Lab,Reference range missing,Open,Low,2026-05-16,,16,15-30,mock_queries
+QRY-000076,SUBJ-00125,MOCK-TROPION-B01,FRA-013,France,Visit Date,Visit outside window,Open,Low,2026-04-27,,35,>30,mock_queries
+QRY-000077,SUBJ-00301,MOCK-TROPION-B01,BRA-031,Brazil,Demographics,Missing age band,Closed,High,2026-02-20,2026-03-05,13,8-14,mock_queries
+QRY-000078,SUBJ-00051,MOCK-TROPION-B01,USA-006,United States,Tumor Assessment,Scan modality missing,Answered,Low,2026-01-02,,150,>30,mock_queries
+QRY-000079,SUBJ-00188,MOCK-TROPION-B01,ITA-020,Italy,Concomitant Medication,Stop date before start date,Requires Site Response,Low,2026-01-25,,127,>30,mock_queries
+QRY-000080,SUBJ-00009,MOCK-TROPION-B01,USA-001,United States,Eligibility,Screen failure reason missing,Open,Medium,2026-01-05,,147,>30,mock_queries
+QRY-000081,SUBJ-00292,MOCK-TROPION-B01,BRA-030,Brazil,Lab,Lab date mismatch,Open,Low,2026-05-25,,7,0-7,mock_queries
+QRY-000082,SUBJ-00098,MOCK-TROPION-B01,DEU-010,Germany,Demographics,Sex mismatch check,Requires Site Response,Low,2025-12-03,,180,>30,mock_queries
+QRY-000083,SUBJ-00263,MOCK-TROPION-B01,POL-027,Poland,Demographics,Missing age band,Closed,Medium,2025-12-09,2025-12-27,18,15-30,mock_queries
+QRY-000084,SUBJ-00144,MOCK-TROPION-B01,FRA-015,France,Demographics,Country/site mismatch,Open,Medium,2026-05-25,,7,0-7,mock_queries
+QRY-000085,SUBJ-00141,MOCK-TROPION-B01,FRA-014,France,Concomitant Medication,Medication coding required,Closed,Medium,2026-05-02,2026-05-22,20,15-30,mock_queries
+QRY-000086,SUBJ-00314,MOCK-TROPION-B01,ARG-032,Argentina,Eligibility,Eligibility criterion missing,Open,Medium,2026-05-08,,24,15-30,mock_queries
+QRY-000087,SUBJ-00223,MOCK-TROPION-B01,GBR-024,United Kingdom,Lab,Lab date mismatch,Closed,Medium,2026-05-12,2026-05-25,13,8-14,mock_queries
+QRY-000088,SUBJ-00230,MOCK-TROPION-B01,GBR-024,United Kingdom,Adverse Event,Severity missing,Requires Site Response,Medium,2026-05-03,,29,15-30,mock_queries
+QRY-000089,SUBJ-00170,MOCK-TROPION-B01,ESP-018,Spain,Lab,Unit missing,Closed,Low,2026-01-12,2026-01-13,1,0-7,mock_queries
+QRY-000090,SUBJ-00328,MOCK-TROPION-B01,BEL-034,Belgium,Tumor Assessment,RECIST field incomplete,Open,Low,2026-05-20,,12,8-14,mock_queries
+QRY-000091,SUBJ-00199,MOCK-TROPION-B01,ITA-021,Italy,Lab,Unit missing,Open,Low,2026-05-23,,9,8-14,mock_queries
+QRY-000092,SUBJ-00114,MOCK-TROPION-B01,DEU-012,Germany,Lab,Reference range missing,Answered,High,2026-05-15,,17,15-30,mock_queries
+QRY-000093,SUBJ-00210,MOCK-TROPION-B01,NLD-022,Netherlands,Tumor Assessment,Assessment date outside window,Closed,High,2026-05-04,2026-05-29,25,15-30,mock_queries
+QRY-000094,SUBJ-00082,MOCK-TROPION-B01,CAN-009,Canada,Eligibility,Screen failure reason missing,Closed,Medium,2026-05-07,2026-05-25,18,15-30,mock_queries
+QRY-000095,SUBJ-00012,MOCK-TROPION-B01,USA-002,United States,Visit Date,Actual visit date missing,Open,Medium,2026-04-07,,55,>30,mock_queries
+QRY-000096,SUBJ-00041,MOCK-TROPION-B01,USA-005,United States,Tumor Assessment,Assessment date outside window,Closed,Low,2026-02-05,2026-02-22,17,15-30,mock_queries
+QRY-000097,SUBJ-00282,MOCK-TROPION-B01,BRA-029,Brazil,Tumor Assessment,Scan modality missing,Closed,Medium,2026-05-03,2026-05-09,6,0-7,mock_queries
+QRY-000098,SUBJ-00161,MOCK-TROPION-B01,ESP-017,Spain,Tumor Assessment,Assessment date outside window,Closed,High,2026-02-07,2026-02-24,17,15-30,mock_queries
+QRY-000099,SUBJ-00233,MOCK-TROPION-B01,GBR-025,United Kingdom,Concomitant Medication,Stop date before start date,Requires Site Response,Medium,2026-05-25,,7,0-7,mock_queries
+QRY-000100,SUBJ-00258,MOCK-TROPION-B01,POL-027,Poland,Demographics,Country/site mismatch,Open,Low,2026-05-29,,3,0-7,mock_queries
+QRY-000101,SUBJ-00278,MOCK-TROPION-B01,BRA-029,Brazil,Visit Date,Visit outside window,Open,Medium,2026-05-21,,11,8-14,mock_queries
+QRY-000102,SUBJ-00057,MOCK-TROPION-B01,USA-006,United States,Demographics,Country/site mismatch,Closed,Low,2026-05-14,2026-05-19,5,0-7,mock_queries
+QRY-000103,SUBJ-00052,MOCK-TROPION-B01,USA-006,United States,Concomitant Medication,Stop date before start date,Open,High,2026-02-15,,106,>30,mock_queries
+QRY-000104,SUBJ-00031,MOCK-TROPION-B01,USA-004,United States,Eligibility,Baseline disease status incomplete,Closed,High,2026-03-07,2026-03-14,7,0-7,mock_queries
+QRY-000105,SUBJ-00329,MOCK-TROPION-B01,BEL-034,Belgium,Eligibility,Baseline disease status incomplete,Closed,Critical,2026-04-24,2026-05-15,21,15-30,mock_queries
+QRY-000106,SUBJ-00110,MOCK-TROPION-B01,DEU-011,Germany,Concomitant Medication,Missing start date,Answered,Medium,2026-05-28,,4,0-7,mock_queries
+QRY-000107,SUBJ-00338,MOCK-TROPION-B01,BEL-035,Belgium,Visit Date,Actual visit date missing,Open,Medium,2026-05-21,,11,8-14,mock_queries
+QRY-000108,SUBJ-00171,MOCK-TROPION-B01,ESP-018,Spain,Eligibility,Baseline disease status incomplete,Open,High,2026-03-16,,77,>30,mock_queries
+QRY-000109,SUBJ-00186,MOCK-TROPION-B01,ITA-019,Italy,Treatment Exposure,Dose interruption reason missing,Answered,Medium,2026-05-09,,23,15-30,mock_queries
+QRY-000110,SUBJ-00330,MOCK-TROPION-B01,BEL-034,Belgium,Adverse Event,AE term coding required,Requires Site Response,Medium,2026-05-09,,23,15-30,mock_queries
+QRY-000111,SUBJ-00236,MOCK-TROPION-B01,GBR-025,United Kingdom,Lab,Unit missing,Requires Site Response,Medium,2026-04-30,,32,>30,mock_queries
+QRY-000112,SUBJ-00288,MOCK-TROPION-B01,BRA-030,Brazil,Adverse Event,Severity missing,Open,Medium,2026-05-01,,31,>30,mock_queries
+QRY-000113,SUBJ-00246,MOCK-TROPION-B01,GBR-026,United Kingdom,Lab,Unit missing,Answered,High,2026-04-20,,42,>30,mock_queries
+QRY-000114,SUBJ-00132,MOCK-TROPION-B01,FRA-013,France,Demographics,Country/site mismatch,Open,Low,2026-04-30,,32,>30,mock_queries
+QRY-000115,SUBJ-00061,MOCK-TROPION-B01,USA-007,United States,Tumor Assessment,RECIST field incomplete,Closed,Critical,2026-05-19,2026-05-24,5,0-7,mock_queries
+QRY-000116,SUBJ-00340,MOCK-TROPION-B01,BEL-035,Belgium,Lab,Reference range missing,Closed,Low,2026-04-30,2026-05-03,3,0-7,mock_queries
+QRY-000117,SUBJ-00089,MOCK-TROPION-B01,CAN-009,Canada,Treatment Exposure,Dose interruption reason missing,Answered,Medium,2026-05-18,,14,8-14,mock_queries
+QRY-000118,SUBJ-00147,MOCK-TROPION-B01,FRA-015,France,Adverse Event,Causality missing,Closed,Medium,2026-05-08,2026-05-28,20,15-30,mock_queries
+QRY-000119,SUBJ-00272,MOCK-TROPION-B01,POL-028,Poland,Concomitant Medication,Missing start date,Answered,Medium,2025-11-30,,183,>30,mock_queries
+QRY-000120,SUBJ-00106,MOCK-TROPION-B01,DEU-011,Germany,Adverse Event,AE term coding required,Answered,Critical,2026-05-25,,7,0-7,mock_queries
+QRY-000121,SUBJ-00250,MOCK-TROPION-B01,GBR-026,United Kingdom,Treatment Exposure,Dose amount missing,Closed,Medium,2026-05-21,2026-05-27,6,0-7,mock_queries
+QRY-000122,SUBJ-00300,MOCK-TROPION-B01,BRA-031,Brazil,Eligibility,Screen failure reason missing,Answered,Medium,2026-04-21,,41,>30,mock_queries
+QRY-000123,SUBJ-00086,MOCK-TROPION-B01,CAN-009,Canada,Lab,Reference range missing,Answered,High,2026-05-14,,18,15-30,mock_queries
+QRY-000124,SUBJ-00210,MOCK-TROPION-B01,NLD-022,Netherlands,Concomitant Medication,Medication coding required,Closed,Medium,2026-05-09,2026-05-31,22,15-30,mock_queries
+QRY-000125,SUBJ-00040,MOCK-TROPION-B01,USA-004,United States,Tumor Assessment,Assessment date outside window,Open,High,2026-05-01,,31,>30,mock_queries
+QRY-000126,SUBJ-00052,MOCK-TROPION-B01,USA-006,United States,Adverse Event,AE term coding required,Closed,Low,2026-03-10,2026-03-30,20,15-30,mock_queries
+QRY-000127,SUBJ-00020,MOCK-TROPION-B01,USA-002,United States,Tumor Assessment,Assessment date outside window,Closed,Medium,2026-03-30,2026-04-18,19,15-30,mock_queries
+QRY-000128,SUBJ-00146,MOCK-TROPION-B01,FRA-015,France,Demographics,Missing age band,Closed,Critical,2026-04-30,2026-05-27,27,15-30,mock_queries
+QRY-000129,SUBJ-00288,MOCK-TROPION-B01,BRA-030,Brazil,Visit Date,Visit outside window,Closed,Medium,2026-02-07,2026-02-22,15,15-30,mock_queries
+QRY-000130,SUBJ-00134,MOCK-TROPION-B01,FRA-014,France,Visit Date,Actual visit date missing,Closed,Low,2026-03-13,2026-03-21,8,8-14,mock_queries
+QRY-000131,SUBJ-00098,MOCK-TROPION-B01,DEU-010,Germany,Demographics,Country/site mismatch,Open,Low,2025-12-18,,165,>30,mock_queries
+QRY-000132,SUBJ-00102,MOCK-TROPION-B01,DEU-010,Germany,Tumor Assessment,Scan modality missing,Answered,Critical,2026-02-28,,93,>30,mock_queries
+QRY-000133,SUBJ-00149,MOCK-TROPION-B01,FRA-015,France,Eligibility,Eligibility criterion missing,Closed,Medium,2026-05-14,2026-05-28,14,8-14,mock_queries
+QRY-000134,SUBJ-00290,MOCK-TROPION-B01,BRA-030,Brazil,Eligibility,Screen failure reason missing,Requires Site Response,High,2026-04-17,,45,>30,mock_queries
+QRY-000135,SUBJ-00084,MOCK-TROPION-B01,CAN-009,Canada,Demographics,Sex mismatch check,Requires Site Response,High,2026-05-23,,9,8-14,mock_queries
+QRY-000136,SUBJ-00050,MOCK-TROPION-B01,USA-005,United States,Visit Date,Missed visit reason missing,Closed,High,2026-02-17,2026-02-26,9,8-14,mock_queries
+QRY-000137,SUBJ-00018,MOCK-TROPION-B01,USA-002,United States,Adverse Event,Severity missing,Answered,High,2026-05-13,,19,15-30,mock_queries
+QRY-000138,SUBJ-00125,MOCK-TROPION-B01,FRA-013,France,Concomitant Medication,Missing start date,Requires Site Response,Medium,2026-04-22,,40,>30,mock_queries
+QRY-000139,SUBJ-00291,MOCK-TROPION-B01,BRA-030,Brazil,Demographics,Sex mismatch check,Closed,High,2026-05-03,2026-05-05,2,0-7,mock_queries
+QRY-000140,SUBJ-00031,MOCK-TROPION-B01,USA-004,United States,Concomitant Medication,Missing start date,Requires Site Response,Medium,2026-05-26,,6,0-7,mock_queries
+QRY-000141,SUBJ-00269,MOCK-TROPION-B01,POL-028,Poland,Lab,Reference range missing,Closed,High,2025-12-29,2026-01-15,17,15-30,mock_queries
+QRY-000142,SUBJ-00151,MOCK-TROPION-B01,ESP-016,Spain,Treatment Exposure,Dose amount missing,Closed,High,2026-05-12,2026-05-19,7,0-7,mock_queries
+QRY-000143,SUBJ-00320,MOCK-TROPION-B01,ARG-033,Argentina,Eligibility,Baseline disease status incomplete,Closed,Medium,2026-04-19,2026-05-09,20,15-30,mock_queries
+QRY-000144,SUBJ-00118,MOCK-TROPION-B01,DEU-012,Germany,Demographics,Missing age band,Answered,High,2026-05-28,,4,0-7,mock_queries
+QRY-000145,SUBJ-00090,MOCK-TROPION-B01,CAN-009,Canada,Demographics,Country/site mismatch,Closed,Low,2025-12-26,2026-01-09,14,8-14,mock_queries
+QRY-000146,SUBJ-00240,MOCK-TROPION-B01,GBR-025,United Kingdom,Adverse Event,AE term coding required,Closed,Medium,2026-03-23,2026-03-24,1,0-7,mock_queries
+QRY-000147,SUBJ-00222,MOCK-TROPION-B01,GBR-024,United Kingdom,Adverse Event,Severity missing,Open,Medium,2026-05-25,,7,0-7,mock_queries
+QRY-000148,SUBJ-00130,MOCK-TROPION-B01,FRA-013,France,Treatment Exposure,Dose interruption reason missing,Requires Site Response,Medium,2026-05-05,,27,15-30,mock_queries
+QRY-000149,SUBJ-00167,MOCK-TROPION-B01,ESP-017,Spain,Concomitant Medication,Medication coding required,Answered,High,2026-05-16,,16,15-30,mock_queries
+QRY-000150,SUBJ-00160,MOCK-TROPION-B01,ESP-016,Spain,Lab,Unit missing,Closed,Medium,2026-01-26,2026-02-03,8,8-14,mock_queries
+QRY-000151,SUBJ-00102,MOCK-TROPION-B01,DEU-010,Germany,Concomitant Medication,Medication coding required,Closed,Medium,2026-04-02,2026-04-03,1,0-7,mock_queries
+QRY-000152,SUBJ-00269,MOCK-TROPION-B01,POL-028,Poland,Adverse Event,AE term coding required,Requires Site Response,Medium,2026-01-24,,128,>30,mock_queries
+QRY-000153,SUBJ-00075,MOCK-TROPION-B01,CAN-008,Canada,Visit Date,Actual visit date missing,Open,Low,2026-05-26,,6,0-7,mock_queries
+QRY-000154,SUBJ-00048,MOCK-TROPION-B01,USA-005,United States,Treatment Exposure,Dose interruption reason missing,Closed,Medium,2026-05-07,2026-05-19,12,8-14,mock_queries
+QRY-000155,SUBJ-00149,MOCK-TROPION-B01,FRA-015,France,Visit Date,Missed visit reason missing,Open,Medium,2026-05-14,,18,15-30,mock_queries
+QRY-000156,SUBJ-00146,MOCK-TROPION-B01,FRA-015,France,Eligibility,Eligibility criterion missing,Open,High,2026-05-14,,18,15-30,mock_queries
+QRY-000157,SUBJ-00052,MOCK-TROPION-B01,USA-006,United States,Tumor Assessment,Scan modality missing,Requires Site Response,Low,2026-03-27,,66,>30,mock_queries
+QRY-000158,SUBJ-00275,MOCK-TROPION-B01,POL-028,Poland,Concomitant Medication,Stop date before start date,Requires Site Response,Medium,2026-03-18,,75,>30,mock_queries
+QRY-000159,SUBJ-00174,MOCK-TROPION-B01,ESP-018,Spain,Adverse Event,Causality missing,Requires Site Response,Medium,2026-05-26,,6,0-7,mock_queries
+QRY-000160,SUBJ-00253,MOCK-TROPION-B01,GBR-026,United Kingdom,Lab,Lab date mismatch,Closed,Low,2026-05-03,2026-05-17,14,8-14,mock_queries
+QRY-000161,SUBJ-00009,MOCK-TROPION-B01,USA-001,United States,Demographics,Country/site mismatch,Closed,Low,2026-01-21,2026-02-11,21,15-30,mock_queries
+QRY-000162,SUBJ-00230,MOCK-TROPION-B01,GBR-024,United Kingdom,Tumor Assessment,Assessment date outside window,Closed,Medium,2026-05-17,2026-06-01,15,15-30,mock_queries
+QRY-000163,SUBJ-00120,MOCK-TROPION-B01,DEU-012,Germany,Eligibility,Eligibility criterion missing,Closed,Low,2025-12-28,2026-01-23,26,15-30,mock_queries
+QRY-000164,SUBJ-00222,MOCK-TROPION-B01,GBR-024,United Kingdom,Visit Date,Missed visit reason missing,Closed,Low,2026-05-07,2026-05-18,11,8-14,mock_queries
+QRY-000165,SUBJ-00050,MOCK-TROPION-B01,USA-005,United States,Demographics,Country/site mismatch,Answered,High,2025-11-28,,185,>30,mock_queries
+QRY-000166,SUBJ-00184,MOCK-TROPION-B01,ITA-019,Italy,Eligibility,Eligibility criterion missing,Requires Site Response,Medium,2026-04-17,,45,>30,mock_queries
+QRY-000167,SUBJ-00097,MOCK-TROPION-B01,DEU-010,Germany,Tumor Assessment,Assessment date outside window,Requires Site Response,Medium,2026-05-23,,9,8-14,mock_queries
+QRY-000168,SUBJ-00272,MOCK-TROPION-B01,POL-028,Poland,Eligibility,Baseline disease status incomplete,Open,High,2026-03-11,,82,>30,mock_queries
+QRY-000169,SUBJ-00256,MOCK-TROPION-B01,POL-027,Poland,Concomitant Medication,Missing start date,Open,Low,2026-05-13,,19,15-30,mock_queries
+QRY-000170,SUBJ-00054,MOCK-TROPION-B01,USA-006,United States,Visit Date,Visit outside window,Requires Site Response,High,2026-05-25,,7,0-7,mock_queries
+QRY-000171,SUBJ-00298,MOCK-TROPION-B01,BRA-031,Brazil,Lab,Unit missing,Requires Site Response,High,2026-01-07,,145,>30,mock_queries
+QRY-000172,SUBJ-00243,MOCK-TROPION-B01,GBR-025,United Kingdom,Adverse Event,AE term coding required,Closed,Medium,2026-01-30,2026-02-23,24,15-30,mock_queries
+QRY-000173,SUBJ-00113,MOCK-TROPION-B01,DEU-012,Germany,Tumor Assessment,Assessment date outside window,Closed,High,2026-05-07,2026-05-21,14,8-14,mock_queries
+QRY-000174,SUBJ-00075,MOCK-TROPION-B01,CAN-008,Canada,Demographics,Missing age band,Closed,Medium,2026-05-09,2026-05-30,21,15-30,mock_queries
+QRY-000175,SUBJ-00128,MOCK-TROPION-B01,FRA-013,France,Concomitant Medication,Medication coding required,Open,Medium,2026-05-02,,30,15-30,mock_queries
+QRY-000176,SUBJ-00070,MOCK-TROPION-B01,USA-007,United States,Demographics,Sex mismatch check,Closed,High,2026-04-04,2026-04-12,8,8-14,mock_queries
+QRY-000177,SUBJ-00215,MOCK-TROPION-B01,NLD-023,Netherlands,Visit Date,Actual visit date missing,Closed,Medium,2026-05-20,2026-05-29,9,8-14,mock_queries
+QRY-000178,SUBJ-00328,MOCK-TROPION-B01,BEL-034,Belgium,Demographics,Missing age band,Open,Medium,2026-05-11,,21,15-30,mock_queries
+QRY-000179,SUBJ-00063,MOCK-TROPION-B01,USA-007,United States,Eligibility,Eligibility criterion missing,Answered,Medium,2026-05-12,,20,15-30,mock_queries
+QRY-000180,SUBJ-00121,MOCK-TROPION-B01,DEU-012,Germany,Eligibility,Eligibility criterion missing,Open,Low,2026-04-30,,32,>30,mock_queries
+QRY-000181,SUBJ-00090,MOCK-TROPION-B01,CAN-009,Canada,Concomitant Medication,Missing start date,Closed,Medium,2025-10-19,2025-11-09,21,15-30,mock_queries
+QRY-000182,SUBJ-00019,MOCK-TROPION-B01,USA-002,United States,Concomitant Medication,Missing start date,Closed,Low,2026-05-07,2026-05-21,14,8-14,mock_queries
+QRY-000183,SUBJ-00136,MOCK-TROPION-B01,FRA-014,France,Visit Date,Visit outside window,Requires Site Response,Medium,2026-05-09,,23,15-30,mock_queries
+QRY-000184,SUBJ-00260,MOCK-TROPION-B01,POL-027,Poland,Demographics,Sex mismatch check,Requires Site Response,Medium,2026-05-22,,10,8-14,mock_queries
+QRY-000185,SUBJ-00030,MOCK-TROPION-B01,USA-003,United States,Treatment Exposure,Dose amount missing,Requires Site Response,Medium,2026-05-02,,30,15-30,mock_queries
+QRY-000186,SUBJ-00206,MOCK-TROPION-B01,NLD-022,Netherlands,Demographics,Sex mismatch check,Closed,Medium,2026-03-14,2026-03-24,10,8-14,mock_queries
+QRY-000187,SUBJ-00063,MOCK-TROPION-B01,USA-007,United States,Adverse Event,Severity missing,Open,Medium,2026-05-14,,18,15-30,mock_queries
+QRY-000188,SUBJ-00284,MOCK-TROPION-B01,BRA-029,Brazil,Treatment Exposure,Treatment start date mismatch,Requires Site Response,Medium,2026-05-23,,9,8-14,mock_queries
+QRY-000189,SUBJ-00149,MOCK-TROPION-B01,FRA-015,France,Concomitant Medication,Stop date before start date,Answered,Low,2026-05-25,,7,0-7,mock_queries
+QRY-000190,SUBJ-00256,MOCK-TROPION-B01,POL-027,Poland,Treatment Exposure,Dose amount missing,Closed,Medium,2026-05-10,2026-05-13,3,0-7,mock_queries
+QRY-000191,SUBJ-00158,MOCK-TROPION-B01,ESP-016,Spain,Eligibility,Eligibility criterion missing,Open,High,2026-05-17,,15,15-30,mock_queries
+QRY-000192,SUBJ-00195,MOCK-TROPION-B01,ITA-020,Italy,Concomitant Medication,Stop date before start date,Closed,High,2026-01-30,2026-02-02,3,0-7,mock_queries
+QRY-000193,SUBJ-00127,MOCK-TROPION-B01,FRA-013,France,Eligibility,Baseline disease status incomplete,Answered,High,2026-04-29,,33,>30,mock_queries
+QRY-000194,SUBJ-00301,MOCK-TROPION-B01,BRA-031,Brazil,Adverse Event,Severity missing,Requires Site Response,High,2026-03-03,,90,>30,mock_queries
+QRY-000195,SUBJ-00116,MOCK-TROPION-B01,DEU-012,Germany,Treatment Exposure,Dose interruption reason missing,Requires Site Response,High,2026-05-29,,3,0-7,mock_queries
+QRY-000196,SUBJ-00258,MOCK-TROPION-B01,POL-027,Poland,Demographics,Country/site mismatch,Requires Site Response,Low,2026-05-16,,16,15-30,mock_queries
+QRY-000197,SUBJ-00232,MOCK-TROPION-B01,GBR-024,United Kingdom,Adverse Event,AE term coding required,Open,Low,2026-03-02,,91,>30,mock_queries
+QRY-000198,SUBJ-00282,MOCK-TROPION-B01,BRA-029,Brazil,Adverse Event,AE term coding required,Closed,Medium,2026-05-21,2026-05-28,7,0-7,mock_queries
+QRY-000199,SUBJ-00292,MOCK-TROPION-B01,BRA-030,Brazil,Lab,Reference range missing,Open,High,2026-05-09,,23,15-30,mock_queries
+QRY-000200,SUBJ-00165,MOCK-TROPION-B01,ESP-017,Spain,Treatment Exposure,Dose interruption reason missing,Closed,High,2026-04-29,2026-05-11,12,8-14,mock_queries
+QRY-000201,SUBJ-00169,MOCK-TROPION-B01,ESP-017,Spain,Tumor Assessment,Assessment date outside window,Answered,High,2026-05-22,,10,8-14,mock_queries
+QRY-000202,SUBJ-00065,MOCK-TROPION-B01,USA-007,United States,Tumor Assessment,RECIST field incomplete,Closed,Medium,2026-05-09,2026-05-28,19,15-30,mock_queries
+QRY-000203,SUBJ-00300,MOCK-TROPION-B01,BRA-031,Brazil,Lab,Reference range missing,Answered,Medium,2026-04-29,,33,>30,mock_queries
+QRY-000204,SUBJ-00190,MOCK-TROPION-B01,ITA-020,Italy,Lab,Reference range missing,Requires Site Response,Low,2026-05-20,,12,8-14,mock_queries
+QRY-000205,SUBJ-00065,MOCK-TROPION-B01,USA-007,United States,Adverse Event,Severity missing,Requires Site Response,Medium,2026-04-30,,32,>30,mock_queries
+QRY-000206,SUBJ-00256,MOCK-TROPION-B01,POL-027,Poland,Demographics,Sex mismatch check,Closed,Medium,2026-03-11,2026-03-23,12,8-14,mock_queries
+QRY-000207,SUBJ-00080,MOCK-TROPION-B01,CAN-008,Canada,Adverse Event,Causality missing,Closed,Medium,2026-04-26,2026-05-10,14,8-14,mock_queries
+QRY-000208,SUBJ-00265,MOCK-TROPION-B01,POL-028,Poland,Treatment Exposure,Dose interruption reason missing,Open,High,2026-01-17,,135,>30,mock_queries
+QRY-000209,SUBJ-00142,MOCK-TROPION-B01,FRA-015,France,Tumor Assessment,RECIST field incomplete,Closed,Medium,2026-05-20,2026-06-01,12,8-14,mock_queries
+QRY-000210,SUBJ-00174,MOCK-TROPION-B01,ESP-018,Spain,Visit Date,Actual visit date missing,Open,Low,2026-04-12,,50,>30,mock_queries
+QRY-000211,SUBJ-00245,MOCK-TROPION-B01,GBR-026,United Kingdom,Concomitant Medication,Missing start date,Closed,Medium,2026-04-16,2026-04-20,4,0-7,mock_queries
+QRY-000212,SUBJ-00120,MOCK-TROPION-B01,DEU-012,Germany,Lab,Lab date mismatch,Closed,Low,2025-12-23,2025-12-30,7,0-7,mock_queries
+QRY-000213,SUBJ-00175,MOCK-TROPION-B01,ESP-018,Spain,Treatment Exposure,Dose amount missing,Closed,Medium,2026-02-16,2026-02-17,1,0-7,mock_queries
+QRY-000214,SUBJ-00199,MOCK-TROPION-B01,ITA-021,Italy,Eligibility,Screen failure reason missing,Requires Site Response,Medium,2026-05-08,,24,15-30,mock_queries
+QRY-000215,SUBJ-00137,MOCK-TROPION-B01,FRA-014,France,Adverse Event,Causality missing,Open,High,2026-05-28,,4,0-7,mock_queries
+QRY-000216,SUBJ-00207,MOCK-TROPION-B01,NLD-022,Netherlands,Lab,Reference range missing,Open,High,2026-01-02,,150,>30,mock_queries
+QRY-000217,SUBJ-00022,MOCK-TROPION-B01,USA-003,United States,Visit Date,Actual visit date missing,Closed,Low,2026-04-03,2026-05-06,33,>30,mock_queries
+QRY-000218,SUBJ-00134,MOCK-TROPION-B01,FRA-014,France,Lab,Lab date mismatch,Closed,Medium,2026-05-05,2026-05-15,10,8-14,mock_queries
+QRY-000219,SUBJ-00296,MOCK-TROPION-B01,BRA-031,Brazil,Demographics,Country/site mismatch,Closed,Medium,2026-02-02,2026-02-21,19,15-30,mock_queries
+QRY-000220,SUBJ-00108,MOCK-TROPION-B01,DEU-011,Germany,Eligibility,Baseline disease status incomplete,Closed,Medium,2026-03-24,2026-04-04,11,8-14,mock_queries
+QRY-000221,SUBJ-00012,MOCK-TROPION-B01,USA-002,United States,Concomitant Medication,Missing start date,Answered,High,2026-05-06,,26,15-30,mock_queries
+QRY-000222,SUBJ-00056,MOCK-TROPION-B01,USA-006,United States,Adverse Event,AE term coding required,Closed,Low,2026-05-10,2026-05-21,11,8-14,mock_queries
+QRY-000223,SUBJ-00153,MOCK-TROPION-B01,ESP-016,Spain,Demographics,Missing age band,Closed,High,2026-04-15,2026-04-20,5,0-7,mock_queries
+QRY-000224,SUBJ-00011,MOCK-TROPION-B01,USA-002,United States,Lab,Lab date mismatch,Answered,Medium,2026-05-23,,9,8-14,mock_queries
+QRY-000225,SUBJ-00080,MOCK-TROPION-B01,CAN-008,Canada,Concomitant Medication,Medication coding required,Open,Medium,2026-05-21,,11,8-14,mock_queries
+QRY-000226,SUBJ-00299,MOCK-TROPION-B01,BRA-031,Brazil,Eligibility,Eligibility criterion missing,Requires Site Response,Medium,2026-05-05,,27,15-30,mock_queries
+QRY-000227,SUBJ-00133,MOCK-TROPION-B01,FRA-014,France,Demographics,Sex mismatch check,Requires Site Response,Medium,2026-05-21,,11,8-14,mock_queries
+QRY-000228,SUBJ-00092,MOCK-TROPION-B01,CAN-009,Canada,Tumor Assessment,RECIST field incomplete,Requires Site Response,Medium,2026-04-26,,36,>30,mock_queries
+QRY-000229,SUBJ-00011,MOCK-TROPION-B01,USA-002,United States,Eligibility,Baseline disease status incomplete,Answered,Medium,2026-05-23,,9,8-14,mock_queries
+QRY-000230,SUBJ-00332,MOCK-TROPION-B01,BEL-034,Belgium,Lab,Lab date mismatch,Answered,Medium,2026-04-30,,32,>30,mock_queries
+QRY-000231,SUBJ-00118,MOCK-TROPION-B01,DEU-012,Germany,Visit Date,Missed visit reason missing,Requires Site Response,Medium,2026-05-15,,17,15-30,mock_queries
+QRY-000232,SUBJ-00015,MOCK-TROPION-B01,USA-002,United States,Tumor Assessment,Scan modality missing,Open,Medium,2025-11-29,,184,>30,mock_queries
+QRY-000233,SUBJ-00171,MOCK-TROPION-B01,ESP-018,Spain,Eligibility,Baseline disease status incomplete,Closed,Medium,2026-05-06,2026-05-21,15,15-30,mock_queries
+QRY-000234,SUBJ-00294,MOCK-TROPION-B01,BRA-030,Brazil,Lab,Reference range missing,Requires Site Response,High,2026-05-16,,16,15-30,mock_queries
+QRY-000235,SUBJ-00292,MOCK-TROPION-B01,BRA-030,Brazil,Concomitant Medication,Missing start date,Requires Site Response,Medium,2026-05-16,,16,15-30,mock_queries
+QRY-000236,SUBJ-00309,MOCK-TROPION-B01,ARG-032,Argentina,Treatment Exposure,Dose amount missing,Requires Site Response,Low,2026-05-12,,20,15-30,mock_queries
+QRY-000237,SUBJ-00008,MOCK-TROPION-B01,USA-001,United States,Tumor Assessment,Scan modality missing,Closed,Medium,2026-03-03,2026-03-04,1,0-7,mock_queries
+QRY-000238,SUBJ-00232,MOCK-TROPION-B01,GBR-024,United Kingdom,Concomitant Medication,Stop date before start date,Closed,Medium,2026-03-19,2026-03-26,7,0-7,mock_queries
+QRY-000239,SUBJ-00240,MOCK-TROPION-B01,GBR-025,United Kingdom,Treatment Exposure,Treatment start date mismatch,Answered,Medium,2026-05-27,,5,0-7,mock_queries
+QRY-000240,SUBJ-00341,MOCK-TROPION-B01,BEL-035,Belgium,Adverse Event,Severity missing,Closed,Low,2026-01-13,2026-01-22,9,8-14,mock_queries
+QRY-000241,SUBJ-00016,MOCK-TROPION-B01,USA-002,United States,Visit Date,Missed visit reason missing,Open,Medium,2026-01-22,,130,>30,mock_queries
+QRY-000242,SUBJ-00112,MOCK-TROPION-B01,DEU-011,Germany,Concomitant Medication,Missing start date,Closed,Low,2026-05-01,2026-05-20,19,15-30,mock_queries
+QRY-000243,SUBJ-00161,MOCK-TROPION-B01,ESP-017,Spain,Eligibility,Eligibility criterion missing,Closed,High,2025-12-29,2026-01-20,22,15-30,mock_queries
+QRY-000244,SUBJ-00301,MOCK-TROPION-B01,BRA-031,Brazil,Lab,Unit missing,Requires Site Response,Medium,2026-05-27,,5,0-7,mock_queries
+QRY-000245,SUBJ-00084,MOCK-TROPION-B01,CAN-009,Canada,Demographics,Country/site mismatch,Answered,Low,2026-01-30,,122,>30,mock_queries
+QRY-000246,SUBJ-00260,MOCK-TROPION-B01,POL-027,Poland,Tumor Assessment,Assessment date outside window,Open,Medium,2026-05-27,,5,0-7,mock_queries
+QRY-000247,SUBJ-00107,MOCK-TROPION-B01,DEU-011,Germany,Treatment Exposure,Dose interruption reason missing,Answered,Low,2026-05-25,,7,0-7,mock_queries
+QRY-000248,SUBJ-00024,MOCK-TROPION-B01,USA-003,United States,Visit Date,Actual visit date missing,Closed,Medium,2026-02-05,2026-02-18,13,8-14,mock_queries
+QRY-000249,SUBJ-00083,MOCK-TROPION-B01,CAN-009,Canada,Visit Date,Actual visit date missing,Requires Site Response,Medium,2026-05-15,,17,15-30,mock_queries
+QRY-000250,SUBJ-00158,MOCK-TROPION-B01,ESP-016,Spain,Tumor Assessment,Scan modality missing,Answered,Medium,2026-05-17,,15,15-30,mock_queries
+QRY-000251,SUBJ-00214,MOCK-TROPION-B01,NLD-023,Netherlands,Adverse Event,AE term coding required,Open,Critical,2026-05-24,,8,8-14,mock_queries
+QRY-000252,SUBJ-00317,MOCK-TROPION-B01,ARG-033,Argentina,Visit Date,Actual visit date missing,Closed,Low,2026-04-03,2026-04-14,11,8-14,mock_queries
+QRY-000253,SUBJ-00178,MOCK-TROPION-B01,ESP-018,Spain,Lab,Unit missing,Open,Medium,2026-05-16,,16,15-30,mock_queries
+QRY-000254,SUBJ-00066,MOCK-TROPION-B01,USA-007,United States,Lab,Lab date mismatch,Closed,High,2026-04-26,2026-05-14,18,15-30,mock_queries
+QRY-000255,SUBJ-00313,MOCK-TROPION-B01,ARG-032,Argentina,Adverse Event,AE term coding required,Closed,Low,2026-05-20,2026-05-29,9,8-14,mock_queries
+QRY-000256,SUBJ-00089,MOCK-TROPION-B01,CAN-009,Canada,Demographics,Sex mismatch check,Answered,High,2026-03-02,,91,>30,mock_queries
+QRY-000257,SUBJ-00179,MOCK-TROPION-B01,ITA-019,Italy,Demographics,Sex mismatch check,Closed,Medium,2026-03-20,2026-03-21,1,0-7,mock_queries
+QRY-000258,SUBJ-00069,MOCK-TROPION-B01,USA-007,United States,Concomitant Medication,Medication coding required,Requires Site Response,Medium,2026-05-08,,24,15-30,mock_queries
+QRY-000259,SUBJ-00060,MOCK-TROPION-B01,USA-006,United States,Visit Date,Visit outside window,Answered,High,2026-05-06,,26,15-30,mock_queries
+QRY-000260,SUBJ-00230,MOCK-TROPION-B01,GBR-024,United Kingdom,Tumor Assessment,RECIST field incomplete,Requires Site Response,High,2026-05-29,,3,0-7,mock_queries
+QRY-000261,SUBJ-00287,MOCK-TROPION-B01,BRA-030,Brazil,Demographics,Country/site mismatch,Open,Low,2026-05-19,,13,8-14,mock_queries
+QRY-000262,SUBJ-00098,MOCK-TROPION-B01,DEU-010,Germany,Treatment Exposure,Dose interruption reason missing,Answered,Medium,2025-12-20,,163,>30,mock_queries
+QRY-000263,SUBJ-00332,MOCK-TROPION-B01,BEL-034,Belgium,Tumor Assessment,Assessment date outside window,Closed,High,2026-04-30,2026-05-11,11,8-14,mock_queries
+QRY-000264,SUBJ-00278,MOCK-TROPION-B01,BRA-029,Brazil,Concomitant Medication,Stop date before start date,Answered,High,2026-05-16,,16,15-30,mock_queries
+QRY-000265,SUBJ-00260,MOCK-TROPION-B01,POL-027,Poland,Concomitant Medication,Medication coding required,Requires Site Response,Medium,2026-05-21,,11,8-14,mock_queries
+QRY-000266,SUBJ-00151,MOCK-TROPION-B01,ESP-016,Spain,Visit Date,Visit outside window,Answered,Medium,2026-05-11,,21,15-30,mock_queries
+QRY-000267,SUBJ-00034,MOCK-TROPION-B01,USA-004,United States,Lab,Reference range missing,Requires Site Response,Low,2026-05-22,,10,8-14,mock_queries
+QRY-000268,SUBJ-00308,MOCK-TROPION-B01,ARG-032,Argentina,Adverse Event,Severity missing,Open,High,2026-03-14,,79,>30,mock_queries
+QRY-000269,SUBJ-00159,MOCK-TROPION-B01,ESP-016,Spain,Tumor Assessment,RECIST field incomplete,Closed,Low,2026-05-21,2026-05-26,5,0-7,mock_queries
+QRY-000270,SUBJ-00234,MOCK-TROPION-B01,GBR-025,United Kingdom,Visit Date,Visit outside window,Closed,Medium,2026-05-24,2026-06-01,8,8-14,mock_queries
+QRY-000271,SUBJ-00255,MOCK-TROPION-B01,POL-027,Poland,Visit Date,Actual visit date missing,Requires Site Response,Medium,2026-05-17,,15,15-30,mock_queries
+QRY-000272,SUBJ-00154,MOCK-TROPION-B01,ESP-016,Spain,Tumor Assessment,RECIST field incomplete,Answered,Medium,2026-05-16,,16,15-30,mock_queries
+QRY-000273,SUBJ-00329,MOCK-TROPION-B01,BEL-034,Belgium,Visit Date,Missed visit reason missing,Closed,Low,2026-03-28,2026-03-29,1,0-7,mock_queries
+QRY-000274,SUBJ-00027,MOCK-TROPION-B01,USA-003,United States,Adverse Event,Severity missing,Closed,Medium,2026-04-08,2026-04-09,1,0-7,mock_queries
+QRY-000275,SUBJ-00197,MOCK-TROPION-B01,ITA-021,Italy,Treatment Exposure,Dose amount missing,Closed,Medium,2026-05-22,2026-05-24,2,0-7,mock_queries
+QRY-000276,SUBJ-00054,MOCK-TROPION-B01,USA-006,United States,Lab,Reference range missing,Requires Site Response,Medium,2026-05-16,,16,15-30,mock_queries
+QRY-000277,SUBJ-00157,MOCK-TROPION-B01,ESP-016,Spain,Treatment Exposure,Dose amount missing,Closed,Medium,2026-03-02,2026-03-12,10,8-14,mock_queries
+QRY-000278,SUBJ-00136,MOCK-TROPION-B01,FRA-014,France,Eligibility,Eligibility criterion missing,Closed,Medium,2026-05-06,2026-05-25,19,15-30,mock_queries
+QRY-000279,SUBJ-00311,MOCK-TROPION-B01,ARG-032,Argentina,Visit Date,Visit outside window,Closed,Medium,2026-03-25,2026-03-31,6,0-7,mock_queries
+QRY-000280,SUBJ-00191,MOCK-TROPION-B01,ITA-020,Italy,Demographics,Sex mismatch check,Closed,High,2026-03-11,2026-03-30,19,15-30,mock_queries
+QRY-000281,SUBJ-00260,MOCK-TROPION-B01,POL-027,Poland,Concomitant Medication,Medication coding required,Open,Medium,2026-05-12,,20,15-30,mock_queries
+QRY-000282,SUBJ-00123,MOCK-TROPION-B01,FRA-013,France,Concomitant Medication,Stop date before start date,Closed,Medium,2026-03-14,2026-03-29,15,15-30,mock_queries
+QRY-000283,SUBJ-00116,MOCK-TROPION-B01,DEU-012,Germany,Adverse Event,Severity missing,Closed,Medium,2026-05-10,2026-05-25,15,15-30,mock_queries
+QRY-000284,SUBJ-00235,MOCK-TROPION-B01,GBR-025,United Kingdom,Adverse Event,Severity missing,Closed,Medium,2026-04-29,2026-05-05,6,0-7,mock_queries
+QRY-000285,SUBJ-00056,MOCK-TROPION-B01,USA-006,United States,Treatment Exposure,Treatment start date mismatch,Answered,High,2026-05-13,,19,15-30,mock_queries
+QRY-000286,SUBJ-00170,MOCK-TROPION-B01,ESP-018,Spain,Adverse Event,AE term coding required,Answered,Low,2026-03-07,,86,>30,mock_queries
+QRY-000287,SUBJ-00317,MOCK-TROPION-B01,ARG-033,Argentina,Tumor Assessment,Scan modality missing,Open,Low,2026-05-29,,3,0-7,mock_queries
+QRY-000288,SUBJ-00066,MOCK-TROPION-B01,USA-007,United States,Eligibility,Eligibility criterion missing,Answered,Low,2026-05-11,,21,15-30,mock_queries
+QRY-000289,SUBJ-00330,MOCK-TROPION-B01,BEL-034,Belgium,Treatment Exposure,Dose interruption reason missing,Closed,Medium,2026-05-01,2026-05-17,16,15-30,mock_queries
+QRY-000290,SUBJ-00044,MOCK-TROPION-B01,USA-005,United States,Tumor Assessment,Scan modality missing,Closed,High,2026-01-08,2026-01-26,18,15-30,mock_queries
+QRY-000291,SUBJ-00061,MOCK-TROPION-B01,USA-007,United States,Visit Date,Actual visit date missing,Closed,Medium,2026-04-02,2026-04-05,3,0-7,mock_queries
+QRY-000292,SUBJ-00036,MOCK-TROPION-B01,USA-004,United States,Adverse Event,Severity missing,Closed,Medium,2025-11-25,2025-12-17,22,15-30,mock_queries
+QRY-000293,SUBJ-00339,MOCK-TROPION-B01,BEL-035,Belgium,Demographics,Missing age band,Open,Critical,2026-05-28,,4,0-7,mock_queries
+QRY-000294,SUBJ-00156,MOCK-TROPION-B01,ESP-016,Spain,Adverse Event,AE term coding required,Closed,Medium,2026-05-29,2026-05-30,1,0-7,mock_queries
+QRY-000295,SUBJ-00130,MOCK-TROPION-B01,FRA-013,France,Lab,Lab date mismatch,Open,Medium,2026-05-18,,14,8-14,mock_queries
+QRY-000296,SUBJ-00225,MOCK-TROPION-B01,GBR-024,United Kingdom,Concomitant Medication,Missing start date,Closed,Medium,2026-04-30,2026-05-06,6,0-7,mock_queries
+QRY-000297,SUBJ-00097,MOCK-TROPION-B01,DEU-010,Germany,Treatment Exposure,Treatment start date mismatch,Requires Site Response,Medium,2026-05-14,,18,15-30,mock_queries
+QRY-000298,SUBJ-00216,MOCK-TROPION-B01,NLD-023,Netherlands,Treatment Exposure,Dose interruption reason missing,Closed,Low,2025-11-26,2025-12-08,12,8-14,mock_queries
+QRY-000299,SUBJ-00263,MOCK-TROPION-B01,POL-027,Poland,Treatment Exposure,Treatment start date mismatch,Answered,Medium,2026-03-26,,67,>30,mock_queries
+QRY-000300,SUBJ-00110,MOCK-TROPION-B01,DEU-011,Germany,Tumor Assessment,Assessment date outside window,Closed,Medium,2026-04-30,2026-05-06,6,0-7,mock_queries
+QRY-000301,SUBJ-00294,MOCK-TROPION-B01,BRA-030,Brazil,Eligibility,Screen failure reason missing,Requires Site Response,Medium,2026-05-13,,19,15-30,mock_queries
+QRY-000302,SUBJ-00205,MOCK-TROPION-B01,NLD-022,Netherlands,Demographics,Missing age band,Requires Site Response,Medium,2026-02-16,,105,>30,mock_queries
+QRY-000303,SUBJ-00262,MOCK-TROPION-B01,POL-027,Poland,Eligibility,Eligibility criterion missing,Requires Site Response,Low,2026-05-04,,28,15-30,mock_queries
+QRY-000304,SUBJ-00147,MOCK-TROPION-B01,FRA-015,France,Eligibility,Eligibility criterion missing,Open,Medium,2026-05-08,,24,15-30,mock_queries
+QRY-000305,SUBJ-00161,MOCK-TROPION-B01,ESP-017,Spain,Lab,Unit missing,Closed,Medium,2026-02-27,2026-03-01,2,0-7,mock_queries
+QRY-000306,SUBJ-00273,MOCK-TROPION-B01,POL-028,Poland,Visit Date,Visit outside window,Open,Medium,2026-05-10,,22,15-30,mock_queries
+QRY-000307,SUBJ-00282,MOCK-TROPION-B01,BRA-029,Brazil,Adverse Event,Causality missing,Requires Site Response,Medium,2026-05-21,,11,8-14,mock_queries
+QRY-000308,SUBJ-00222,MOCK-TROPION-B01,GBR-024,United Kingdom,Adverse Event,Causality missing,Closed,Medium,2026-04-11,2026-04-21,10,8-14,mock_queries
+QRY-000309,SUBJ-00311,MOCK-TROPION-B01,ARG-032,Argentina,Visit Date,Actual visit date missing,Closed,High,2026-04-20,2026-05-06,16,15-30,mock_queries
+QRY-000310,SUBJ-00061,MOCK-TROPION-B01,USA-007,United States,Eligibility,Screen failure reason missing,Closed,Low,2026-05-06,2026-05-21,15,15-30,mock_queries
+QRY-000311,SUBJ-00053,MOCK-TROPION-B01,USA-006,United States,Visit Date,Visit outside window,Answered,Medium,2026-02-14,,107,>30,mock_queries
+QRY-000312,SUBJ-00142,MOCK-TROPION-B01,FRA-015,France,Eligibility,Baseline disease status incomplete,Closed,Medium,2026-05-06,2026-05-07,1,0-7,mock_queries
+QRY-000313,SUBJ-00294,MOCK-TROPION-B01,BRA-030,Brazil,Demographics,Sex mismatch check,Answered,Medium,2026-05-01,,31,>30,mock_queries
+QRY-000314,SUBJ-00026,MOCK-TROPION-B01,USA-003,United States,Visit Date,Actual visit date missing,Open,Medium,2026-05-12,,20,15-30,mock_queries
+QRY-000315,SUBJ-00103,MOCK-TROPION-B01,DEU-011,Germany,Tumor Assessment,Scan modality missing,Closed,Medium,2026-02-03,2026-02-26,23,15-30,mock_queries
+QRY-000316,SUBJ-00341,MOCK-TROPION-B01,BEL-035,Belgium,Treatment Exposure,Dose interruption reason missing,Closed,High,2026-02-16,2026-03-06,18,15-30,mock_queries
+QRY-000317,SUBJ-00341,MOCK-TROPION-B01,BEL-035,Belgium,Concomitant Medication,Missing start date,Closed,Low,2025-12-18,2026-01-11,24,15-30,mock_queries
+QRY-000318,SUBJ-00153,MOCK-TROPION-B01,ESP-016,Spain,Adverse Event,Causality missing,Open,Low,2026-01-12,,140,>30,mock_queries
+QRY-000319,SUBJ-00197,MOCK-TROPION-B01,ITA-021,Italy,Demographics,Country/site mismatch,Closed,Medium,2026-05-17,2026-05-19,2,0-7,mock_queries
+QRY-000320,SUBJ-00176,MOCK-TROPION-B01,ESP-018,Spain,Adverse Event,AE term coding required,Closed,Medium,2026-02-09,2026-02-27,18,15-30,mock_queries
+QRY-000321,SUBJ-00320,MOCK-TROPION-B01,ARG-033,Argentina,Lab,Reference range missing,Closed,Medium,2026-03-11,2026-03-27,16,15-30,mock_queries
+QRY-000322,SUBJ-00106,MOCK-TROPION-B01,DEU-011,Germany,Adverse Event,Causality missing,Open,Medium,2026-05-11,,21,15-30,mock_queries
+QRY-000323,SUBJ-00265,MOCK-TROPION-B01,POL-028,Poland,Concomitant Medication,Medication coding required,Closed,Low,2026-04-15,2026-05-01,16,15-30,mock_queries
+QRY-000324,SUBJ-00270,MOCK-TROPION-B01,POL-028,Poland,Lab,Lab date mismatch,Closed,Low,2026-04-29,2026-05-07,8,8-14,mock_queries
+QRY-000325,SUBJ-00240,MOCK-TROPION-B01,GBR-025,United Kingdom,Lab,Lab date mismatch,Closed,Low,2026-01-18,2026-02-01,14,8-14,mock_queries
+QRY-000326,SUBJ-00141,MOCK-TROPION-B01,FRA-014,France,Visit Date,Visit outside window,Closed,Medium,2026-04-01,2026-04-17,16,15-30,mock_queries
+QRY-000327,SUBJ-00074,MOCK-TROPION-B01,CAN-008,Canada,Adverse Event,AE term coding required,Closed,High,2026-05-06,2026-05-19,13,8-14,mock_queries
+QRY-000328,SUBJ-00067,MOCK-TROPION-B01,USA-007,United States,Eligibility,Baseline disease status incomplete,Requires Site Response,Medium,2026-05-05,,27,15-30,mock_queries
+QRY-000329,SUBJ-00129,MOCK-TROPION-B01,FRA-013,France,Adverse Event,Severity missing,Closed,Critical,2026-05-05,2026-05-26,21,15-30,mock_queries
+QRY-000330,SUBJ-00071,MOCK-TROPION-B01,CAN-008,Canada,Tumor Assessment,Scan modality missing,Closed,Medium,2026-03-03,2026-03-30,27,15-30,mock_queries
+QRY-000331,SUBJ-00230,MOCK-TROPION-B01,GBR-024,United Kingdom,Eligibility,Baseline disease status incomplete,Answered,Medium,2026-05-24,,8,8-14,mock_queries
+QRY-000332,SUBJ-00072,MOCK-TROPION-B01,CAN-008,Canada,Demographics,Sex mismatch check,Closed,Critical,2026-03-23,2026-03-28,5,0-7,mock_queries
+QRY-000333,SUBJ-00125,MOCK-TROPION-B01,FRA-013,France,Concomitant Medication,Medication coding required,Answered,Low,2026-05-14,,18,15-30,mock_queries
+QRY-000334,SUBJ-00333,MOCK-TROPION-B01,BEL-034,Belgium,Treatment Exposure,Treatment start date mismatch,Closed,Medium,2026-02-26,2026-03-11,13,8-14,mock_queries
+QRY-000335,SUBJ-00154,MOCK-TROPION-B01,ESP-016,Spain,Concomitant Medication,Stop date before start date,Open,Medium,2026-05-14,,18,15-30,mock_queries
+QRY-000336,SUBJ-00066,MOCK-TROPION-B01,USA-007,United States,Tumor Assessment,Scan modality missing,Answered,Medium,2026-05-21,,11,8-14,mock_queries
+QRY-000337,SUBJ-00278,MOCK-TROPION-B01,BRA-029,Brazil,Treatment Exposure,Treatment start date mismatch,Answered,Medium,2026-05-24,,8,8-14,mock_queries
+QRY-000338,SUBJ-00241,MOCK-TROPION-B01,GBR-025,United Kingdom,Adverse Event,AE term coding required,Requires Site Response,Medium,2026-05-26,,6,0-7,mock_queries
+QRY-000339,SUBJ-00272,MOCK-TROPION-B01,POL-028,Poland,Treatment Exposure,Dose interruption reason missing,Open,Medium,2025-10-02,,242,>30,mock_queries
+QRY-000340,SUBJ-00155,MOCK-TROPION-B01,ESP-016,Spain,Eligibility,Baseline disease status incomplete,Closed,Medium,2026-04-02,2026-04-22,20,15-30,mock_queries
+QRY-000341,SUBJ-00240,MOCK-TROPION-B01,GBR-025,United Kingdom,Tumor Assessment,Scan modality missing,Closed,High,2026-02-09,2026-03-04,23,15-30,mock_queries
+QRY-000342,SUBJ-00082,MOCK-TROPION-B01,CAN-009,Canada,Visit Date,Missed visit reason missing,Closed,Medium,2026-01-06,2026-01-07,1,0-7,mock_queries
+QRY-000343,SUBJ-00096,MOCK-TROPION-B01,DEU-010,Germany,Treatment Exposure,Dose interruption reason missing,Closed,High,2026-03-07,2026-03-17,10,8-14,mock_queries
+QRY-000344,SUBJ-00092,MOCK-TROPION-B01,CAN-009,Canada,Tumor Assessment,RECIST field incomplete,Requires Site Response,Medium,2026-05-23,,9,8-14,mock_queries
+QRY-000345,SUBJ-00283,MOCK-TROPION-B01,BRA-029,Brazil,Treatment Exposure,Dose amount missing,Open,Medium,2026-05-05,,27,15-30,mock_queries
+QRY-000346,SUBJ-00191,MOCK-TROPION-B01,ITA-020,Italy,Lab,Lab date mismatch,Closed,Critical,2026-02-10,2026-02-14,4,0-7,mock_queries
+QRY-000347,SUBJ-00155,MOCK-TROPION-B01,ESP-016,Spain,Concomitant Medication,Stop date before start date,Closed,Medium,2026-02-09,2026-02-19,10,8-14,mock_queries
+QRY-000348,SUBJ-00100,MOCK-TROPION-B01,DEU-010,Germany,Eligibility,Eligibility criterion missing,Requires Site Response,Medium,2026-03-07,,86,>30,mock_queries
+QRY-000349,SUBJ-00105,MOCK-TROPION-B01,DEU-011,Germany,Lab,Lab date mismatch,Closed,High,2026-04-19,2026-05-13,24,15-30,mock_queries
+QRY-000350,SUBJ-00153,MOCK-TROPION-B01,ESP-016,Spain,Adverse Event,AE term coding required,Open,Critical,2026-04-04,,58,>30,mock_queries
+QRY-000351,SUBJ-00090,MOCK-TROPION-B01,CAN-009,Canada,Concomitant Medication,Missing start date,Closed,Low,2026-02-08,2026-03-01,21,15-30,mock_queries
+QRY-000352,SUBJ-00321,MOCK-TROPION-B01,ARG-033,Argentina,Visit Date,Visit outside window,Closed,Medium,2026-04-14,2026-04-30,16,15-30,mock_queries
+QRY-000353,SUBJ-00063,MOCK-TROPION-B01,USA-007,United States,Concomitant Medication,Stop date before start date,Closed,Medium,2026-04-12,2026-04-24,12,8-14,mock_queries
+QRY-000354,SUBJ-00243,MOCK-TROPION-B01,GBR-025,United Kingdom,Tumor Assessment,Assessment date outside window,Closed,Medium,2026-02-10,2026-02-20,10,8-14,mock_queries
+QRY-000355,SUBJ-00067,MOCK-TROPION-B01,USA-007,United States,Treatment Exposure,Dose amount missing,Requires Site Response,High,2026-05-12,,20,15-30,mock_queries
+QRY-000356,SUBJ-00053,MOCK-TROPION-B01,USA-006,United States,Concomitant Medication,Missing start date,Closed,High,2026-03-12,2026-03-13,1,0-7,mock_queries
+QRY-000357,SUBJ-00126,MOCK-TROPION-B01,FRA-013,France,Eligibility,Screen failure reason missing,Answered,Medium,2026-05-28,,4,0-7,mock_queries
+QRY-000358,SUBJ-00055,MOCK-TROPION-B01,USA-006,United States,Adverse Event,Causality missing,Open,High,2026-05-11,,21,15-30,mock_queries
+QRY-000359,SUBJ-00023,MOCK-TROPION-B01,USA-003,United States,Concomitant Medication,Stop date before start date,Requires Site Response,Medium,2026-05-27,,5,0-7,mock_queries
+QRY-000360,SUBJ-00171,MOCK-TROPION-B01,ESP-018,Spain,Treatment Exposure,Dose interruption reason missing,Requires Site Response,High,2026-05-28,,4,0-7,mock_queries
+QRY-000361,SUBJ-00061,MOCK-TROPION-B01,USA-007,United States,Eligibility,Baseline disease status incomplete,Closed,Medium,2026-04-21,2026-05-15,24,15-30,mock_queries
+QRY-000362,SUBJ-00144,MOCK-TROPION-B01,FRA-015,France,Lab,Reference range missing,Closed,Low,2026-02-24,2026-03-21,25,15-30,mock_queries
+QRY-000363,SUBJ-00288,MOCK-TROPION-B01,BRA-030,Brazil,Eligibility,Baseline disease status incomplete,Answered,High,2026-05-19,,13,8-14,mock_queries
+QRY-000364,SUBJ-00121,MOCK-TROPION-B01,DEU-012,Germany,Adverse Event,Causality missing,Requires Site Response,Critical,2026-05-10,,22,15-30,mock_queries
+QRY-000365,SUBJ-00109,MOCK-TROPION-B01,DEU-011,Germany,Tumor Assessment,Assessment date outside window,Answered,Medium,2026-05-09,,23,15-30,mock_queries
+QRY-000366,SUBJ-00323,MOCK-TROPION-B01,ARG-033,Argentina,Adverse Event,Causality missing,Closed,Medium,2026-05-16,2026-05-20,4,0-7,mock_queries
+QRY-000367,SUBJ-00023,MOCK-TROPION-B01,USA-003,United States,Adverse Event,AE term coding required,Open,Medium,2026-05-13,,19,15-30,mock_queries
+QRY-000368,SUBJ-00111,MOCK-TROPION-B01,DEU-011,Germany,Treatment Exposure,Dose amount missing,Requires Site Response,Medium,2026-05-17,,15,15-30,mock_queries
+QRY-000369,SUBJ-00069,MOCK-TROPION-B01,USA-007,United States,Eligibility,Screen failure reason missing,Requires Site Response,Medium,2026-05-25,,7,0-7,mock_queries
+QRY-000370,SUBJ-00106,MOCK-TROPION-B01,DEU-011,Germany,Treatment Exposure,Dose interruption reason missing,Closed,Medium,2026-05-22,2026-05-28,6,0-7,mock_queries
+QRY-000371,SUBJ-00331,MOCK-TROPION-B01,BEL-034,Belgium,Demographics,Country/site mismatch,Answered,Critical,2026-05-17,,15,15-30,mock_queries
+QRY-000372,SUBJ-00077,MOCK-TROPION-B01,CAN-008,Canada,Eligibility,Screen failure reason missing,Closed,Medium,2026-05-01,2026-05-18,17,15-30,mock_queries
+QRY-000373,SUBJ-00111,MOCK-TROPION-B01,DEU-011,Germany,Treatment Exposure,Treatment start date mismatch,Requires Site Response,Medium,2026-05-15,,17,15-30,mock_queries
+QRY-000374,SUBJ-00301,MOCK-TROPION-B01,BRA-031,Brazil,Visit Date,Actual visit date missing,Open,High,2026-05-26,,6,0-7,mock_queries
+QRY-000375,SUBJ-00340,MOCK-TROPION-B01,BEL-035,Belgium,Tumor Assessment,Assessment date outside window,Closed,Low,2025-12-31,2026-01-23,23,15-30,mock_queries
+QRY-000376,SUBJ-00324,MOCK-TROPION-B01,ARG-033,Argentina,Visit Date,Actual visit date missing,Answered,Medium,2026-05-04,,28,15-30,mock_queries
+QRY-000377,SUBJ-00336,MOCK-TROPION-B01,BEL-035,Belgium,Eligibility,Screen failure reason missing,Closed,Low,2025-11-29,2025-12-19,20,15-30,mock_queries
+QRY-000378,SUBJ-00326,MOCK-TROPION-B01,ARG-033,Argentina,Eligibility,Eligibility criterion missing,Closed,Low,2026-03-30,2026-04-30,31,>30,mock_queries
+QRY-000379,SUBJ-00263,MOCK-TROPION-B01,POL-027,Poland,Eligibility,Baseline disease status incomplete,Requires Site Response,Medium,2026-05-18,,14,8-14,mock_queries
+QRY-000380,SUBJ-00281,MOCK-TROPION-B01,BRA-029,Brazil,Demographics,Country/site mismatch,Requires Site Response,Medium,2026-02-08,,113,>30,mock_queries
+QRY-000381,SUBJ-00057,MOCK-TROPION-B01,USA-006,United States,Visit Date,Missed visit reason missing,Closed,High,2026-05-09,2026-05-26,17,15-30,mock_queries
+QRY-000382,SUBJ-00265,MOCK-TROPION-B01,POL-028,Poland,Adverse Event,Severity missing,Closed,Low,2025-12-08,2025-12-22,14,8-14,mock_queries
+QRY-000383,SUBJ-00243,MOCK-TROPION-B01,GBR-025,United Kingdom,Lab,Unit missing,Open,Medium,2026-05-19,,13,8-14,mock_queries
+QRY-000384,SUBJ-00076,MOCK-TROPION-B01,CAN-008,Canada,Treatment Exposure,Dose interruption reason missing,Closed,Low,2026-04-14,2026-04-30,16,15-30,mock_queries
+QRY-000385,SUBJ-00265,MOCK-TROPION-B01,POL-028,Poland,Adverse Event,AE term coding required,Closed,Medium,2025-12-10,2025-12-19,9,8-14,mock_queries
+QRY-000386,SUBJ-00085,MOCK-TROPION-B01,CAN-009,Canada,Adverse Event,Severity missing,Answered,Medium,2026-01-31,,121,>30,mock_queries
+QRY-000387,SUBJ-00263,MOCK-TROPION-B01,POL-027,Poland,Lab,Lab date mismatch,Answered,High,2025-11-24,,189,>30,mock_queries
+QRY-000388,SUBJ-00040,MOCK-TROPION-B01,USA-004,United States,Tumor Assessment,RECIST field incomplete,Closed,Medium,2026-03-18,2026-03-31,13,8-14,mock_queries
+QRY-000389,SUBJ-00037,MOCK-TROPION-B01,USA-004,United States,Tumor Assessment,Scan modality missing,Closed,Medium,2026-04-26,2026-05-05,9,8-14,mock_queries
+QRY-000390,SUBJ-00176,MOCK-TROPION-B01,ESP-018,Spain,Concomitant Medication,Stop date before start date,Closed,Low,2026-05-05,2026-05-16,11,8-14,mock_queries
+QRY-000391,SUBJ-00248,MOCK-TROPION-B01,GBR-026,United Kingdom,Tumor Assessment,RECIST field incomplete,Closed,High,2026-05-02,2026-05-23,21,15-30,mock_queries
+QRY-000392,SUBJ-00263,MOCK-TROPION-B01,POL-027,Poland,Tumor Assessment,RECIST field incomplete,Open,High,2026-03-16,,77,>30,mock_queries
+QRY-000393,SUBJ-00194,MOCK-TROPION-B01,ITA-020,Italy,Tumor Assessment,Scan modality missing,Closed,Medium,2026-03-01,2026-03-09,8,8-14,mock_queries
+QRY-000394,SUBJ-00111,MOCK-TROPION-B01,DEU-011,Germany,Adverse Event,Severity missing,Closed,Low,2026-05-02,2026-05-11,9,8-14,mock_queries
+QRY-000395,SUBJ-00310,MOCK-TROPION-B01,ARG-032,Argentina,Tumor Assessment,RECIST field incomplete,Closed,High,2026-05-21,2026-05-31,10,8-14,mock_queries
+QRY-000396,SUBJ-00110,MOCK-TROPION-B01,DEU-011,Germany,Concomitant Medication,Missing start date,Open,Medium,2026-05-05,,27,15-30,mock_queries
+QRY-000397,SUBJ-00230,MOCK-TROPION-B01,GBR-024,United Kingdom,Treatment Exposure,Dose interruption reason missing,Closed,High,2026-05-07,2026-05-19,12,8-14,mock_queries
+QRY-000398,SUBJ-00076,MOCK-TROPION-B01,CAN-008,Canada,Concomitant Medication,Medication coding required,Requires Site Response,Low,2026-05-08,,24,15-30,mock_queries
+QRY-000399,SUBJ-00034,MOCK-TROPION-B01,USA-004,United States,Tumor Assessment,Scan modality missing,Answered,Medium,2026-05-11,,21,15-30,mock_queries
+QRY-000400,SUBJ-00255,MOCK-TROPION-B01,POL-027,Poland,Adverse Event,AE term coding required,Requires Site Response,Medium,2026-05-14,,18,15-30,mock_queries
+QRY-000401,SUBJ-00202,MOCK-TROPION-B01,ITA-021,Italy,Visit Date,Actual visit date missing,Closed,Low,2026-05-03,2026-05-12,9,8-14,mock_queries
+QRY-000402,SUBJ-00165,MOCK-TROPION-B01,ESP-017,Spain,Adverse Event,Severity missing,Closed,Low,2026-02-21,2026-03-12,19,15-30,mock_queries
+QRY-000403,SUBJ-00195,MOCK-TROPION-B01,ITA-020,Italy,Lab,Reference range missing,Requires Site Response,Low,2026-05-29,,3,0-7,mock_queries
+QRY-000404,SUBJ-00097,MOCK-TROPION-B01,DEU-010,Germany,Lab,Reference range missing,Requires Site Response,Medium,2026-04-02,,60,>30,mock_queries
+QRY-000405,SUBJ-00083,MOCK-TROPION-B01,CAN-009,Canada,Treatment Exposure,Dose amount missing,Answered,Medium,2026-03-14,,79,>30,mock_queries
+QRY-000406,SUBJ-00075,MOCK-TROPION-B01,CAN-008,Canada,Tumor Assessment,Scan modality missing,Open,High,2026-05-27,,5,0-7,mock_queries
+QRY-000407,SUBJ-00296,MOCK-TROPION-B01,BRA-031,Brazil,Concomitant Medication,Medication coding required,Requires Site Response,Medium,2026-01-17,,135,>30,mock_queries
+QRY-000408,SUBJ-00184,MOCK-TROPION-B01,ITA-019,Italy,Concomitant Medication,Stop date before start date,Closed,Medium,2026-02-03,2026-02-11,8,8-14,mock_queries
+QRY-000409,SUBJ-00224,MOCK-TROPION-B01,GBR-024,United Kingdom,Tumor Assessment,Assessment date outside window,Closed,Low,2026-05-16,2026-05-31,15,15-30,mock_queries
+QRY-000410,SUBJ-00191,MOCK-TROPION-B01,ITA-020,Italy,Concomitant Medication,Medication coding required,Closed,Medium,2026-03-11,2026-03-22,11,8-14,mock_queries
+QRY-000411,SUBJ-00245,MOCK-TROPION-B01,GBR-026,United Kingdom,Demographics,Sex mismatch check,Closed,High,2026-01-20,2026-02-09,20,15-30,mock_queries
+QRY-000412,SUBJ-00252,MOCK-TROPION-B01,GBR-026,United Kingdom,Eligibility,Screen failure reason missing,Closed,Medium,2026-02-26,2026-03-14,16,15-30,mock_queries
+QRY-000413,SUBJ-00073,MOCK-TROPION-B01,CAN-008,Canada,Demographics,Country/site mismatch,Closed,Low,2026-05-04,2026-05-22,18,15-30,mock_queries
+QRY-000414,SUBJ-00048,MOCK-TROPION-B01,USA-005,United States,Visit Date,Visit outside window,Requires Site Response,Medium,2026-05-20,,12,8-14,mock_queries
+QRY-000415,SUBJ-00214,MOCK-TROPION-B01,NLD-023,Netherlands,Eligibility,Baseline disease status incomplete,Requires Site Response,Critical,2026-04-25,,37,>30,mock_queries
+QRY-000416,SUBJ-00137,MOCK-TROPION-B01,FRA-014,France,Demographics,Country/site mismatch,Closed,Medium,2026-05-10,2026-05-26,16,15-30,mock_queries
+QRY-000417,SUBJ-00100,MOCK-TROPION-B01,DEU-010,Germany,Lab,Lab date mismatch,Open,Low,2026-03-01,,92,>30,mock_queries
+QRY-000418,SUBJ-00232,MOCK-TROPION-B01,GBR-024,United Kingdom,Concomitant Medication,Stop date before start date,Closed,Medium,2026-03-17,2026-04-03,17,15-30,mock_queries
+QRY-000419,SUBJ-00100,MOCK-TROPION-B01,DEU-010,Germany,Visit Date,Visit outside window,Closed,Medium,2025-12-22,2025-12-23,1,0-7,mock_queries
+QRY-000420,SUBJ-00078,MOCK-TROPION-B01,CAN-008,Canada,Visit Date,Missed visit reason missing,Closed,Medium,2026-02-10,2026-02-16,6,0-7,mock_queries

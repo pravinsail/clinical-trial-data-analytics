@@ -1,0 +1,16 @@
+study_id,sequence_number,milestone_name,milestone_type,planned_date,actual_date,status,delay_days,data_source
+MOCK-TROPION-B01,1,Final Protocol Approved,Regulatory,2025-05-15,2025-05-12,Completed,-3,mock_expanded
+MOCK-TROPION-B01,2,First Country Regulatory Approval,Regulatory,2025-07-01,2025-07-05,Completed,4,mock_expanded
+MOCK-TROPION-B01,3,First Site Selected,Start-up,2025-07-10,2025-07-08,Completed,-2,mock_expanded
+MOCK-TROPION-B01,4,First Site Activated,Start-up,2025-08-15,2025-08-10,Completed,-5,mock_expanded
+MOCK-TROPION-B01,5,25% of Sites Activated,Start-up,2025-09-01,2025-09-12,Completed,11,mock_expanded
+MOCK-TROPION-B01,6,First Participant Screened,Enrollment,2025-09-05,2025-09-03,Completed,-2,mock_expanded
+MOCK-TROPION-B01,7,First Participant First Dose (FPFD),Enrollment,2025-09-10,2025-09-07,Completed,-3,mock_expanded
+MOCK-TROPION-B01,8,75% of Sites Activated,Start-up,2025-10-15,2025-11-03,Completed,19,mock_expanded
+MOCK-TROPION-B01,9,25% Enrollment Target,Enrollment,2025-12-01,2025-12-18,Completed,17,mock_expanded
+MOCK-TROPION-B01,10,50% Enrollment Target,Enrollment,2026-02-01,2026-02-24,Completed,23,mock_expanded
+MOCK-TROPION-B01,11,Last Participant First Dose (LPFD),Enrollment,2026-08-01,,Not Started,,mock_expanded
+MOCK-TROPION-B01,12,Last Participant Last Visit (LPLV),Treatment,2026-12-01,,Not Started,,mock_expanded
+MOCK-TROPION-B01,13,Database Lock,Close-out,2027-02-01,,Not Started,,mock_expanded
+MOCK-TROPION-B01,14,Clinical Study Report (CSR),Close-out,2027-05-01,,Not Started,,mock_expanded
+MOCK-TROPION-B01,15,Final TMF Transfer,Close-out,2027-06-01,,Not Started,,mock_expanded

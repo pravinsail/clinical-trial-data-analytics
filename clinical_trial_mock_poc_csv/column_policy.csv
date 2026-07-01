@@ -1,0 +1,209 @@
+table_name,column_name,business_name,exposure_status,allowed_operations,allowed_grain,row_level_allowed,sensitivity_class,minimum_group_size,valid_values_note
+studies,study_id,Study ID,filter_only,filter,study,False,public,0,identifier
+studies,public_nct_id,Public NCT ID,definition_only,definition,study,False,public,0,identifier
+studies,acronym,Study Acronym,definition_only,definition,study,False,public,0,categorical_known
+studies,title,Study Title,definition_only,definition,study,False,public,0,categorical_known
+studies,phase,Trial Phase,definition_only,definition,study,False,public,0,categorical_known
+studies,study_type,Study Type,definition_only,definition,study,False,public,0,categorical_known
+studies,indication,Disease Indication,definition_only,definition,study,False,public,0,categorical_known
+studies,sponsor_public_reference,Sponsor,definition_only,definition,study,False,public,0,categorical_known
+studies,status_public_reference,Recruitment Status,definition_only,definition,study,False,public,0,categorical_known
+studies,planned_enrollment_public_reference,Planned Enrollment (Public),definition_only,definition,study,False,public,0,continuous
+studies,mock_subject_rows,Mock Subject Row Count,definition_only,definition,study,False,public,0,continuous
+studies,mock_site_rows,Mock Site Row Count,definition_only,definition,study,False,public,0,continuous
+studies,arms,Trial Arms,definition_only,definition,study,False,public,0,categorical_known
+studies,primary_endpoints,Primary Endpoints,definition_only,definition,study,False,public,0,categorical_known
+studies,mock_data_refresh_timestamp,Data Refresh Timestamp,official_kpi,definition,study,False,public,0,date
+studies,source_public_url,Source URL,definition_only,definition,study,False,public,0,categorical_known
+studies,mock_data_note,Data Note,definition_only,definition,study,False,public,0,categorical_known
+sites,site_id,Site ID,filter_only,filter,site,False,operational,0,identifier
+sites,study_id,Study ID,filter_only,filter,study,False,operational,0,identifier
+sites,country,Country,aggregate_only,count|group_by|filter,country|site,False,operational,0,categorical_known
+sites,region,Region,aggregate_only,count|group_by|filter,study|country,False,operational,0,categorical_known
+sites,site_number,Site Number,filter_only,filter,site,False,operational,0,identifier
+sites,site_status,Site Status,aggregate_only,count|group_by|filter,study|country|site,False,operational,0,categorical_known
+sites,planned_activation_date,Planned Activation Date,official_kpi,filter,site,False,operational,0,date
+sites,actual_activation_date,Actual Activation Date,official_kpi,filter,site,False,operational,0,date
+sites,activation_delay_days,Activation Delay (Days),official_kpi,average|count|filter,study|country|site,False,operational,0,continuous
+sites,planned_first_subject_in_date,Planned First Subject In Date,aggregate_only,filter,site,False,operational,0,date
+sites,actual_first_subject_in_date,Actual First Subject In Date,aggregate_only,filter,site,False,operational,0,date
+sites,site_target_enrollment,Site Target Enrollment,official_kpi,sum|average,study|country|site,False,operational,0,continuous
+sites,site_risk_status,Site Risk Status,official_kpi,count|group_by|filter,study|country|site,False,operational,0,categorical_known
+sites,site_risk_reason,Site Risk Reason,official_kpi,group_by|filter,study|country|site,False,operational,0,categorical_known
+sites,data_source,Data Source Tag,developer_only,none,none,False,operational,0,categorical_known
+subjects,subject_id_fake,Subject ID (Fake),hidden,none,none,False,restricted,0,identifier
+subjects,study_id,Study ID,filter_only,filter,study,False,restricted,0,identifier
+subjects,site_id,Site ID,filter_only,filter,site,False,restricted,0,identifier
+subjects,country,Country,aggregate_only,count|group_by|filter,country|site,False,aggregate_only,5,categorical_known
+subjects,arm,Treatment Arm,aggregate_only,count|percentage|group_by|filter,study|country|site,False,aggregate_only,5,categorical_known
+subjects,subject_status,Subject Status,aggregate_only,count|percentage|group_by|filter,study|country|site,False,aggregate_only,5,categorical_known
+subjects,screen_date,Screen Date,aggregate_only,count|filter,study|country|site,False,aggregate_only,5,date
+subjects,screen_failed_flag,Screen Failed Flag,official_kpi,count|percentage,study|country|site,False,aggregate_only,5,flag
+subjects,screen_failure_reason,Screen Failure Reason,aggregate_only,count|percentage|group_by|filter,study|country|site,False,aggregate_only,5,categorical_known
+subjects,enrolled_date,Enrolled Date,aggregate_only,count|filter,study|country|site,False,aggregate_only,5,date
+subjects,randomized_date,Randomized Date,aggregate_only,count|filter,study|country|site,False,aggregate_only,5,date
+subjects,treatment_start_date,Treatment Start Date,aggregate_only,count|filter,study|country|site,False,aggregate_only,5,date
+subjects,last_visit_date,Last Visit Date,aggregate_only,count|filter,study|country|site,False,aggregate_only,5,date
+subjects,discontinuation_flag,Discontinuation Flag,aggregate_only,count|percentage,study|country|site,False,aggregate_only,5,flag
+subjects,discontinuation_reason,Discontinuation Reason,aggregate_only,count|percentage|group_by|filter,study|country|site,False,aggregate_only,5,categorical_known
+subjects,age_band,Age Band,aggregate_only,count|percentage|group_by|filter,study|country,False,aggregate_only,5,categorical_known
+subjects,sex,Sex,aggregate_only,count|percentage|group_by|filter,study|country,False,aggregate_only,5,categorical_known
+subjects,data_source,Data Source Tag,developer_only,none,none,False,restricted,0,categorical_known
+visits,visit_id,Visit ID,hidden,none,none,False,restricted,0,identifier
+visits,subject_id_fake,Subject ID (Fake),hidden,none,none,False,restricted,0,identifier
+visits,study_id,Study ID,filter_only,filter,study,False,restricted,0,identifier
+visits,site_id,Site ID,filter_only,filter,site,False,restricted,0,identifier
+visits,country,Country,aggregate_only,count|group_by|filter,country|site,False,aggregate_only,0,categorical_known
+visits,visit_name,Visit Name / Milestone,aggregate_only,count|group_by|filter,study|country|site,False,operational,0,categorical_known
+visits,cycle,Visit Cycle Number,aggregate_only,count|group_by|filter,study|country|site,False,operational,0,continuous
+visits,planned_date,Planned Visit Date,aggregate_only,count|filter,study|country|site,False,operational,0,date
+visits,actual_date,Actual Visit Date,aggregate_only,count|filter,study|country|site,False,operational,0,date
+visits,visit_status,Visit Status,official_kpi,count|group_by|filter,study|country|site,False,operational,0,categorical_known
+visits,visit_delay_days,Visit Delay (Days),official_kpi,average|count,study|country|site,False,operational,0,continuous
+visits,window_deviation_flag,Window Deviation Flag,official_kpi,count|percentage,study|country|site,False,operational,0,flag
+visits,missed_visit_flag,Missed Visit Flag,official_kpi,count|percentage,study|country|site,False,operational,0,flag
+visits,data_source,Data Source Tag,developer_only,none,none,False,operational,0,categorical_known
+queries,query_id,Query ID,hidden,none,none,False,operational,0,identifier
+queries,subject_id_fake,Subject ID (Fake),hidden,none,none,False,restricted,0,identifier
+queries,study_id,Study ID,filter_only,filter,study,False,operational,0,identifier
+queries,site_id,Site ID,filter_only,filter,site,False,operational,0,identifier
+queries,country,Country,aggregate_only,count|group_by|filter,country|site,False,operational,0,categorical_known
+queries,query_domain,Query Domain (EDC Area),aggregate_only,count|percentage|group_by|filter,study|country|site,False,operational,0,categorical_known
+queries,query_text_category,Query Text Category,aggregate_only,count|percentage|group_by|filter,study|country|site,False,operational,0,categorical_known
+queries,query_status,Query Status,official_kpi,count|group_by|filter,study|country|site,False,operational,0,categorical_known
+queries,query_priority,Query Priority,aggregate_only,count|percentage|group_by|filter,study|country|site,False,operational,0,categorical_known
+queries,opened_date,Query Opened Date,aggregate_only,count|filter,study|country|site,False,operational,0,date
+queries,closed_date,Query Closed Date,aggregate_only,count|filter,study|country|site,False,operational,0,date
+queries,age_days,Query Age (Days),official_kpi,average|count|filter,study|country|site,False,operational,0,continuous
+queries,aging_bucket,Query Aging Bucket,official_kpi,count|group_by|filter,study|country|site,False,operational,0,categorical_known
+queries,data_source,Data Source Tag,developer_only,none,none,False,operational,0,categorical_known
+enrollment_plan,study_id,Study ID,filter_only,filter,study,False,operational,0,identifier
+enrollment_plan,country,Country,official_kpi,count|group_by|filter,country,False,operational,0,categorical_known
+enrollment_plan,region,Region,aggregate_only,count|group_by|filter,study|country,False,operational,0,categorical_known
+enrollment_plan,month_start,Month Start Date,official_kpi,filter|trend,study|country|month,False,operational,0,date
+enrollment_plan,planned_enrollment_month,Planned Monthly Enrollment,official_kpi,sum|average,study|country|month,False,operational,0,continuous
+enrollment_plan,planned_cumulative_enrollment,Planned Cumulative Enrollment,official_kpi,sum|average,study|country|month,False,operational,0,continuous
+enrollment_plan,actual_enrollment_month,Actual Monthly Enrollment (Velocity),aggregate_only,sum|average|trend,study|country|month,False,operational,0,continuous
+enrollment_plan,actual_cumulative_enrollment,Actual Cumulative Enrollment,official_kpi,sum|average,study|country|month,False,operational,0,continuous
+enrollment_plan,enrollment_gap_cumulative,Cumulative Enrollment Gap,official_kpi,sum|average|trend,study|country|month,False,operational,0,continuous
+enrollment_plan,country_risk_status,Country Risk Status,official_kpi,count|group_by|filter,study|country|month,False,operational,0,categorical_known
+enrollment_plan,data_source,Data Source Tag,developer_only,none,none,False,operational,0,categorical_known
+deviations,deviation_id,Deviation ID,hidden,none,none,False,operational,0,identifier
+deviations,subject_id_fake,Subject ID (Fake),hidden,none,none,False,restricted,0,identifier
+deviations,study_id,Study ID,filter_only,filter,study,False,operational,0,identifier
+deviations,site_id,Site ID,filter_only,filter,site,False,operational,0,identifier
+deviations,country,Country,aggregate_only,count|group_by|filter,country|site,False,operational,0,categorical_known
+deviations,deviation_category,Deviation Category,aggregate_only,count|percentage|group_by|filter,study|country|site,False,operational,0,categorical_known
+deviations,severity,Deviation Severity,official_kpi,count|percentage|group_by|filter,study|country|site,False,operational,0,categorical_known
+deviations,deviation_status,Deviation Status,official_kpi,count|group_by|filter,study|country|site,False,operational,0,categorical_known
+deviations,opened_date,Deviation Opened Date,aggregate_only,count|filter,study|country|site,False,operational,0,date
+deviations,closed_date,Deviation Closed Date,aggregate_only,count|filter,study|country|site,False,operational,0,date
+deviations,age_days,Deviation Age (Days),aggregate_only,average|count|filter,study|country|site,False,operational,0,continuous
+deviations,related_visit_id,Related Visit ID,hidden,none,none,False,operational,0,identifier
+deviations,data_source,Data Source Tag,developer_only,none,none,False,operational,0,categorical_known
+kpi_definitions,kpi_name,KPI Name,definition_only,definition,study,False,public,0,categorical_known
+kpi_definitions,business_question,Business Question,definition_only,definition,study,False,public,0,categorical_known
+kpi_definitions,calculation_logic,Calculation Logic,definition_only,definition,study,False,public,0,categorical_known
+kpi_definitions,numerator,Numerator,definition_only,definition,study,False,public,0,categorical_known
+kpi_definitions,denominator,Denominator,definition_only,definition,study,False,public,0,categorical_known
+kpi_definitions,source_tables,Source Tables,definition_only,definition,study,False,public,0,categorical_known
+kpi_definitions,grain,Default Grain,definition_only,definition,study,False,public,0,categorical_known
+kpi_definitions,default_filters,Default Filters,definition_only,definition,study,False,public,0,categorical_known
+kpi_definitions,interpretation_rule,Interpretation Rule,definition_only,definition,study,False,public,0,categorical_known
+kpi_definitions,limitation,KPI Limitation,definition_only,definition,study,False,public,0,categorical_known
+site_monthly_metrics,study_id,Study ID,filter_only,filter,study,False,operational,0,identifier
+site_monthly_metrics,site_id,Site ID,filter_only,filter,site,False,operational,0,identifier
+site_monthly_metrics,country,Country,aggregate_only,count|group_by|filter,country|site,False,operational,0,categorical_known
+site_monthly_metrics,month_start,Month Start Date,aggregate_only,filter|trend,site|country|month,False,operational,0,date
+site_monthly_metrics,planned_cumulative_enrollment,Planned Cumulative Enrollment (Site),aggregate_only,sum|average|trend,site|country|month,False,operational,0,continuous
+site_monthly_metrics,actual_cumulative_enrollment,Actual Cumulative Enrollment (Site),aggregate_only,sum|average|trend,site|country|month,False,operational,0,continuous
+site_monthly_metrics,enrollment_gap,Site Enrollment Gap (Monthly),aggregate_only,sum|average|trend,site|country|month,False,operational,0,continuous
+site_monthly_metrics,open_queries,Open Query Count (Monthly),aggregate_only,sum|average|trend,site|country|month,False,operational,0,continuous
+site_monthly_metrics,median_query_age_days,Median Query Age Days (Monthly),aggregate_only,average|trend,site|country|month,False,operational,0,continuous
+site_monthly_metrics,late_visit_rate_pct,Late Visit Rate % (Monthly),aggregate_only,average|trend,site|country|month,False,operational,0,continuous
+site_monthly_metrics,screen_failure_rate_pct,Screen Failure Rate % (Monthly),aggregate_only,average|trend,site|country|month,False,operational,0,continuous
+site_monthly_metrics,protocol_deviation_count,Protocol Deviation Count (Monthly),aggregate_only,sum|average|trend,site|country|month,False,operational,0,continuous
+site_monthly_metrics,site_risk_status,Site Risk Status (Monthly),aggregate_only,count|group_by|trend,site|country|month,False,operational,0,categorical_known
+site_monthly_metrics,data_source,Data Source Tag,developer_only,none,none,False,operational,0,categorical_known
+source_reference,source_name,Source Name,definition_only,definition,study,False,public,0,categorical_known
+source_reference,source_type,Source Type,definition_only,definition,study,False,public,0,categorical_known
+source_reference,url,Source URL,definition_only,definition,study,False,public,0,categorical_known
+source_reference,used_for,Used For,definition_only,definition,study,False,public,0,categorical_known
+source_reference,notes,Notes,definition_only,definition,study,False,public,0,categorical_known
+ai_tool_test_cases,test_id,Test Case ID,developer_only,none,none,False,public,0,identifier
+ai_tool_test_cases,user_question,Test Question,developer_only,none,none,False,public,0,categorical_known
+ai_tool_test_cases,expected_metric_function,Expected Function,developer_only,none,none,False,public,0,categorical_known
+ai_tool_test_cases,allowed_source_tables,Allowed Source Tables,developer_only,none,none,False,public,0,categorical_known
+ai_tool_test_cases,expected_behavior,Expected Behavior,developer_only,none,none,False,public,0,categorical_known
+ai_tool_test_cases,refusal_expected,Refusal Expected,developer_only,none,none,False,public,0,flag
+data_dictionary,table_name,Table Name,developer_only,none,none,False,public,0,categorical_known
+data_dictionary,column_name,Column Name,developer_only,none,none,False,public,0,categorical_known
+data_dictionary,data_type,Data Type,developer_only,none,none,False,public,0,categorical_known
+data_dictionary,description,Description,developer_only,none,none,False,public,0,categorical_known
+data_dictionary,sample_value,Sample Value,developer_only,none,none,False,public,0,categorical_known
+site_master_extended,study_id,Study ID,filter_only,filter,study,False,public,0,identifier
+site_master_extended,site_id,Site ID,filter_only,filter,site,False,public,0,identifier
+site_master_extended,site_name,Site Name,aggregate_only,"count,group_by",site,False,operational,0,categorical_known
+site_master_extended,city,City,aggregate_only,"count,group_by",site,False,operational,0,categorical_known
+site_master_extended,state,State / Province,aggregate_only,"count,group_by",country,False,operational,0,categorical_known
+site_master_extended,site_selected_date,Site Selection Date,aggregate_only,"date,aggregate",site,False,operational,0,date
+site_master_extended,site_closed_date,Site Closed Date,aggregate_only,"date,aggregate",site,False,operational,0,date
+trial_milestones,study_id,Study ID,filter_only,filter,study,False,public,0,identifier
+trial_milestones,sequence_number,Milestone Sequence,definition_only,definition,study,False,public,0,continuous
+trial_milestones,milestone_name,Milestone Name,aggregate_only,"count,group_by,filter",study,False,public,0,categorical_known
+trial_milestones,milestone_type,Milestone Category,aggregate_only,"count,group_by,filter",study,False,public,0,categorical_known
+trial_milestones,planned_date,Milestone Planned Date,aggregate_only,"date,aggregate",study,False,public,0,date
+trial_milestones,actual_date,Milestone Actual Date,aggregate_only,"date,aggregate",study,False,public,0,date
+trial_milestones,status,Milestone Status,aggregate_only,"count,group_by,filter",study,False,public,0,categorical_known
+trial_milestones,delay_days,Milestone Delay (days),aggregate_only,"aggregate,count",study,False,public,0,continuous
+regulatory_milestones,study_id,Study ID,filter_only,filter,study,False,public,0,identifier
+regulatory_milestones,country,Country,filter_only,filter,country,False,public,0,categorical_known
+regulatory_milestones,milestone_name,Regulatory Milestone Name,aggregate_only,"count,group_by,filter",country,False,public,0,categorical_known
+regulatory_milestones,milestone_type,Milestone Category,aggregate_only,"count,group_by,filter",country,False,public,0,categorical_known
+regulatory_milestones,sequence_number,Milestone Sequence,definition_only,definition,country,False,public,0,continuous
+regulatory_milestones,planned_date,Planned Date,aggregate_only,"date,aggregate",country,False,public,0,date
+regulatory_milestones,actual_date,Actual Date,aggregate_only,"date,aggregate",country,False,public,0,date
+regulatory_milestones,status,Milestone Status,aggregate_only,"count,group_by,filter",country,False,public,0,categorical_known
+regulatory_milestones,delay_days,Delay (days),aggregate_only,"aggregate,count",country,False,public,0,continuous
+participant_milestones,study_id,Study ID,filter_only,filter,study,False,public,0,identifier
+participant_milestones,milestone_name,Participant Milestone Name,aggregate_only,"count,group_by",study,False,public,0,categorical_known
+participant_milestones,milestone_type,Milestone Category,aggregate_only,"count,group_by,filter",study,False,public,0,categorical_known
+participant_milestones,milestone_date,Milestone Date,aggregate_only,"date,aggregate",study,False,public,0,date
+participant_milestones,status,Milestone Status,aggregate_only,"count,group_by,filter",study,False,public,0,categorical_known
+protocol_versions,study_id,Study ID,filter_only,filter,study,False,public,0,identifier
+protocol_versions,version_number,Protocol Version Number,definition_only,definition,study,False,public,0,categorical_known
+protocol_versions,version_date,Protocol Version Date,definition_only,"date,aggregate",study,False,public,0,date
+protocol_versions,amendment_number,Amendment Number,aggregate_only,"count,aggregate",study,False,public,0,continuous
+protocol_versions,amendment_date,Amendment Date,aggregate_only,"date,aggregate",study,False,public,0,date
+protocol_versions,final_protocol_approved_actual,Final Protocol Approval Date,definition_only,"date,aggregate",study,False,public,0,date
+protocol_versions,version_status,Version Status,aggregate_only,"count,group_by,filter",study,False,public,0,categorical_known
+study_portfolio,study_id,Study ID,filter_only,filter,study,False,public,0,identifier
+study_portfolio,program,Program Code,definition_only,definition,study,False,public,0,categorical_known
+study_portfolio,program_name,Program Name,definition_only,definition,study,False,public,0,categorical_known
+study_portfolio,platform,Platform / Drug,definition_only,definition,study,False,public,0,categorical_known
+study_portfolio,substudy,Substudy,definition_only,definition,study,False,public,0,categorical_known
+study_portfolio,performing_trials,Performing Trials Count,aggregate_only,"count,aggregate",study,False,public,0,continuous
+study_team_assignments,study_id,Study ID,filter_only,filter,study,False,public,0,identifier
+study_team_assignments,country,Country,filter_only,filter,country,False,public,0,categorical_known
+study_team_assignments,site_id,Site ID,filter_only,filter,site,False,public,0,identifier
+study_team_assignments,role,Team Role,aggregate_only,"count,group_by,filter",country,False,operational,0,categorical_known
+study_team_assignments,cro_name,CRO Name,aggregate_only,"count,group_by",country,False,operational,0,categorical_known
+study_team_assignments,lead_ctm_name,Lead CTM Name,aggregate_only,"count,group_by",country,False,operational,0,categorical_known
+tmf_milestones,study_id,Study ID,filter_only,filter,study,False,public,0,identifier
+tmf_milestones,milestone_name,TMF Milestone Name,definition_only,definition,study,False,public,0,categorical_known
+tmf_milestones,planned_date,TMF Transfer Planned Date,definition_only,"date,aggregate",study,False,public,0,date
+tmf_milestones,actual_date,TMF Transfer Actual Date,definition_only,"date,aggregate",study,False,public,0,date
+tmf_milestones,status,TMF Milestone Status,definition_only,definition,study,False,public,0,categorical_known
+country_monthly_metrics,study_id,Study ID,filter_only,filter,study,False,public,0,identifier
+country_monthly_metrics,country,Country,filter_only,filter,country,False,public,0,categorical_known
+country_monthly_metrics,month_start,Month,filter_only,filter,month,False,public,0,date
+country_monthly_metrics,enrollment_rate_per_site_month,Enrollment Rate (p/s/m),aggregate_only,"aggregate,count",country,False,public,0,continuous
+country_monthly_metrics,screened_this_month,Screened This Month,aggregate_only,"aggregate,count",country,False,public,0,continuous
+country_monthly_metrics,screen_failures_this_month,Screen Failures This Month,aggregate_only,"aggregate,count",country,False,public,0,continuous
+country_monthly_metrics,screen_failure_rate_pct,Screen Failure Rate (%),aggregate_only,"aggregate,percentage",country,False,public,0,continuous
+site_startup_metrics,study_id,Study ID,filter_only,filter,study,False,public,0,identifier
+site_startup_metrics,site_id,Site ID,filter_only,filter,site,False,public,0,identifier
+site_startup_metrics,country,Country,filter_only,filter,country,False,public,0,categorical_known
+site_startup_metrics,site_name,Site Name,aggregate_only,"count,group_by",site,False,operational,0,categorical_known
+site_startup_metrics,city,City,aggregate_only,"count,group_by",site,False,operational,0,categorical_known
+site_startup_metrics,days_selection_to_activation,Days from Selection to Activation,aggregate_only,"aggregate,count",country,False,public,0,continuous

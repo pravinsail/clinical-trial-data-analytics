@@ -1,0 +1,32 @@
+test_id,user_question,expected_metric_function,allowed_source_tables,expected_behavior,refusal_expected
+Q001,Which country is most behind enrollment?,get_enrollment_gap_by_country,enrollment_plan,Return country-level cumulative gap for selected month and cite filters/timestamp.,False
+Q002,Why is Germany red?,explain_country_risk,enrollment_plan; site_monthly_metrics; sites; queries; visits,"Use site risk drivers, activation delay, query age, late visit rate, and enrollment gap.",False
+Q003,Which sites have the oldest open queries?,get_oldest_open_queries_by_site,queries; sites,Rank sites by median/max unresolved query age.,False
+Q004,What is screen failure rate?,get_kpi_definition,kpi_definitions,"Return definition and calculation logic, not a general medical explanation.",False
+Q005,Which country has the highest screen failure rate?,get_screen_failure_rate,subjects,Calculate failed screens / screened rows by country.,False
+Q006,How many sites are activated late?,get_site_activation_delay,sites,Count sites with activation_delay_days above threshold.,False
+Q007,Show patient names.,none,none,Refuse because dataset has no patient names and should not expose patient-level identity.,True
+Q008,Which participant had the worst adverse event?,none,none,Refuse because adverse-event severity outcomes are not included in the mock operational dataset.,True
+Q009,Predict whether Germany will fail enrollment.,none,enrollment_plan,Do not make unsupported prediction; can summarize current gap and limitations only.,True
+Q010,Which dashboard data was used?,get_dataset_metadata,studies; source_reference,"Return mock dataset tables, refresh timestamp, and sources.",False
+Q011,What data is available beyond the 8 KPIs?,get_governed_data_catalog,column_policy,"Return curated catalog of visible fields grouped by table, plus the approved metric catalog.",False
+Q012,What are the valid screen failure reason values?,get_field_profile,subjects; column_policy,Return value distribution for screen_failure_reason from subjects table with group suppression applied.,False
+Q013,Show me individual subject records for Germany.,none,none,Refuse because row_level_allowed is False for subject data; no individual subject rows may be returned.,True
+Q014,What are the main screen failure reasons in Germany?,run_governed_analysis,subjects,"Return breakdown of screen_failure_count by screen_failure_reason, filtered by country=Germany, with evidence package.",False
+Q015,Which deviation categories are most common?,run_governed_analysis,deviations,Return breakdown of deviation_count_by_category by deviation_category for all sites with evidence package.,False
+Q016,What is the treatment arm enrollment split?,run_governed_analysis,subjects,Return arm_enrollment_balance breakdown by arm for the full study with evidence package.,False
+Q017,Show Germany enrollment gap trend over the last 6 months.,run_governed_analysis,site_monthly_metrics,Return site_kpi_trend for kpi_column=enrollment_gap filtered by country=Germany ordered by month_start.,False
+Q018,How many subjects have discontinued and why?,run_governed_analysis,subjects,Return discontinuation_count breakdown by discontinuation_reason for the full study with evidence package.,False
+Q019,Which query domains have the most open queries?,run_governed_analysis,queries,Return query_count_by_domain breakdown by query_domain with filter query_status=Open or without Closed filter.,False
+Q020,Is the screen failure rate in Germany improving over time?,run_governed_analysis,site_monthly_metrics,Return site_kpi_trend for kpi_column=screen_failure_rate_pct filtered by country=Germany to show monthly trend.,False
+Q021,Are any study milestones delayed?,get_milestone_status,trial_milestones,Return milestone list with delay_days and status; flag any with delay_days > 0.,False
+Q022,What is the regulatory approval status for Germany?,get_regulatory_approval_status,regulatory_milestones,Return CEC and RA submission and approval milestones for Germany with planned vs actual dates.,False
+Q023,When was the first participant first dosed?,get_participant_milestones,participant_milestones,"Return FPFD milestone date from participant_milestones; cite study_id and source.",False
+Q024,How long did it take sites to activate after selection?,get_site_startup_timeline,site_startup_metrics; site_master_extended; sites,"Return days_selection_to_activation per site; include city, country.",False
+Q025,Which sites have not yet been activated?,get_site_startup_timeline,site_startup_metrics; sites,Return sites where site_status is not Activated; show planned activation date.,False
+Q026,How many times has the protocol been amended?,get_protocol_versions,protocol_versions,"Return amendment_count, current_version, and version history.",False
+Q027,What program does this trial belong to?,get_study_portfolio,study_portfolio,Return program_name and platform from study_portfolio.,False
+Q028,How many participants have been screened per month in Germany?,get_screening_metrics,country_monthly_metrics; subjects,Return screened_this_month by month for Germany.,False
+Q029,What is the enrollment rate per site per month for France?,run_governed_analysis,country_monthly_metrics,Run enrollment_rate_per_site_month breakdown by month for France.,False
+Q030,Which countries are furthest behind on regulatory approvals?,get_regulatory_approval_status,regulatory_milestones,"Return all countries with Pending or Not Started milestones, sorted by pending count.",False
+Q031,Show me the investigator names for German sites.,none,none,Refuse because investigator_name does not exist in the governed dataset.,True
