@@ -36,7 +36,7 @@ This is intentionally not a free-form BI chatbot. The AI is constrained to appro
 
 Use this as the primary overview image in the demo pack.
 
-![Dashboard overview](../../Screenshot%202026-06-01%20at%2014.19.41.png)
+![Dashboard overview](../../Screenshot%202026-06-01%20at%2014.40.09.png)
 
 What this screenshot already shows:
 
@@ -106,7 +106,7 @@ These are the most important safety and governance points to call out explicitly
 - The AI does not write arbitrary SQL.
 - Every factual answer must come from a tool result.
 - The system prompt requires source citation, filters applied, and refresh timestamp in answers.
-- Coverage and refusal rules are defined centrally in [dashboard/app/ai_chat.py](/Users/pravinsail/selfhosted/solution ideas/Clinical Trial data Analytics/dashboard/app/ai_chat.py:1).
+- Coverage and refusal rules are defined centrally in [dashboard/app/ai_chat.py](<repo-root>/dashboard/app/ai_chat.py:1).
 
 ### Refusal examples to demonstrate
 
@@ -149,7 +149,7 @@ Why it matters:
 
 Relevant UI source:
 
-- [dashboard/frontend/index.html](/Users/pravinsail/selfhosted/solution ideas/Clinical Trial data Analytics/dashboard/frontend/index.html:587)
+- [dashboard/frontend/index.html](<repo-root>/dashboard/frontend/index.html:587)
 
 ### Screenshot 3: Provider Settings Panel
 
@@ -163,7 +163,7 @@ Why it matters:
 
 Relevant UI source:
 
-- [dashboard/frontend/index.html](/Users/pravinsail/selfhosted/solution ideas/Clinical Trial data Analytics/dashboard/frontend/index.html:555)
+- [dashboard/frontend/index.html](<repo-root>/dashboard/frontend/index.html:555)
 
 ### Screenshot 4: Guardrail Refusal Example
 
@@ -176,7 +176,7 @@ Why it matters:
 
 Relevant governance source:
 
-- [dashboard/app/ai_chat.py](/Users/pravinsail/selfhosted/solution ideas/Clinical Trial data Analytics/dashboard/app/ai_chat.py:18)
+- [dashboard/app/ai_chat.py](<repo-root>/dashboard/app/ai_chat.py:18)
 
 ### Screenshot 5: Governed Answer With Evidence
 
@@ -220,7 +220,7 @@ Verified on 2026-06-01:
 
 ## Supporting References
 
-- [README.md](/Users/pravinsail/selfhosted/solution ideas/Clinical Trial data Analytics/README.md:1)
-- [dashboard/ARCHITECTURE.md](/Users/pravinsail/selfhosted/solution ideas/Clinical Trial data Analytics/dashboard/ARCHITECTURE.md:1)
-- [docs/current/runbook.md](/Users/pravinsail/selfhosted/solution ideas/Clinical Trial data Analytics/docs/current/runbook.md:1)
-- [docs/current/workspace-assessment-2026-06-01.md](/Users/pravinsail/selfhosted/solution ideas/Clinical Trial data Analytics/docs/current/workspace-assessment-2026-06-01.md:1)
+- [README.md](<repo-root>/README.md:1)
+- [dashboard/ARCHITECTURE.md](<repo-root>/dashboard/ARCHITECTURE.md:1)
+- [docs/current/runbook.md](<repo-root>/docs/current/runbook.md:1)
+- [docs/current/workspace-assessment-2026-06-01.md](<repo-root>/docs/current/workspace-assessment-2026-06-01.md:1)

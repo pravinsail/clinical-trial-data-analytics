@@ -4,7 +4,7 @@ Date: 2026-06-01
 
 ## Purpose
 
-This document is the detailed architecture reference for v1 of the Clinical Trial Analytics Dashboard. It extends the higher-level [dashboard/ARCHITECTURE.md](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/ARCHITECTURE.md:1) by focusing on:
+This document is the detailed architecture reference for v1 of the Clinical Trial Analytics Dashboard. It extends the higher-level [dashboard/ARCHITECTURE.md](<repo-root>/dashboard/ARCHITECTURE.md:1) by focusing on:
 
 - the full tech stack
 - runtime data flow
@@ -38,7 +38,7 @@ Core design constraints:
 
 - Analytical store: in-memory SQLite
 - CSV ingestion: `pandas.read_csv()`
-- Validation: custom Python validation rules in [dashboard/app/validation.py](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/app/validation.py:1)
+- Validation: custom Python validation rules in [dashboard/app/validation.py](<repo-root>/dashboard/app/validation.py:1)
 - Query execution: deterministic Python query helpers plus governed SQL compilation
 
 ### Frontend libraries
@@ -114,7 +114,7 @@ Expanded domain tables:
 
 ### 2. Validation and database bootstrap
 
-Bootstrap is implemented in [dashboard/app/database.py](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/app/database.py:1).
+Bootstrap is implemented in [dashboard/app/database.py](<repo-root>/dashboard/app/database.py:1).
 
 Startup sequence:
 
@@ -124,7 +124,7 @@ Startup sequence:
 4. Run workspace validation checks.
 5. Refuse startup if validation fails.
 
-Validation checks in [dashboard/app/validation.py](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/app/validation.py:1):
+Validation checks in [dashboard/app/validation.py](<repo-root>/dashboard/app/validation.py:1):
 
 - required CSV files exist
 - required schema columns exist
@@ -150,7 +150,7 @@ These views provide the derived layer used for:
 
 ### 4. Backend API layer
 
-The API surface is implemented in [dashboard/app/main.py](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/app/main.py:1).
+The API surface is implemented in [dashboard/app/main.py](<repo-root>/dashboard/app/main.py:1).
 
 Major endpoint families:
 
@@ -183,8 +183,8 @@ Representative business endpoints:
 
 The frontend is implemented in:
 
-- [dashboard/frontend/index.html](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/frontend/index.html:1)
-- [dashboard/frontend/app.js](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/frontend/app.js:1)
+- [dashboard/frontend/index.html](<repo-root>/dashboard/frontend/index.html:1)
+- [dashboard/frontend/app.js](<repo-root>/dashboard/frontend/app.js:1)
 
 Primary UI sections:
 
@@ -223,7 +223,7 @@ Key policy fields:
 
 ### Prompt-level governance
 
-The governed system prompt lives in [dashboard/app/ai_chat.py](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/app/ai_chat.py:1).
+The governed system prompt lives in [dashboard/app/ai_chat.py](<repo-root>/dashboard/app/ai_chat.py:1).
 
 Important prompt rules:
 
@@ -261,7 +261,7 @@ sequenceDiagram
 
 ### Provider abstraction
 
-Provider handling is implemented in [dashboard/app/providers.py](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/app/providers.py:1).
+Provider handling is implemented in [dashboard/app/providers.py](<repo-root>/dashboard/app/providers.py:1).
 
 Design intent:
 
@@ -288,8 +288,8 @@ The model does not call Python functions directly. It sees tool schemas and call
 
 Implementation:
 
-- tool schema list: `TOOLS` in [dashboard/app/ai_chat.py](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/app/ai_chat.py:166)
-- tool registry map: `TOOL_REGISTRY` in [dashboard/app/ai_chat.py](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/app/ai_chat.py:574)
+- tool schema list: `TOOLS` in [dashboard/app/ai_chat.py](<repo-root>/dashboard/app/ai_chat.py:166)
+- tool registry map: `TOOL_REGISTRY` in [dashboard/app/ai_chat.py](<repo-root>/dashboard/app/ai_chat.py:574)
 
 Current tool count: 20
 
@@ -370,7 +370,7 @@ Primary role:
 
 ## Governed Query Engine
 
-The governed semantic query engine is implemented in [dashboard/app/query_engine.py](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/app/query_engine.py:1).
+The governed semantic query engine is implemented in [dashboard/app/query_engine.py](<repo-root>/dashboard/app/query_engine.py:1).
 
 ### What the model sends
 
@@ -530,7 +530,7 @@ The normalized AI result returned by `ai_chat()` includes:
 
 Implementation reference:
 
-- [dashboard/app/ai_chat.py](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/app/ai_chat.py:635)
+- [dashboard/app/ai_chat.py](<repo-root>/dashboard/app/ai_chat.py:635)
 
 ### Tool call audit trail
 
@@ -547,7 +547,7 @@ Before returning to the browser:
 
 ### Audit log behavior
 
-Audit logging is implemented in [dashboard/app/audit.py](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/app/audit.py:1).
+Audit logging is implemented in [dashboard/app/audit.py](<repo-root>/dashboard/app/audit.py:1).
 
 Each completed turn writes one JSONL record containing:
 
@@ -659,8 +659,8 @@ flowchart LR
 
 ## Recommended Companion Docs
 
-- [dashboard/ARCHITECTURE.md](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/ARCHITECTURE.md:1)
-- [dashboard/governed_analysis_spec.md](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/dashboard/governed_analysis_spec.md:1)
-- [docs/current/runbook.md](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/docs/current/runbook.md:1)
-- [docs/current/v1-release-notes.md](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/docs/current/v1-release-notes.md:1)
-- [docs/current/demo-showcase-guide.md](/Users/pravinsail/selfhosted/solution%20ideas/Clinical%20Trial%20data%20Analytics/docs/current/demo-showcase-guide.md:1)
+- [dashboard/ARCHITECTURE.md](<repo-root>/dashboard/ARCHITECTURE.md:1)
+- [dashboard/governed_analysis_spec.md](<repo-root>/dashboard/governed_analysis_spec.md:1)
+- [docs/current/runbook.md](<repo-root>/docs/current/runbook.md:1)
+- [docs/current/v1-release-notes.md](<repo-root>/docs/current/v1-release-notes.md:1)
+- [docs/current/demo-showcase-guide.md](<repo-root>/docs/current/demo-showcase-guide.md:1)
