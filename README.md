@@ -19,6 +19,20 @@ This project is a proof-of-concept for **governed AI-assisted analytics**: the a
 - **Append-only audit logging** — every chat turn writes a JSONL record (timestamp, session ID, question preview, tools called, provider/model, stop reason) plus a session-export API endpoint.
 - **Automated test suite** — pytest coverage for the query engine, API endpoints, query helpers, validation logic, and chat orchestration (78 passed, 1 skipped as of the last verified run; the skip is browser E2E, which requires a local Playwright install).
 
+## Screenshots
+
+**Dashboard — KPI overview**
+![Dashboard overview](docs/screenshots/01-dashboard-overview.png)
+
+**Dashboard — expanded operational views** (worsening countries, risk watch, monthly enrollment pace, site risk status, screen failure rate by country)
+![Dashboard operational views](docs/screenshots/02-dashboard-operational-views.png)
+
+**Governed AI assistant — answering with cited evidence**
+![AI chat answering an enrollment question, with data provenance shown](docs/screenshots/03-ai-chat-enrollment-gap.png)
+![AI chat explaining a KPI status, with data provenance shown](docs/screenshots/04-ai-chat-kpi-explanation.png)
+
+Every AI answer above cites its source tool, source table, filters applied, and refresh timestamp via the "Data provenance" panel — this is the governance model described below, not just prompt wording.
+
 ### Honest gaps (not yet done)
 
 - Browser E2E tests are scaffolded (`dashboard/tests/test_browser_e2e.py`) but skipped by default — Playwright isn't installed in this environment.

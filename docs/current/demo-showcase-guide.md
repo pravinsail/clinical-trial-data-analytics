@@ -36,7 +36,7 @@ This is intentionally not a free-form BI chatbot. The AI is constrained to appro
 
 Use this as the primary overview image in the demo pack.
 
-![Dashboard overview](../../Screenshot%202026-06-01%20at%2014.40.09.png)
+![Dashboard overview](../screenshots/01-dashboard-overview.png)
 
 What this screenshot already shows:
 
@@ -135,7 +135,7 @@ flowchart LR
 
 ## Suggested Screenshot Set For A Complete Demo Pack
 
-The current workspace already has one strong overview screenshot. To make the documentation complete for team review, add the following four screenshots during the next capture pass.
+Captured on 2026-07-03 with a real provider key: `docs/screenshots/02-dashboard-operational-views.png` (expanded operational panels — worsening countries, risk watch, monthly enrollment pace, site risk status) and `docs/screenshots/03-ai-chat-enrollment-gap.png` / `04-ai-chat-kpi-explanation.png` (governed answers with evidence — see Screenshot 5 below). Still open for a future capture pass:
 
 ### Screenshot 2: Coverage Scope And Known Gaps
 
@@ -178,13 +178,9 @@ Relevant governance source:
 
 - [dashboard/app/ai_chat.py](<repo-root>/dashboard/app/ai_chat.py:18)
 
-### Screenshot 5: Governed Answer With Evidence
+### Screenshot 5: Governed Answer With Evidence — captured
 
-Capture one successful governed answer to a question such as:
-
-- `Which query domains have most open queries?`
-- `How many subjects discontinued and why?`
-- `Germany enrollment gap trend over 6 months`
+`docs/screenshots/03-ai-chat-enrollment-gap.png` (`Which country is most behind enrollment?`) and `docs/screenshots/04-ai-chat-kpi-explanation.png` (`Why is the enrollment gap red?`) both show a real governed answer with the "Data provenance" panel expanded (tool called, source table, filters, refresh timestamp).
 
 Why it matters:
 
