@@ -72,6 +72,60 @@ flowchart TD
 
 The column-policy CSV (`clinical_trial_mock_poc_csv/column_policy.csv`) is the governance source of truth consumed by both the query engine and the AI's data catalog tool — it is what actually enforces which fields/grains are visible, not just prompt wording.
 
+## AI Chat Architecture & Data Privacy
+
+The diagram above shows where the chat feature sits in the system. This one zooms into a narrower question: **exactly what data crosses the network to the external LLM provider (Anthropic / OpenAI / Kimi), and what never leaves your own machine.**
+
+```mermaid
+flowchart TD
+    U["User question\n(dashboard chat UI)"] --> TOOLREG
+
+    subgraph LOCAL["Stays on your infrastructure — never sent to the LLM"]
+        RAWDB[("Full SQLite database\nall 21 tables, all columns")]
+        POLICY["column_policy.csv\nexposure_status = hidden/visible\nsensitivity_class, minimum_group_size"]
+        ENGINE["Governed query engine\nfixed SQL templates only\napp/query_engine.py, app/queries.py"]
+        SUPPRESS["Group-size suppression\ngroups smaller than 5 rows dropped"]
+        TOOLREG["Tool registry — 21 named tools\napp/ai_chat.py"]
+        AUDIT[("Audit log (JSONL, local file)\nquestion preview + tools called\n+ provider/model — not full answer text")]
+    end
+
+    RAWDB --> ENGINE
+    POLICY -->|excludes hidden fields\nbefore query runs| ENGINE
+    ENGINE --> SUPPRESS
+    SUPPRESS --> TOOLREG
+    TOOLREG --> AUDIT
+    TOOLREG ==>|"aggregate, policy-filtered\ntool RESULT only"| PAYLOAD
+
+    subgraph CROSSING["Crosses the trust boundary over the network"]
+        PAYLOAD["System prompt (governance rules text, no data)\n+ tool name/schema list (no data)\n+ conversation so far\n+ aggregate tool result (JSON)"]
+    end
+
+    PAYLOAD ==>|API call| LLM
+
+    subgraph EXTERNAL["External LLM provider (Anthropic / OpenAI / Kimi)"]
+        LLM["Model reasons over the payload,\npicks the next tool or drafts the final answer\nprovider chosen by AI_PROVIDER env var"]
+    end
+
+    LLM ==>|"tool_use request,\nor cited final answer text"| PAYLOAD
+    PAYLOAD -->|"if tool_use: executed\nlocally against real data"| TOOLREG
+    PAYLOAD -->|final answer + citations| U
+```
+
+**Crosses the boundary to the LLM provider:**
+- The system prompt (`governance_policy.md`) — governance rules as text, contains no trial data
+- Tool names and JSON schemas — parameter shapes only, no data
+- The conversation so far (user questions, prior assistant answers)
+- Tool *results* — but only after they've already been through the governed query engine, so they're aggregate rollups with hidden fields and small-group cells (n < 5) already stripped out
+
+**Never leaves your infrastructure:**
+- The raw SQLite database and source CSVs — the LLM never gets a connection string, credentials, or direct query access
+- Raw SQL — the model can't write SQL; it sends structured intent (`metric`, `dimension`, `filters`) that the query engine compiles from fixed templates
+- Individual subject/visit/site rows — every tool result is aggregate-only by construction
+- Fields marked `exposure_status=hidden` in `column_policy.csv` (e.g. identifiers) — excluded from the AI's data catalog before a query is ever built
+- The audit log — written locally to `dashboard/audit_log.jsonl`, never transmitted anywhere
+
+This means the choice of LLM provider is a comparatively low-stakes decision from a data-exposure standpoint: swapping `AI_PROVIDER` from `anthropic` to `openai` or `kimi` changes who processes already-governed, already-aggregated results — it does not change what's exposed, because the exposure decision is made locally, before the network call happens.
+
 ## Tech Stack
 
 **Backend**
